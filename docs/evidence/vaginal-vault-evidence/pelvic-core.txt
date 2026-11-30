@@ -1,0 +1,44 @@
+(node:26528) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ route follows shared anatomical junctions from the estimated entry to the terminal ileum (1.8341ms)
+✔ reference distance follows matched bowel openings and places the 1.5 m point inside the original ileum mesh (269.68ms)
+✔ the eight visible route labels share the scene colors and neighboring colon segments stay distinct (0.2328ms)
+✔ the visible anal canal joins the entrance rim to the rectal junction and follows the live opening (8.4781ms)
+✔ the kneeling silhouette meets both sides of the live entrance without drawing across it (21.1551ms)
+✔ the sacrum and coccyx project inside the back line in the default side view (55.9256ms)
+✔ the abdomen framing centers the displayed anatomy with margins in both posture presets (44.3549ms)
+✔ all four Blender meshes retain dimensions, pigment, and base and tip vertices (0.3113ms)
+✔ the textured models use the photographed dimensions and retain the model bend constraints (3727.0447ms)
+✔ bead molds match the chart and move through the existing simulation (3458.0299ms)
+✔ gradient molds match the two marked shaft diameters and the separate base width (2185.2758ms)
+✔ the extended catalog matches the ten photographed options and keeps unknown measurements empty (80.063ms)
+✔ extended total lengths and the route constraint stay consistent throughout playback (2179.4347ms)
+✔ the silver rod follows the reference anatomy to its travel limit and returns to its starting pose (794.8274ms)
+✔ clear molds preserve the entire rigid shape and stop when their geometry cannot follow the modeled bend (2995.0459ms)
+✔ the full-entry scenario checks entrance clearance for rigid geometry (599.8681ms)
+✔ close-up framing keeps the clear XL base and tip inside both camera presets throughout playback (738.883ms)
+✔ the ileocecal boundary stops advance without assigning the tip or contact to the small bowel (820.3851ms)
+✔ fast dynamic mold normals match Three.js on a deformed indexed mesh (49.3931ms)
+✔ every frame accounts for length, keeps the base out and tracks each segment continuously (5.5747ms)
+✔ local compression, radial displacement and rebound agree with the display (162.4177ms)
+✔ a shared tissue point at a colon bend stays aligned and clears contact before the rebound catches up (22.5938ms)
+✔ full entry accounts for the entire original model and the base clears the entrance plane (6301.6278ms)
+✔ firm bends lag and settle during the fully inserted hold (2313.6649ms)
+✔ reciprocation includes partial and full entry and returns to the same shallow position (8347.1851ms)
+✔ existing organ keyframes keep their value, support full entry, and close the reciprocation seam (1127.7685ms)
+✔ the skin surface bulges locally, lags the tool, and relaxes after withdrawal (815.28ms)
+✔ authored keyframes move the selected center and connected mesh with smooth and constrained interpolation (1766.494ms)
+✔ playback wraps when looping and stops when it is off (0.1558ms)
+✔ stationary frame reuse preserves every simulated value while sharing repeated poses (854.1491ms)
+✔ playback quality resumes at its last scale and recovers after sustained fast frames (0.3081ms)
+✔ study translations cover labels, anatomy and parameterized content in both languages (0.2685ms)
+✔ every catalog option has a static WebP preview (171.2952ms)
+✔ playback resolution stays sharp at normal cadence and steps down under sustained load (0.4998ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 41714.0799

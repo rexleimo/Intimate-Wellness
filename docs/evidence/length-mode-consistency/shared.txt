@@ -1,0 +1,12 @@
+(node:11236) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ full-length rigid playback shares exact trajectories, tissue positions and abdominal response with contact mode (18432.462ms)
+✔ full-length long flexible rods retain the same small-bowel route and abdominal recoil as contact mode (19049.4103ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 39375.0323

@@ -1,0 +1,13 @@
+{
+  "scope": "Rest model and initial frame in actual production UI; not full-cycle acceptance",
+  "serverStarted": false,
+  "completeCycle": false,
+  "errors": [],
+  "captures": [
+    {
+      "image": "整体.png",
+      "frame": "0",
+      "depth": "0.0 mm"
+    }
+  ]
+}

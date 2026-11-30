@@ -1,0 +1,5 @@
+{
+  "status": "INTERRUPTED",
+  "pid": 36008,
+  "reason": "Original M already reports a numerical peak failure at 94.3186 mm. Accepted state and rejected-trial replay preserved. Stop redundant continuation while bounded temporal refinement is investigated; no full-cycle pass claimed."
+}

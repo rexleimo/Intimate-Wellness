@@ -1,0 +1,32 @@
+(node:10220) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ rigid axial overlap alone cannot contact a distant bowel section (2.4017ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 679.8207
+
+✖ failing tests:
+
+test at tests\contact-mechanics.test.mjs:210:1
+✖ rigid axial overlap alone cannot contact a distant bowel section (2.4017ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0.0265 !== 0
+  
+      at TestContext.<anonymous> (file:///E:/coding/nswt/tests/contact-mechanics.test.mjs:215:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.0265,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

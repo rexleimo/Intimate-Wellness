@@ -1,0 +1,59 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/original-M-300-1795882895220.json",
+  "variant": "current",
+  "index": 59,
+  "seconds": 60.055924700000006,
+  "failure": "ContactComputationError: Contact computation failed (step-timeout) at frame 59 after 60055.6 ms",
+  "equilibrium": {
+    "trace": [
+      {
+        "iteration": 4,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 3.381747817095605e-8,
+        "merit": 3.3810935469907204e-8,
+        "violation": 3.3629739490962746e-10
+      },
+      {
+        "iteration": 5,
+        "maximum": 0.0001385376799816766,
+        "rows": 983,
+        "primal": 2.183173678482807e-10,
+        "dual": 4.594233816906187e-13,
+        "stationarity": 0.000057707871591349605,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 11,
+        "bandwidth": 960,
+        "nonzeros": 71824,
+        "innerIterations": 3,
+        "energy": 3.38153322914499e-8
+      },
+      {
+        "iteration": 5,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 3.3810879835834955e-8,
+        "merit": 3.378277859321978e-8,
+        "violation": 6.388762246290686e-9
+      },
+      {
+        "iteration": 6,
+        "maximum": 0.00001032531564803605,
+        "rows": 979,
+        "primal": 5.942836770871572e-11,
+        "dual": 2.601773876185728e-13,
+        "stationarity": 0.00000784558435860845,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 6,
+        "bandwidth": 960,
+        "nonzeros": 71782,
+        "innerIterations": 3,
+        "energy": 3.378335206168685e-8
+      }
+    ]
+  },
+  "elapsed": 0.013888888888889284,
+  "expectedElapsed": 0.020833333333333332
+}

@@ -1,0 +1,29 @@
+(node:24488) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ uterine channel crosses actual vaginal, external-os and internal-os landmarks and ends inside the fundus (2.173ms)
+✔ membrane reaction is the derivative of elastic potential energy in SI units (0.556ms)
+✔ contact projection prevents penetration and damped free response returns tissue to rest (1.8754ms)
+✔ drive force, friction, stiffness and entry angle change the computed state (138.548ms)
+✔ rigid clear geometry uses a single orthonormal transform at every ring (60.1174ms)
+✔ an unobstructed thin validation profile reaches the closed fundal boundary and cannot cross it (40.1048ms)
+✔ uncontacted uterine tissue stays at rest while a loaded vaginal wall displaces the nearby bladder (198.6071ms)
+✔ bowel shares the same solver, while neighboring tissue and fixed bone use distinct coupling (825.7049ms)
+✔ a 30 mm one-metre prop follows the illustrated route into the small bowel and drives abdominal recoil (5088.6562ms)
+✔ force-limited contact retains the ileocecal boundary while the small bowel continuation remains illustrative (1302.4894ms)
+✔ stored tissue energy follows the rendered wall during unloading and resistance components reconstruct reaction (19.7919ms)
+✔ a rigid shaft tests its actual axis against curved sections beyond the flexible arc cutoff (0.4095ms)
+✔ rigid axial overlap alone cannot contact a distant bowel section (0.4329ms)
+✔ all four short rigid props preserve their length and only contact sections within their finite volume (5442.0258ms)
+✔ abdominal rendering uses explicit scale without changing model offsets and keeps the legacy default (3.7669ms)
+✔ energy gradient uses the actual one-sided interval at the closed route endpoint (3.0436ms)
+✔ entry angle changes bending energy even for a thin non-contacting validation profile (17.6128ms)
+✔ prescribed advance continues beyond the force stop and treats drive as a reference (247.0684ms)
+✔ repeated force targets keep a stable stop while reversing still releases the prop (83.3851ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15299.8025

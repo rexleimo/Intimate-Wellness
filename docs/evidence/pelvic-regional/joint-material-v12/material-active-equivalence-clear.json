@@ -1,0 +1,14 @@
+{
+  "family": "clear",
+  "size": "M",
+  "status": "PASS",
+  "calls": 484045,
+  "compared": 88,
+  "jointCalls": 64,
+  "fallbackCalls": 24,
+  "baselineMs": 28.01989999999705,
+  "optimizedMs": 18.604399999999714,
+  "advance": 0.026361749999999993,
+  "limit": null,
+  "comparison": "Exact equality of every particle coordinate, material multiplier and returned contact multiplier during sequential live contact calls, including active joint corrections and ordinary fallbacks."
+}

@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETED",
+  "variant": "energy-capped",
+  "milliseconds": 504569.8388,
+  "advance": 0.16585374854227408,
+  "requested": 0.16563606570400002,
+  "limit": "solver",
+  "complete": false
+}

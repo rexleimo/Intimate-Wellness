@@ -1,0 +1,28 @@
+(node:43332) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ uterine channel crosses actual vaginal, external-os and internal-os landmarks and ends inside the fundus (1.3587ms)
+✔ membrane reaction is the derivative of elastic potential energy in SI units (0.2422ms)
+✔ contact projection prevents penetration and damped free response returns tissue to rest (0.3449ms)
+✔ drive force, friction, stiffness and entry angle change the computed state (209.1439ms)
+✔ rigid clear geometry uses a single orthonormal transform at every ring (52.5498ms)
+✔ an unobstructed thin validation profile reaches the closed fundal boundary and cannot cross it (44.3548ms)
+✔ uncontacted uterine tissue stays at rest while a loaded vaginal wall displaces the nearby bladder (157.6491ms)
+✔ bowel shares the same solver, while neighboring tissue and fixed bone use distinct coupling (807.1375ms)
+✔ a 30 mm one-metre prop follows the illustrated route into the small bowel and drives abdominal recoil (3627.1246ms)
+✔ force-limited contact retains the ileocecal boundary while the small bowel continuation remains illustrative (790.5686ms)
+✔ stored tissue energy follows the rendered wall during unloading and resistance components reconstruct reaction (9.6058ms)
+✔ a rigid shaft tests its actual axis against curved sections beyond the flexible arc cutoff (0.2793ms)
+✔ rigid axial overlap alone cannot contact a distant bowel section (0.1317ms)
+✔ all four short rigid props preserve their length and only contact sections within their finite volume (5311.7509ms)
+✔ energy gradient uses the actual one-sided interval at the closed route endpoint (3.5723ms)
+✔ entry angle changes bending energy even for a thin non-contacting validation profile (17.4777ms)
+✔ prescribed advance continues beyond the force stop and treats drive as a reference (208.4394ms)
+✔ repeated force targets keep a stable stop while reversing still releases the prop (67.5729ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12684.0287

@@ -1,0 +1,100 @@
+{
+  "backend": "custom-rust-wasm-experimental",
+  "wasmDigest": "13ce94fb5b6ac7c96bd63784efe66750ab1b884143638409763b9dde160163d5",
+  "inputDigest": "d4906dff8fa0bf02a862d0743dc356033fbb5a5d30a562bba991cf2fa69e2ddc",
+  "family": "original",
+  "size": "M",
+  "result": "REJECTED",
+  "completed": 69,
+  "milliseconds": 11977.3334,
+  "kernelMilliseconds": 11372.8529,
+  "maximumGap": 0.00006240481580981408,
+  "peak": 0.06796672912217404,
+  "last": {
+    "index": 69,
+    "requested": 0.07103299999999999,
+    "advance": 0.06873311143992365,
+    "limit": 2,
+    "residual": 0.00008742616009276699,
+    "rodResidual": 1.176836406102666e-14,
+    "strainRatio": 0.682214955181081,
+    "volume": 0.981354944746831,
+    "elapsed": 1.4583333333333324,
+    "iterations": 1072,
+    "visits": 1354051,
+    "acceptedFraction": 0.24993953511797892,
+    "firstTrial": [
+      0.06949948058833313,
+      0.00015425308206562863,
+      0.6921910701634763,
+      0.0001906478645047889,
+      0
+    ],
+    "contactResiduals": [
+      0.00008742616009276699,
+      0.000009102119998759609,
+      0
+    ],
+    "frameMilliseconds": 1710.3883999999998,
+    "displayedResidual": 0.00004013522543890036,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        0.005131844663992524,
+        0.7494737803936005,
+        -0.06255709938704967
+      ],
+      "height": 0.22836294371373111,
+      "segment": 188
+    },
+    "referenceStrainRatio": 0.417394084497398,
+    "referenceRodResidual": 1.2656542480726785e-14,
+    "referenceVolume": 0.981354944746831
+  },
+  "failed": {
+    "index": 69,
+    "requested": 0.07103299999999999,
+    "advance": 0.06873311143992365,
+    "limit": 2,
+    "residual": 0.00008742616009276699,
+    "rodResidual": 1.176836406102666e-14,
+    "strainRatio": 0.682214955181081,
+    "volume": 0.981354944746831,
+    "elapsed": 1.4583333333333324,
+    "iterations": 1072,
+    "visits": 1354051,
+    "acceptedFraction": 0.24993953511797892,
+    "firstTrial": [
+      0.06949948058833313,
+      0.00015425308206562863,
+      0.6921910701634763,
+      0.0001906478645047889,
+      0
+    ],
+    "contactResiduals": [
+      0.00008742616009276699,
+      0.000009102119998759609,
+      0
+    ],
+    "frameMilliseconds": 1710.3883999999998,
+    "displayedResidual": 0.00004013522543890036,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        0.005131844663992524,
+        0.7494737803936005,
+        -0.06255709938704967
+      ],
+      "height": 0.22836294371373111,
+      "segment": 188
+    },
+    "referenceStrainRatio": 0.417394084497398,
+    "referenceRodResidual": 1.2656542480726785e-14,
+    "referenceVolume": 0.981354944746831,
+    "exhaustive": {
+      "uterus": null,
+      "cervix": 0.0015982114533733688,
+      "vagina": -0.00004013522543890036
+    }
+  }
+}

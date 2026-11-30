@@ -1,0 +1,9 @@
+{
+  "verdictSchema": "PASS",
+  "tests": 79,
+  "checks": "PASS",
+  "browser": "PASS",
+  "softwareScope": "verified",
+  "humanQuantitativeValidation": "NOT_ESTABLISHED",
+  "localOnly": true
+}

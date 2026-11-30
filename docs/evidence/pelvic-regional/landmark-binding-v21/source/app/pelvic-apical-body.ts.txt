@@ -1,0 +1,96 @@
+import { add, cross, dot, length, mul, sub } from './contact-math.ts';
+import { PelvicElasticSystem } from './pelvic-elastic-system.ts';
+import type { ContactAnatomy, V3 } from './contact-types.ts';
+import { PelvicEmbeddedContact } from './pelvic-embedded-contact.ts';
+
+/** Coarse solid cervical/uterine body. The vaginal closure loads this body rather than an unsupported disk. */
+export function createPelvicApicalBody(system: PelvicElasticSystem, anatomy: ContactAnatomy, collar: number[], stiffness: number) {
+  const pelvic = anatomy.pelvic!, axis = pelvic.fornix!.axis, lateral = pelvic.fornix!.lateral, posterior = mul(pelvic.fornix!.anterior, -1);
+  const centers: V3[] = [mul(collar.reduce((sum, node) => add(sum, system.point(node)), [0, 0, 0] as V3), 1 / collar.length),
+    pelvic.markers.find(marker => marker.id === 'internal')!.point, pelvic.markers.find(marker => marker.id === 'fundus')!.point];
+  const newNodes: number[] = [], mass = new Map<number, number>(), rings = [collar];
+  const addNode = (point: V3) => { const node = system.add(point, 1); newNodes.push(node); return node; };
+  const middle = centers.map(addNode);
+  for (let row = 1; row < centers.length; row++) {
+    const part = anatomy.parts.find(part => part.id === (row === 1 ? 'cervix' : 'uterus'))!;
+    const near = part.points.filter(point => Math.abs(dot(sub(point, centers[row]), axis)) < 0.004);
+    const points = near.length ? near : part.points;
+    const radii = [lateral, posterior].map(direction => Math.max(0.003, ...points.map(point => Math.abs(dot(sub(point, centers[row]), direction)))));
+    rings.push(collar.map((_node, side) => {
+      const angle = side / collar.length * Math.PI * 2;
+      return addNode(add(centers[row], add(mul(lateral, radii[0] * Math.cos(angle)), mul(posterior, radii[1] * Math.sin(angle)))));
+    }));
+  }
+  const edges = new Map<string, { a: number; b: number; rest: number; limit: number }>(), tetrahedra: number[][] = [];
+  for (let row = 0; row < rings.length - 1; row++) {
+    const young = (row === 0 ? 80000 : 30000) * stiffness, limit = row === 0 ? 0.8 : 0.6;
+    for (let side = 0; side < collar.length; side++) {
+      const next = (side + 1) % collar.length, a = rings[row][side], b = rings[row][next], c = rings[row + 1][side], d = rings[row + 1][next];
+      for (const tetra of [[middle[row], a, b, middle[row + 1]], [a, b, middle[row + 1], c], [b, middle[row + 1], c, d]]) {
+        system.volume(tetra as [number, number, number, number], young);
+        tetrahedra.push(tetra);
+        const volume = Math.abs(system.volumes.at(-1)!.rest) / 6;
+        tetra.forEach(node => mass.set(node, (mass.get(node) ?? 0) + 1000 * volume / 4));
+        for (let i = 0; i < 4; i++) for (let j = i + 1; j < 4; j++) {
+          const first = Math.min(tetra[i], tetra[j]), second = Math.max(tetra[i], tetra[j]), key = `${first}/${second}`;
+          if (edges.has(key)) continue;
+          const rest = length(sub(system.point(first), system.point(second)));
+          system.edge(first, second, young * Math.cbrt(volume) ** 2 / rest);
+          edges.set(key, { a: first, b: second, rest, limit });
+        }
+      }
+    }
+  }
+  for (const [node, added] of mass) system.inverseMass[node] = 1 / (added + (newNodes.includes(node) ? 0 : 1 / system.inverseMass[node]));
+  for (const edge of edges.values()) system.limitLength(edge.a, edge.b, edge.rest * (1 + edge.limit) * (1 - 1e-12));
+  const elements = tetrahedra.map(nodes => {
+    const origin = system.point(nodes[0]), u = sub(system.point(nodes[1]), origin), v = sub(system.point(nodes[2]), origin), w = sub(system.point(nodes[3]), origin);
+    const determinant = dot(u, cross(v, w));
+    return { nodes, origin, inverse: [mul(cross(v, w), 1 / determinant), mul(cross(w, u), 1 / determinant), mul(cross(u, v), 1 / determinant)] };
+  });
+  const bindPoint = (point: V3) => {
+    let best = Infinity, selected = { nodes: elements[0].nodes, weights: [1, 0, 0, 0] };
+    for (const element of elements) {
+      const offset = sub(point, element.origin), coordinates = element.inverse.map(row => dot(row, offset));
+      const weights = [1 - coordinates.reduce((sum, value) => sum + value, 0), ...coordinates];
+      const outside = weights.reduce((sum, value) => sum + Math.max(0, -value), 0);
+      if (outside < best) { best = outside; selected = { nodes: element.nodes, weights }; }
+      if (outside < 1e-10) break;
+    }
+    // Exact affine coordinates preserve rotation. Outside-cage vertices use the least-extrapolating tetrahedron.
+    return selected;
+  };
+  const bindings = anatomy.parts.filter(part => ['cervix', 'uterus'].includes(part.id)).map(part => ({ part, vertices: part.points.map(bindPoint) }));
+  const referenceMarkers = pelvic.markers.filter(marker => ['external', 'internal', 'fundus'].includes(marker.id))
+    .map(marker => ({ marker, binding: bindPoint(marker.point) }));
+  const referenceStations = pelvic.cervical.filter(station => station.organ !== 'vagina')
+    .map(station => ({ station, binding: bindPoint(station.point) }));
+  const transported = (point: V3, binding: { nodes: number[]; weights: number[] }): V3 => point.map((value, axis) => value +
+    binding.nodes.reduce((shift, node, index) => shift + binding.weights[index] * (system.positions[node * 3 + axis] - system.rest[node * 3 + axis]), 0)) as V3;
+  return { nodes: [...new Set([...collar, ...newNodes])],
+    contact: new PelvicEmbeddedContact(bindings),
+    referenceGeometry() {
+      return { landmarks: new Map(referenceMarkers.map(({ marker, binding }) => [marker.id, transported(marker.point, binding)])),
+        cervicalReference: new Float32Array(referenceStations.flatMap(({ station, binding }) => transported(station.point, binding))) };
+    },
+    strainRatio() { return [...edges.values()].reduce((maximum, edge) => Math.max(maximum,
+      (length(sub(system.point(edge.a), system.point(edge.b))) / edge.rest - 1) / edge.limit), 0); },
+    surfaces() {
+      const result = new Map<string, Float32Array>();
+      for (const { part, vertices } of bindings) {
+        let moved = false;
+        const positions = new Float32Array(part.points.length * 3);
+        vertices.forEach((binding, vertex) => {
+          for (let component = 0; component < 3; component++) {
+            const shift = binding.nodes.reduce((sum, node, index) => sum + binding.weights[index] *
+              (system.positions[node * 3 + component] - system.rest[node * 3 + component]), 0);
+            positions[vertex * 3 + component] = part.points[vertex][component] + shift;
+            if (Math.abs(shift) > 1e-8) moved = true;
+          }
+        });
+        if (moved) result.set(part.id, positions);
+      }
+      return result;
+    },
+  };
+}

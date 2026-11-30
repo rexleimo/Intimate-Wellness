@@ -1,0 +1,150 @@
+[
+  {
+    "path": "app/pelvic-contact-solver.ts",
+    "lines": [
+      1,
+      289
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/pelvic-elastic-system.ts",
+    "lines": [
+      1,
+      112
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/pelvic-contact-surface.ts",
+    "lines": [
+      1,
+      53
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/uterine-contact-anatomy.ts",
+    "lines": [
+      1,
+      66
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-mechanics.ts",
+    "lines": [
+      1,
+      189
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-deformation.ts",
+    "lines": [
+      1,
+      88
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-viewport.ts",
+    "lines": [
+      1,
+      259
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-pelvic-path.ts",
+    "lines": [
+      1,
+      63
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-study.tsx",
+    "lines": [
+      1,
+      294
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-types.ts",
+    "lines": [
+      1,
+      26
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-simulation.worker.ts",
+    "lines": [
+      1,
+      19
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/use-contact-simulation.ts",
+    "lines": [
+      1,
+      35
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-readouts.tsx",
+    "lines": [
+      1,
+      26
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-medical-evidence.tsx",
+    "lines": [
+      1,
+      24
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-i18n.ts",
+    "lines": [
+      1,
+      81
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "tests/contact-mechanics.test.mjs",
+    "lines": [
+      1,
+      430
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "tests/pelvic-contact.test.mjs",
+    "lines": [
+      1,
+      120
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "package.json",
+    "lines": [
+      1,
+      65
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-accommodation.ts",
+    "status": "deleted"
+  }
+]

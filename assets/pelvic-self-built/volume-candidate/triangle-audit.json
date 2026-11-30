@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "frame": 0,
+      "part": "vagina",
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    },
+    {
+      "frame": 0,
+      "part": "cervix",
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    },
+    {
+      "frame": 0,
+      "part": "uterus",
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    }
+  ],
+  "passed": true,
+  "organPairs": [
+    {
+      "frame": 0,
+      "parts": [
+        "vagina",
+        "cervix"
+      ],
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    },
+    {
+      "frame": 0,
+      "parts": [
+        "vagina",
+        "uterus"
+      ],
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    },
+    {
+      "frame": 0,
+      "parts": [
+        "cervix",
+        "uterus"
+      ],
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    }
+  ],
+  "organPairsPassed": true,
+  "scope": "Triangle intersections in supplied snapshots. Excludes faces sharing a vertex (cross-organ coordinates rounded to 1e-8 m); does not detect containment, prove continuous collision freedom or full-cycle acceptance."
+}

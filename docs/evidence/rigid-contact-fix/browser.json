@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "clearMTotalMM": 135,
+  "rigidPairDistanceErrorM": 9.577254281301073e-09,
+  "distantOrgansRemainAtRest": true,
+  "defaultScale": 1,
+  "originalSkinShiftMM": 6.947414018412504,
+  "rawBulgeMM": 6.95,
+  "optionalMagnifiedSkinShiftMM": 34.73709571705464,
+  "clearSizes": [
+    {
+      "size": "S",
+      "lengthMM": 111,
+      "insideMM": 111.0
+    },
+    {
+      "size": "M",
+      "lengthMM": 135,
+      "insideMM": 135.0
+    },
+    {
+      "size": "L",
+      "lengthMM": 161,
+      "insideMM": 161.0
+    },
+    {
+      "size": "XL",
+      "lengthMM": 186,
+      "insideMM": 186.0
+    }
+  ],
+  "longFlexibleSmallBowelAndRecoil": true,
+  "mobileNoOverflow": true,
+  "oldRendererGeometries": [
+    0,
+    13
+  ],
+  "pageErrors": []
+}

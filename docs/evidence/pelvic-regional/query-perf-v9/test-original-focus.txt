@@ -1,0 +1,94 @@
+(node:14096) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic elastic distance constraints conserve center of mass and recover material length (2.4301ms)
+✔ pelvic unilateral contact has equal and opposite mass-weighted correction and no attraction after release (1.2364ms)
+✔ pelvic inertia rescales displacement when integration steps change (1.6298ms)
+✔ pelvic unloaded tissue remains at rest and a short thin original-length prop can fit without moving the uterus (10824.1529ms)
+✔ pelvic blocked advance still integrates the complete frame time for relaxation (2795.6051ms)
+✔ pelvic drive travel respects physical elapsed time when a distant request is subdivided (424.0598ms)
+✔ pelvic shell catalogue original/M retains original geometry, local contact and complete withdrawal (601938.4499ms)
+Debugger listening on ws://127.0.0.1:9229/fce4cca2-3f05-44be-a633-26c7a0663042
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/fce4cca2-3f05-44be-a633-26c7a0663042
+For help, see: https://nodejs.org/learn/getting-started/debugging
+✖ pelvic shell catalogue original/L retains original geometry, local contact and complete withdrawal (318893.1086ms)
+✔ pelvic shell catalogue original/S retains original geometry, local contact and complete withdrawal (205075.2486ms)
+✔ pelvic shell catalogue original/XL retains original geometry, local contact and complete withdrawal (453974.0947ms)
+✔ pelvic local surface displacement equals rendered readout and never becomes prescribed group translation (6.1296ms)
+✔ pelvic visible luminal vertices are the solved contact vertices (0.4787ms)
+✔ pelvic loaded vault M continues deforming after first contact and allows reversal (0.3734ms)
+✖ pelvic loaded vault L continues deforming after first contact and allows reversal (1.3968ms)
+✖ pelvic rendered surface original opens under contact and stays outside the displayed original-size prop (1701.3277ms)
+✔ pelvic flexible shape responds to bending stiffness instead of tracing the reference curve (222357.8832ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 13
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1819149.11
+
+✖ failing tests:
+
+test at tests\pelvic-contact.test.mjs:410:169
+✖ pelvic shell catalogue original/L retains original geometry, local contact and complete withdrawal (318893.1086ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 0.09075477061792747
+  - 0
+  
+      at TestContext.<anonymous> (file:///E:/coding/nswt/tests/pelvic-contact.test.mjs:432:12)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.09075477061792747,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\pelvic-contact.test.mjs:496:32
+✖ pelvic loaded vault L continues deforming after first contact and allows reversal (1.3968ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 0.09075477061792747
+  - 0
+  
+      at TestContext.<anonymous> (file:///E:/coding/nswt/tests/pelvic-contact.test.mjs:504:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.09075477061792747,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\pelvic-contact.test.mjs:508:45
+✖ pelvic rendered surface original opens under contact and stays outside the displayed original-size prop (1701.3277ms)
+  AssertionError [ERR_ASSERTION]: original: displayed mesh penetrates at frame 63
+      at TestContext.<anonymous> (file:///E:/coding/nswt/tests/pelvic-contact.test.mjs:518:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+PROCESS_EXIT_CODE=1

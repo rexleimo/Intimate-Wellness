@@ -1,0 +1,72 @@
+{
+  "backend": "custom-rust-wasm-experimental",
+  "family": "original",
+  "size": "M",
+  "result": "REJECTED",
+  "completed": 58,
+  "milliseconds": 7313.898800000001,
+  "kernelMilliseconds": 6579.1526,
+  "maximumGap": 0.0000925728555463759,
+  "peak": 0.034590795189504364,
+  "last": {
+    "index": 58,
+    "requested": 0.03920429154518951,
+    "advance": 0.034590795189504364,
+    "limit": 2,
+    "residual": 0.00003551243166950366,
+    "rodResidual": 1.3211653993039363e-14,
+    "strainRatio": 0.6479364611300025,
+    "volume": 0.9998068244288303,
+    "elapsed": 1.2291666666666665,
+    "iterations": 6320,
+    "visits": 3418905,
+    "acceptedFraction": 0,
+    "displayedResidual": 0.00003564332804724055,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        -0.007583500351756811,
+        0.7491426467895508,
+        -0.057865748181939125
+      ],
+      "height": 0.2628901271218681,
+      "segment": 212
+    },
+    "referenceStrainRatio": 0.3545501787371502,
+    "referenceRodResidual": 1.2656542480726785e-14,
+    "referenceVolume": 0.9998068244288303
+  },
+  "failed": {
+    "index": 58,
+    "requested": 0.03920429154518951,
+    "advance": 0.034590795189504364,
+    "limit": 2,
+    "residual": 0.00003551243166950366,
+    "rodResidual": 1.3211653993039363e-14,
+    "strainRatio": 0.6479364611300025,
+    "volume": 0.9998068244288303,
+    "elapsed": 1.2291666666666665,
+    "iterations": 6320,
+    "visits": 3418905,
+    "acceptedFraction": 0,
+    "displayedResidual": 0.00003564332804724055,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        -0.007583500351756811,
+        0.7491426467895508,
+        -0.057865748181939125
+      ],
+      "height": 0.2628901271218681,
+      "segment": 212
+    },
+    "referenceStrainRatio": 0.3545501787371502,
+    "referenceRodResidual": 1.2656542480726785e-14,
+    "referenceVolume": 0.9998068244288303,
+    "exhaustive": {
+      "uterus": null,
+      "cervix": null,
+      "vagina": -0.00003564332804723361
+    }
+  }
+}

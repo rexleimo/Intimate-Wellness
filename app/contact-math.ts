@@ -1,0 +1,11 @@
+import type { V3 } from './contact-types.ts';
+export const add = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+export const sub = (a: V3, b: V3): V3 => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+export const mul = (a: V3, s: number): V3 => [a[0] * s, a[1] * s, a[2] * s];
+export const dot = (a: V3, b: V3) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+export const length = (a: V3) => Math.hypot(...a);
+export const unit = (a: V3): V3 => mul(a, 1 / Math.max(1e-12, length(a)));
+export const cross = (a: V3, b: V3): V3 => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+export const mix = (a: V3, b: V3, t: number): V3 => add(mul(a, 1 - t), mul(b, t));
+export const clamp = (value: number, min = 0, max = 1) => Math.max(min, Math.min(max, value));
+export const smooth = (value: number) => { const t = clamp(value); return t * t * (3 - 2 * t); };

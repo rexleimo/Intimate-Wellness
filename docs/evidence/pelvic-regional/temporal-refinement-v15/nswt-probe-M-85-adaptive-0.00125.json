@@ -1,0 +1,22 @@
+{
+  "size": "M",
+  "index": 85,
+  "variant": "adaptive",
+  "delta": 0.00125,
+  "ms": 9088.8547,
+  "finishes": 0,
+  "iterations": [],
+  "projections": [],
+  "elapsed": 0.02083333333333348,
+  "advance": 0.09556857628765794,
+  "inside": 0.09556774344315172,
+  "limit": null,
+  "residual": 0.00003680294087651803,
+  "strain": 1.19999999999939,
+  "gaps": {
+    "vagina": -0.00003679450360598302,
+    "cervix": 0.0000160866271023824,
+    "uterus": 0.000002993969195860466
+  },
+  "trials": []
+}

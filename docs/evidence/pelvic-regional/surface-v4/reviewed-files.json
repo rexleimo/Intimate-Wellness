@@ -1,0 +1,112 @@
+[
+  {
+    "path": "app/pelvic-contact-solver.ts",
+    "lines": 409,
+    "sha256": "7740703aac97c3dcf0eacb3a4783594a6fc84cae041c5b040320eefa52fe144c"
+  },
+  {
+    "path": "app/pelvic-wall-geometry.ts",
+    "lines": 116,
+    "sha256": "ad438956e86eca5d323f6bd28c59f369009d47ec890b7aec2c62c9fc855d23b7"
+  },
+  {
+    "path": "app/pelvic-rod-contact.ts",
+    "lines": 94,
+    "sha256": "594de36dbe778e13ed82e9a386f9a09b2c10504ba2ec8426edf569971ac94e5f"
+  },
+  {
+    "path": "app/pelvic-rod-query.ts",
+    "lines": 98,
+    "sha256": "8b7140f8f706f3e7211ba1cc37f10e37d1fb0525584b22368e8b6a5e3b5e76cf"
+  },
+  {
+    "path": "app/pelvic-embedded-contact.ts",
+    "lines": 131,
+    "sha256": "d64947de677747f1adfdd37123e227f4db39d39c8674835288e362063d71d979"
+  },
+  {
+    "path": "app/pelvic-apical-body.ts",
+    "lines": 83,
+    "sha256": "30a1277b421e053a8a7559e51a12d69e1bea57e764e95433bc3072c567cbf9ec"
+  },
+  {
+    "path": "app/pelvic-regional-support.ts",
+    "lines": 106,
+    "sha256": "32b0a8037e0e468551c00a4db54a93f8703f7d49806b6261b976a01c577982f8"
+  },
+  {
+    "path": "app/pelvic-elastic-system.ts",
+    "lines": 236,
+    "sha256": "791315657fded05208306c58f67e33910d0fbbec4c1e866975959d1389f9f427"
+  },
+  {
+    "path": "app/pelvic-cap-contact.ts",
+    "lines": 48,
+    "sha256": "e122a2e8a9c993127f88b5b0aa1062d4417e0a139f7302703d5f024e5eada55c"
+  },
+  {
+    "path": "app/pelvic-contact-surface.ts",
+    "lines": 29,
+    "sha256": "90e5f9a68f6e1662b72a78f58297a37f36ac2922845ac30cef6aa21476b8014c"
+  },
+  {
+    "path": "app/uterine-contact-anatomy.ts",
+    "lines": 90,
+    "sha256": "911dfd56ee84644e27913f6fbe2228542378fde40db0e16b3820aaf50f234b16"
+  },
+  {
+    "path": "app/contact-anatomy.ts",
+    "lines": 81,
+    "sha256": "4d08342b75495663a03f3c45f4e074d0d5138d27437b86b81203512ac67b4412"
+  },
+  {
+    "path": "app/contact-types.ts",
+    "lines": 28,
+    "sha256": "6d57ffdf43e5a50ffecf5bc8354290898f69186ea1ecc4c8b76f3dc738f53ca8"
+  },
+  {
+    "path": "app/contact-viewport.ts",
+    "lines": 269,
+    "sha256": "732af6fc6dfc0426ef302a0bf06cf100966f265a21fea5f7883d56c732871fdc"
+  },
+  {
+    "path": "app/contact-pelvic-path.ts",
+    "lines": 87,
+    "sha256": "4a8628d8d1acb640c28e7d053bd628c2142b1d5eac5fb6348c19cceab85e4fa0"
+  },
+  {
+    "path": "app/contact-i18n.ts",
+    "lines": 108,
+    "sha256": "8de727cb7df0c8956fab8e39906546d5060085e470ac47bd4904efe352812528"
+  },
+  {
+    "path": "app/contact-simulation.worker.ts",
+    "lines": 22,
+    "sha256": "04469894424240d3571b7ec4fa039b76a02378993975c705e4405b130b621c18"
+  },
+  {
+    "path": "app/use-contact-simulation.ts",
+    "lines": 80,
+    "sha256": "856c4fcddd0fac232bff868a98c6d610ed3e02fc87c8899fa6f02ddbe89b7e25"
+  },
+  {
+    "path": "app/contact-study.tsx",
+    "lines": 299,
+    "sha256": "30c850ade92951044e0cb1307293c88701a46a9b1392251e44a0174a8863f6e5"
+  },
+  {
+    "path": "app/contact-readouts.tsx",
+    "lines": 26,
+    "sha256": "9e3db7433e98a3d6ff803fe23088cdd3e83c4e153b2b5a039ffbbf24ee4ac076"
+  },
+  {
+    "path": "tests/pelvic-contact.test.mjs",
+    "lines": 420,
+    "sha256": "a2b01c2da70ec413ec786db7f2ea8c6fc9836af629c3cc681228a408bad177fe"
+  },
+  {
+    "path": "tests/helpers/pelvic-surface-gap.mjs",
+    "lines": 29,
+    "sha256": "bb04cf1f127c708cdb2318d44940df8ef93b6669e58ac5e21f9454045f6f26d8"
+  }
+]

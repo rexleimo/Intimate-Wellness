@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {readFile,writeFile} from 'node:fs/promises';
+import {loadContactAnatomy} from 'file:///E:/coding/nswt/app/contact-anatomy.ts';
+import {DEFAULT_CONTACT_SETTINGS} from 'file:///E:/coding/nswt/app/contact-types.ts';
+import {parseMolds} from 'file:///E:/coding/nswt/app/pelvic-mold.ts';
+import {createMoldCatalog} from 'file:///E:/coding/nswt/app/pelvic-mold-catalog.ts';
+import {createPelvicContactSolver} from './nswt-solver-v16-preview.ts';
+globalThis.fetch=async url=>new Response(await readFile(`E:/coding/nswt/public${url}`));
+const anatomy=await loadContactAnatomy('uterus',new AbortController().signal),data=await readFile('E:/coding/nswt/public/models/pelvic-molds.glb');
+const profile=createMoldCatalog(await parseMolds(Uint8Array.from(data).buffer)).original().get('M');
+let controls;globalThis.__pelvicDiagnostic=value=>controls=value;
+createPelvicContactSolver(anatomy,profile,DEFAULT_CONTACT_SETTINGS,'prescribed');
+const saved=JSON.parse(await readFile('E:/coding/nswt/docs/evidence/pelvic-regional/travel-resolved-v16/diagnostics/owned-state-6188.json','utf8')),initial=controls.snapshot();
+for(const key of ['wallLambda','capLambda','embeddedLambda']){const values=Object.values(saved[key]);saved[key]=new Float64Array(initial[key].length);saved[key].set(values.slice(0,initial[key].length));}
+controls.restore(saved);const before=controls.snapshot(),frame=controls.preview();assert.deepEqual(controls.snapshot(),before,'packing must not move the saved mechanical state');
+const packed={...frame};
+for(const [key,value] of Object.entries(packed))if(ArrayBuffer.isView(value))packed[key]=Array.from(value);
+packed.surfacePoints=[...frame.surfacePoints].map(([id,points])=>[id,Array.from(points)]);
+await writeFile('C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-v16-preview-frame.json',JSON.stringify(packed));
+console.log(JSON.stringify({advance:frame.advance,inside:frame.inside,bulge:frame.bulge,readOnly:true}));

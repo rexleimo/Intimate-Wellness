@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+*.local
+.DS_Store
+assets/blender/*.blend1
+
+# --- added 2026-11-30 baseline ---
+.backup-*/
+models/*/output/
+models/*/.venv*/
+models/*/native/build/
+models/*/runtime/
+aios/temp/
+models/*/__pycache__/
+__pycache__/
+*.pyc
+.ruff_cache/
+*.tsbuildinfo
+.aios/
+.code-review-graph/
+.rex-harness/

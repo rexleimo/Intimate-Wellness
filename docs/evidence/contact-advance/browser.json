@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "module": "bowel",
+      "continuousInsideMM": 290.0,
+      "forceLimitedInsideMM": 19.6,
+      "continuousState": "Beyond material assumptions \u00b7 illustration",
+      "holdWithdrawalRebound": true,
+      "resetDefault": true,
+      "playAndPause": true,
+      "mobileAndLanguage": true
+    },
+    {
+      "module": "uterus",
+      "continuousInsideMM": 120.4,
+      "forceLimitedInsideMM": 58.4,
+      "continuousState": "At the closed fundal boundary",
+      "holdWithdrawalRebound": true,
+      "resetDefault": true,
+      "playAndPause": true,
+      "mobileAndLanguage": true
+    }
+  ],
+  "pageErrors": []
+}

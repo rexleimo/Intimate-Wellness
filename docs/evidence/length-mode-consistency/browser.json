@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "selectionRetainedBothDirections": true,
+  "progressAndPlaybackRetainedOnModeChange": true,
+  "sharedAngleDegrees": 8,
+  "scaleRetainedBothDirections": true,
+  "clearMTotalMM": 135,
+  "renderedMeshDifferenceM": 0,
+  "contactBulgeMM": 8.49,
+  "fullLengthBulgeMM": 8.49,
+  "silver1500SmallBowelAndWithdrawal": true,
+  "mobileNoOverflow": true,
+  "oldRendererGeometries": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    26
+  ],
+  "pageErrors": []
+}

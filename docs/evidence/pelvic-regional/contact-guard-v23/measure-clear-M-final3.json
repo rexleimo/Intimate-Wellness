@@ -1,0 +1,128 @@
+{
+  "family": "clear",
+  "size": "M",
+  "length": 0.135,
+  "rigid": true,
+  "scopes": "Mechanism illustration readings, not human measurements or acceptance.",
+  "seconds": 459.4862457,
+  "milliseconds": {
+    "median": 930.3955000000424,
+    "p95": 5651.611100000009,
+    "maximum": 8018.556299999997
+  },
+  "maxAdvance": 0.08861528762064178,
+  "peakFrame": 106,
+  "solverFrames": [],
+  "maximumResidual": 0.0014426500073877677,
+  "maximumRodResidual": 1.3211653993039363e-14,
+  "minimumBoneClearance": -0.0006064164962891776,
+  "maximumStrain": 1.5331109834384216,
+  "minimumVolumeRatio": 0.8089944928684102,
+  "peakOrganContacts": [
+    {
+      "id": "bladder",
+      "active": 2,
+      "force": 0.06401007587257337
+    },
+    {
+      "id": "rectum",
+      "active": 6,
+      "force": 0.08837493112093443
+    }
+  ],
+  "organs": [
+    {
+      "id": "cervix",
+      "displacement": 0.019781292444716925,
+      "present": true
+    },
+    {
+      "id": "uterus",
+      "displacement": 0.01333150847342246,
+      "present": true
+    },
+    {
+      "id": "bladder",
+      "displacement": 0.0015800329414517164,
+      "present": true
+    },
+    {
+      "id": "rectum",
+      "displacement": 0.0010314855398409234,
+      "present": true
+    }
+  ],
+  "bone": {
+    "samples": 25306,
+    "inside": 506,
+    "maximumDepth": 0.001681532590163291
+  },
+  "surfaceChecks": [
+    {
+      "index": 50,
+      "advance": 0.0010102040816326562,
+      "residual": 7.170042804274801e-9,
+      "boneClearance": 0.00293847435932862,
+      "wallGap": 0.00008798177377191806
+    },
+    {
+      "index": 60,
+      "advance": 0.01391836734693878,
+      "residual": 0,
+      "boneClearance": 0.0032042083767318077,
+      "wallGap": 0.0003863177068723512
+    },
+    {
+      "index": 70,
+      "advance": 0.028938775510204084,
+      "residual": 6.7266851810909856e-12,
+      "boneClearance": 0.0016924271809971427,
+      "wallGap": -0.00035138776270139324
+    },
+    {
+      "index": 106,
+      "advance": 0.08861528762064178,
+      "residual": 0.00035047600708704857,
+      "boneClearance": -0.0003580186453732795,
+      "wallGap": -0.0004919079578198267
+    },
+    {
+      "index": 160,
+      "advance": 0.08861528762064178,
+      "residual": 0.0004788566990461783,
+      "boneClearance": -0.00040107840056612326,
+      "wallGap": -0.0005012138905831805
+    },
+    {
+      "index": 191,
+      "advance": 0.08848905512009894,
+      "residual": 0.00048166111278326665,
+      "boneClearance": -0.0004015491113532173,
+      "wallGap": -0.0005032862711049843
+    },
+    {
+      "index": 215,
+      "advance": 0.035307643810320886,
+      "residual": 0.0006854268182872325,
+      "boneClearance": -0.0005211800783321449,
+      "wallGap": -0.0003124543890067732
+    },
+    {
+      "index": 240,
+      "advance": -0.018,
+      "residual": 0,
+      "boneClearance": 0.0030230548863130775,
+      "wallGap": null
+    },
+    {
+      "index": 300,
+      "advance": -0.018,
+      "residual": 0,
+      "boneClearance": 0.0030229993564028002,
+      "wallGap": null
+    }
+  ],
+  "finalInside": 0,
+  "finalWallDisplacement": 0.016298105943252664,
+  "wallRebound": false
+}

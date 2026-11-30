@@ -1,0 +1,26 @@
+✔ clear molds preserve the entire rigid shape and stop when their geometry cannot follow the modeled bend (3571.5707ms)
+✔ the full-entry scenario checks entrance clearance for rigid geometry (811.9796ms)
+✔ the ileocecal boundary stops advance without assigning the tip or contact to the small bowel (1156.1887ms)
+✔ fast dynamic mold normals match Three.js on a deformed indexed mesh (55.6892ms)
+✔ every frame accounts for length, keeps the base out and tracks each segment continuously (4.2282ms)
+✔ local compression, radial displacement and rebound agree with the display (198.1325ms)
+✔ a shared tissue point at a colon bend stays aligned and clears contact before the rebound catches up (34.1947ms)
+✔ full entry accounts for the entire original model and the base clears the entrance plane (9729.2784ms)
+✔ firm bends lag and settle during the fully inserted hold (1822.9976ms)
+✔ reciprocation includes partial and full entry and returns to the same shallow position (7027.6346ms)
+✔ existing organ keyframes keep their value, support full entry, and close the reciprocation seam (1022.4966ms)
+✔ the skin surface bulges locally, lags the tool, and relaxes after withdrawal (777.5837ms)
+✔ authored keyframes move the selected center and connected mesh with smooth and constrained interpolation (1963.6574ms)
+✔ playback wraps when looping and stops when it is off (0.1839ms)
+✔ stationary frame reuse preserves every simulated value while sharing repeated poses (788.0698ms)
+✔ playback quality resumes at its last scale and recovers after sustained fast frames (0.3478ms)
+✔ study translations cover labels, anatomy and parameterized content in both languages (0.2456ms)
+✔ playback resolution stays sharp at normal cadence and steps down under sustained load (0.2245ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 31300.7548

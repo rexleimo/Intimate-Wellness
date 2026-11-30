@@ -1,0 +1,14 @@
+(node:39616) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic shell catalogue clear/S retains original geometry, local contact and complete withdrawal (5475.8443ms)
+✔ pelvic shell catalogue clear/M retains original geometry, local contact and complete withdrawal (1071.0712ms)
+✔ pelvic shell catalogue clear/L retains original geometry, local contact and complete withdrawal (876.3433ms)
+✔ pelvic shell catalogue clear/XL retains original geometry, local contact and complete withdrawal (1199.1213ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9321.29

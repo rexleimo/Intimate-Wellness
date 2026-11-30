@@ -1,0 +1,280 @@
+{
+  "family": "original",
+  "status": "FAIL",
+  "errors": [],
+  "checks": {
+    "englishDefault": true,
+    "englishVisibleContent": true,
+    "wallMoves": true,
+    "bonesFixed": true,
+    "noNumericalPeakStop": true,
+    "noFirstContactBoundary": true,
+    "displayScaleDoesNotChangeReadout": true,
+    "fullWithdrawal": false,
+    "wallRebounds": false,
+    "bellyRebounds": false,
+    "chineseSwitch": true,
+    "mobileNoOverflow": true,
+    "oldResourcesDisposed": true,
+    "noPageErrors": true
+  },
+  "frames": [
+    {
+      "index": 50,
+      "inside": "19.3",
+      "total": "290 mm",
+      "phase": "Advancing",
+      "contact": "Prescribed advance",
+      "bulge": "0.01 mm",
+      "shift": "0.0 mm",
+      "bend": "0.0°",
+      "force": "0.18 N"
+    },
+    {
+      "index": 75,
+      "inside": "90.0",
+      "total": "290 mm",
+      "phase": "Advancing",
+      "contact": "Prescribed advance",
+      "bulge": "0.27 mm",
+      "shift": "12.1 mm",
+      "bend": "12.3°",
+      "force": "3.34 N"
+    },
+    {
+      "index": 100,
+      "inside": "99.8",
+      "total": "290 mm",
+      "phase": "At model strain bound",
+      "contact": "At model strain bound",
+      "bulge": "0.26 mm",
+      "shift": "19.5 mm",
+      "bend": "10.3°",
+      "force": "5.06 N"
+    },
+    {
+      "index": 125,
+      "inside": "99.8",
+      "total": "290 mm",
+      "phase": "At model strain bound",
+      "contact": "At model strain bound",
+      "bulge": "0.26 mm",
+      "shift": "19.5 mm",
+      "bend": "10.3°",
+      "force": "5.06 N"
+    },
+    {
+      "index": 150,
+      "inside": "99.8",
+      "total": "290 mm",
+      "phase": "At model strain bound",
+      "contact": "At model strain bound",
+      "bulge": "0.26 mm",
+      "shift": "19.5 mm",
+      "bend": "10.3°",
+      "force": "5.06 N"
+    },
+    {
+      "index": 160,
+      "inside": "99.8",
+      "total": "290 mm",
+      "phase": "At model strain bound",
+      "contact": "At model strain bound",
+      "bulge": "0.26 mm",
+      "shift": "19.5 mm",
+      "bend": "10.3°",
+      "force": "5.06 N"
+    },
+    {
+      "index": 180,
+      "inside": "99.8",
+      "total": "290 mm",
+      "phase": "At model strain bound",
+      "contact": "At model strain bound",
+      "bulge": "0.26 mm",
+      "shift": "19.5 mm",
+      "bend": "10.3°",
+      "force": "5.06 N"
+    }
+  ],
+  "readySeconds": 850.125,
+  "chineseLines": [
+    "中文"
+  ],
+  "untranslated": [],
+  "rest": {
+    "inside": "0.0",
+    "total": "290 mm",
+    "phase": "Approaching",
+    "contact": "Prescribed advance",
+    "bulge": "0.00 mm",
+    "shift": "0.0 mm",
+    "bend": "0.0°",
+    "force": "0.00 N"
+  },
+  "peak": {
+    "inside": "99.8",
+    "total": "290 mm",
+    "phase": "At model strain bound",
+    "contact": "At model strain bound",
+    "bulge": "0.26 mm",
+    "shift": "19.5 mm",
+    "bend": "10.3°",
+    "force": "5.06 N"
+  },
+  "active": {
+    "uterus": {
+      "maximum": 0.016989953848404085,
+      "minY": 9.959936141967773e-05,
+      "maxY": 0.01406937837600708
+    },
+    "cervix": {
+      "maximum": 0.0206214563752052,
+      "minY": 0.011727988719940186,
+      "maxY": 0.018619894981384277
+    },
+    "vagina": {
+      "maximum": 0.03767899732765912,
+      "minY": -0.0008489489555358887,
+      "maxY": 0.034276485443115234
+    },
+    "ovaries": {
+      "maximum": 0.00026266229065585056,
+      "minY": 2.682209014892578e-05,
+      "maxY": 0.0001246929168701172
+    },
+    "tubes": {
+      "maximum": 0.0004774765437157291,
+      "minY": 1.6629695892333984e-05,
+      "maxY": 0.00033867359161376953
+    },
+    "bladder": {
+      "maximum": 0.0007073484610852772,
+      "minY": 0.00028377771377563477,
+      "maxY": 0.000644981861114502
+    },
+    "rectum": {
+      "maximum": 0.000634009647802231,
+      "minY": 0.00010406970977783203,
+      "maxY": 0.0005508065223693848
+    },
+    "sacrum": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "pubis": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "uterosacral-right": {
+      "maximum": 0.0007502163589013037,
+      "minY": 5.602836608886719e-05,
+      "maxY": 0.0006323456764221191
+    },
+    "cardinal-right": {
+      "maximum": 0.0007468256908206528,
+      "minY": 6.61611557006836e-05,
+      "maxY": 0.000642240047454834
+    },
+    "uterosacral-left": {
+      "maximum": 0.0006620604972533767,
+      "minY": 6.681680679321289e-05,
+      "maxY": 0.0005593299865722656
+    },
+    "cardinal-left": {
+      "maximum": 0.0006974210187411742,
+      "minY": 5.137920379638672e-05,
+      "maxY": 0.0006057024002075195
+    }
+  },
+  "released": {
+    "inside": "91.0",
+    "total": "290 mm",
+    "phase": "At model strain bound",
+    "contact": "At model strain bound",
+    "bulge": "0.30 mm",
+    "shift": "13.4 mm",
+    "bend": "7.3°",
+    "force": "2.39 N"
+  },
+  "releasedChanges": {
+    "uterus": {
+      "maximum": 0.0140740049609859,
+      "minY": 0.0010812878608703613,
+      "maxY": 0.011287391185760498
+    },
+    "cervix": {
+      "maximum": 0.016051863322587706,
+      "minY": 0.008357882499694824,
+      "maxY": 0.014141082763671875
+    },
+    "vagina": {
+      "maximum": 0.03429370076925487,
+      "minY": -0.002290785312652588,
+      "maxY": 0.03235369920730591
+    },
+    "ovaries": {
+      "maximum": 0.00029628222257057274,
+      "minY": 2.7000904083251953e-05,
+      "maxY": 0.0001424551010131836
+    },
+    "tubes": {
+      "maximum": 0.0005304742278185433,
+      "minY": 1.5139579772949219e-05,
+      "maxY": 0.0003578066825866699
+    },
+    "bladder": {
+      "maximum": 0.0007763611323473116,
+      "minY": 0.0002987384796142578,
+      "maxY": 0.000652015209197998
+    },
+    "rectum": {
+      "maximum": 0.000682806367333204,
+      "minY": 0.00011205673217773438,
+      "maxY": 0.0005500316619873047
+    },
+    "sacrum": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "pubis": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "uterosacral-right": {
+      "maximum": 0.000810070835967404,
+      "minY": 5.7637691497802734e-05,
+      "maxY": 0.0006328225135803223
+    },
+    "cardinal-right": {
+      "maximum": 0.0008119603215483576,
+      "minY": 7.194280624389648e-05,
+      "maxY": 0.00064849853515625
+    },
+    "uterosacral-left": {
+      "maximum": 0.0007184845541491165,
+      "minY": 6.908178329467773e-05,
+      "maxY": 0.0005599260330200195
+    },
+    "cardinal-left": {
+      "maximum": 0.0007624868826759249,
+      "minY": 5.429983139038086e-05,
+      "maxY": 0.0006133317947387695
+    }
+  },
+  "rendererMemory": [
+    {
+      "geometries": 0,
+      "textures": 0
+    },
+    {
+      "geometries": 26,
+      "textures": 1
+    }
+  ],
+  "seconds": 857.0629999998491
+}

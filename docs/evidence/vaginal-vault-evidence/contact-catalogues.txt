@@ -1,0 +1,15 @@
+(node:21588) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ vaginal prescribed playback retains all 24 profiles and never assigns a prop tip to the cervix or uterus (5956.3795ms)
+✔ all 24 original profiles use bounded uterine contact without shrinking or crossing the fundal boundary (1310.8326ms)
+✔ all 24 bowel profiles keep contact constraints, finite energy and complete withdrawal (7031.8118ms)
+✔ prescribed bowel playback advances all 24 original profiles to the requested depth and withdraws (23256.5258ms)
+✔ prescribed uterus playback advances all 24 original profiles to the requested depth and withdraws (1606.8737ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 40389.2418

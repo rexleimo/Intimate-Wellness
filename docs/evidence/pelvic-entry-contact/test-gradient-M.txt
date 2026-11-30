@@ -1,0 +1,11 @@
+(node:31628) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic shell catalogue gradient/M retains original geometry, local contact and complete withdrawal (15704.5002ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16468.1784

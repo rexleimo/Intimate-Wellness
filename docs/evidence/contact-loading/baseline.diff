@@ -1,0 +1,273 @@
+--- before/app/contact-mechanics.ts
+
++++ app/contact-mechanics.ts
+
+@@ -160,8 +160,9 @@
+
+   };
+ }
+ 
++/** Progress observers may read the growing timeline after each frame; its arrays remain owned by the solver. */
+ export function solveContactTimeline(anatomy: ContactRoute, profile: ContactProfile, settings: ContactSettings, loading: ContactLoading = 'force',
+-  onProgress?: (completed: number, total: number) => void): ContactTimeline {
++  onProgress?: (completed: number, total: number, partial: ContactTimeline) => void): ContactTimeline {
+   const solver = createContactSolver(anatomy, profile, settings, loading), frames: ContactFrame[] = [];
+   const target = Math.min(profile.length + 0.008, solver.end + 0.001);
+   let maxAdvance = 0, peakFrame = 0;
+@@ -186,7 +187,7 @@
+
+       if (frame.abdomenPoints && previous.abdomenPoints && frame.abdomenPoints.every((value, i) => value === previous.abdomenPoints![i])) frame.abdomenPoints = previous.abdomenPoints;
+     }
+     frames.push(frame);
+-    if (index % 5 === 0 || index === CONTACT_STEPS) onProgress?.(index + 1, CONTACT_STEPS + 1);
++    onProgress?.(index + 1, CONTACT_STEPS + 1, { frames, maxAdvance, peakFrame, routeLength: anatomy.length });
+   }
+   return { frames, maxAdvance, peakFrame, routeLength: anatomy.length };
+ }
+--- before/app/contact-simulation.worker.ts
+
++++ app/contact-simulation.worker.ts
+
+@@ -1,13 +1,18 @@
+
+ import { solveContactTimeline } from './contact-mechanics.ts';
+ import type { ContactRoute, ContactLoading, ContactProfile, ContactSettings, ContactTimeline } from './contact-types.ts';
+ export type ContactRequest = { anatomy: ContactRoute } | { id: number; profile: ContactProfile; settings: ContactSettings; loading: ContactLoading };
+-export type ContactReply = { id: number } & ({ timeline: ContactTimeline } | { completed: number; total: number } | { error: string });
++export type ContactReply = { id: number } & ({ timeline: ContactTimeline } | { completed: number; total: number; partial: ContactTimeline } | { error: string });
+ let anatomy: ContactRoute;
+ self.addEventListener('message', ({ data }: MessageEvent<ContactRequest>) => {
+   try {
+     if ('anatomy' in data) { anatomy = data.anatomy; return; }
+-    const timeline = solveContactTimeline(anatomy, data.profile, data.settings, data.loading, (completed, total) => {
+-      self.postMessage({ id: data.id, completed, total } satisfies ContactReply);
++    let delivered = 0, lastDelivery = performance.now();
++    const timeline = solveContactTimeline(anatomy, data.profile, data.settings, data.loading, (completed, total, partial) => {
++      const now = performance.now();
++      if (completed === total || delivered && completed - delivered < 5 && now - lastDelivery < 100) return;
++      // Copy only new frames. Transferring these buffers would detach the solver's retained state.
++      self.postMessage({ id: data.id, completed, total, partial: { ...partial, frames: partial.frames.slice(delivered) } } satisfies ContactReply);
++      delivered = completed; lastDelivery = now;
+     });
+     const buffers = new Set<ArrayBuffer>();
+     for (const frame of timeline.frames) {
+--- before/app/use-contact-simulation.ts
+
++++ app/use-contact-simulation.ts
+
+@@ -1,6 +1,6 @@
+
+ import { useEffect, useRef, useState } from 'react';
+ import type { Mold } from './pelvic-mold.ts';
+-import type { ContactAnatomy, ContactLoading, ContactSettings, ContactTimeline } from './contact-types.ts';
++import type { ContactAnatomy, ContactFrame, ContactLoading, ContactSettings, ContactTimeline } from './contact-types.ts';
+ import type { ContactReply, ContactRequest } from './contact-simulation.worker.ts';
+ type Job = { mold: Mold; settings: ContactSettings; loading: ContactLoading };
+ type Progress = { job: Job; value: number };
+@@ -26,7 +26,7 @@
+
+   const cache = useRef({ anatomy, entries: new Map<string, { timeline: ContactTimeline; bytes: number }>() });
+   useEffect(() => {
+     if (cache.current.anatomy !== anatomy) cache.current = { anatomy, entries: new Map() };
+-    let worker: Worker | undefined, active: { job: Job; id: number; key: string } | undefined, serial = 0;
++    let worker: Worker | undefined, active: { job: Job; id: number; key: string; frames: ContactFrame[] } | undefined, serial = 0;
+     const fail = (cause: unknown) => { console.warn('Contact simulation unavailable', cause); setError(true); active = undefined; worker?.terminate(); worker = undefined; };
+     function connect() {
+       const instance = new Worker(new URL('./contact-simulation.worker.ts', import.meta.url), { type: 'module' });
+@@ -34,7 +34,11 @@
+
+       instance.onmessage = ({ data }: MessageEvent<ContactReply>) => {
+         if (worker !== instance || !active || active.id !== data.id) return;
+         if ('error' in data) { fail(data.error); return; }
+-        if ('completed' in data) { setProgress({ job: active.job, value: data.completed / data.total }); return; }
++        if ('completed' in data) {
++          active.frames = [...active.frames, ...data.partial.frames];
++          setProgress({ job: active.job, value: data.completed / data.total });
++          setResult({ job: active.job, anatomy, timeline: { ...data.partial, frames: active.frames } }); return;
++        }
+         const { key, job: finished } = active, entries = cache.current.entries;
+         const bytes = timelineBytes(data.timeline);
+         if (bytes <= CACHE_BYTES) {
+@@ -44,6 +48,7 @@
+
+             const oldest = entries.keys().next().value!; used -= entries.get(oldest)!.bytes; entries.delete(oldest);
+           }
+         }
++        setProgress({ job: finished, value: 1 });
+         setResult({ job: finished, anatomy, timeline: data.timeline }); active = undefined;
+       };
+       instance.onerror = event => { if (worker === instance) fail(event.message); };
+@@ -59,10 +64,11 @@
+
+         const key = jobKey(next), entries = cache.current.entries, cached = entries.get(key);
+         if (cached) {
+           entries.delete(key); entries.set(key, cached);
++          setProgress({ job: next, value: 1 });
+           setResult({ job: next, anatomy, timeline: cached.timeline }); return;
+         }
+         if (!worker) connect();
+-        const id = ++serial; active = { job: next, id, key };
++        const id = ++serial; active = { job: next, id, key, frames: [] };
+         setProgress({ job: next, value: 0 });
+         const { length, rings, rigid } = next.mold;
+         worker!.postMessage({ id, profile: { length, rigid, rings: rings.map(({ height, radius }) => ({ height, radius })) }, settings: next.settings, loading: next.loading } satisfies ContactRequest);
+@@ -76,6 +82,7 @@
+
+     return () => window.clearTimeout(timer);
+   }, [anatomy, job, attempt]);
+   return { result, pending: result?.job !== job || result?.anatomy !== anatomy,
++    preparing: progress?.job !== job || progress.value < 1,
+     progress: progress?.job === job ? progress.value : 0, error,
+     retry: () => { setError(false); setAttempt(value => value + 1); } };
+ }
+--- before/app/contact-study.tsx
+
++++ app/contact-study.tsx
+
+@@ -77,8 +77,9 @@
+
+   const drawFrame = useRef<(index: number) => void>(null), scale = useRef(1);
+   const sizes = molds[family](), selectedMold = sizes.get(size)!;
+   const job = useMemo(() => ({ mold: selectedMold, settings, loading }), [selectedMold, settings, loading]);
+-  const { result, pending, progress: calculationProgress, error, retry } = useContactSimulation(anatomy, job);
+-  const timeline = result?.timeline, frame = timeline?.frames[step], mold = result?.job.mold ?? selectedMold;
++  const { result, pending, preparing, progress: calculationProgress, error, retry } = useContactSimulation(anatomy, job);
++  const timeline = result?.timeline, availableStep = Math.max(0, (timeline?.frames.length ?? 1) - 1);
++  const frame = timeline?.frames[Math.min(step, availableStep)], mold = result?.job.mold ?? selectedMold;
+   const stop = useCallback(() => { setPlaying(false); setStep(stepRef.current); }, [setPlaying, setStep]);
+   useEffect(() => {
+     const change = () => { setStep(stepRef.current); setVisible(!document.hidden); };
+@@ -92,7 +93,7 @@
+
+   }, [anatomy, viewAttempt, stop]);
+   useEffect(() => {
+     if (!timeline || !result) return;
+-    drawFrame.current = index => viewport.current?.update({ frame: timeline.frames[index], mold: result.job.mold, entryAngle: result.job.settings.angle, xray, context, cutaway, framing, path, showAbdomen, abdomenScale, selected, language });
++    drawFrame.current = index => viewport.current?.update({ frame: timeline.frames[Math.min(index, availableStep)], mold: result.job.mold, entryAngle: result.job.settings.angle, xray, context, cutaway, framing, path, showAbdomen, abdomenScale, selected, language });
+     drawFrame.current(stepRef.current);
+     return () => { drawFrame.current = null; };
+   }, [timeline, result, xray, context, cutaway, framing, path, showAbdomen, abdomenScale, selected, language, viewAttempt]);
+@@ -102,19 +103,20 @@
+
+     let token = 0, lastReadout = started;
+     const tick = (now: number) => {
+       if (document.hidden) return;
+-      const next = playbackStep(offset, started, now, speed, loop);
++      const next = Math.min(availableStep, playbackStep(offset, started, now, speed, loop));
+       scale.current = chooseScale(now); viewport.current?.setRenderScale(scale.current);
+       if (next !== stepRef.current) { stepRef.current = next; drawFrame.current?.(next); }
++      if (preparing && next === availableStep) { setStep(next); return; }
+       if (!loop && next === CONTACT_STEPS) { stop(); return; }
+       if (now - lastReadout >= 125) { setStep(next); lastReadout = now; }
+       token = requestAnimationFrame(tick);
+     };
+     token = requestAnimationFrame(tick);
+     return () => { cancelAnimationFrame(token); viewport.current?.setRenderScale(1); };
+-  }, [playing, pending, visible, speed, loop, viewError, stop]);
++  }, [playing, pending, preparing, availableStep, visible, speed, loop, viewError, stop]);
+   const seek = useCallback((next: number) => {
+-    stepRef.current = next; stop(); drawFrame.current?.(next);
+-  }, [stop]);
++    stepRef.current = Math.min(next, availableStep); stop(); drawFrame.current?.(stepRef.current);
++  }, [availableStep, stop]);
+   const chooseFamily = useCallback((next: MoldFamily) => {
+     seek(0); const nextSizes = molds[next]();
+     onSelectionChange({ family: next, size: nextSizes.has(size) ? size : nextSizes.has('M') ? 'M' : nextSizes.keys().next().value! });
+@@ -146,7 +148,7 @@
+
+       minimum: Math.min(...stations.map(station => station.radius)), maximum: Math.max(...stations.map(station => station.radius)), station: stations[0] };
+   }), [anatomy]);
+ 
+-  return <section className="pelvic-study organ-study contact-study" lang={language} data-contact-module={anatomy.module} data-contact-loading={result?.job.loading} data-solved-drive={result?.job.settings.drive} data-solved-angle={result?.job.settings.angle}>
++  return <section className="pelvic-study organ-study contact-study" lang={language} data-contact-module={anatomy.module} data-contact-loading={result?.job.loading} data-solved-drive={result?.job.settings.drive} data-solved-angle={result?.job.settings.angle} data-contact-ready-frames={pending ? 0 : timeline?.frames.length ?? 0}>
+     <div className="pelvic-shell">
+       <header className="pelvic-header">
+         <div className="pelvic-heading-row"><h1>{t(anatomy.module === 'uterus' ? '阴道、宫颈与子宫接触示意' : '肠道道具接触模拟')}</h1><StudyLanguageControl/></div>
+@@ -169,9 +171,9 @@
+
+           <div className="organ-stage contact-stage">
+             <div className="organ-canvas" ref={host}/>
+             {(pending || error || viewError) && <div className="contact-status" role={error || viewError ? 'alert' : 'status'}>
+-               <p>{t(viewError ? '3D 视图已中断，动画已暂停。' : error ? '模拟计算失败。' : '正在准备整段动画…')}{!error && !viewError && ` ${Math.round(calculationProgress * 100)}%`}</p>
++               <p>{t(viewError ? '3D 视图已中断，动画已暂停。' : error ? '模拟计算失败。' : '正在准备动画…')}{!error && !viewError && ` ${Math.round(calculationProgress * 100)}%`}</p>
+                {!error && !viewError && <><progress aria-label={t('计算进度')} value={calculationProgress} max={1}/>
+-                 <small>{t('准备完成后，播放和拖动进度无需重新计算。')}</small></>}
++                  <small>{t('已完成部分可播放，后续内容准备中。')}</small></>}
+               {(error || viewError) && <Button variant="outline" onClick={() => { if (viewError) { setViewError(false); setViewAttempt(value => value + 1); } else retry(); }}>{t('重试')}</Button>}
+             </div>}
+              <div className="organ-live" data-snap><span>{t('当前阶段')}</span><strong data-contact-phase>{t(anatomy.pelvic && frame?.blocked ? contactState : frame?.phase ?? '静息')}</strong>
+@@ -193,9 +195,14 @@
+
+               <strong>{t('壁面与支撑参数尚未用人体实测校准。')}</strong>
+            </p>}
+            {shape?.sectionFold && <p className="contact-loading-note" data-geometric-fold>{t('当前局部弯曲半径小于道具截面半径，形状仅可用于路径定位，不能解释为可实现的材料形变。')}</p>}
+-          <section className="pelvic-timeline" aria-label={t('推进时间轴')} data-snap>
++           <section className="pelvic-timeline" aria-label={t('推进时间轴')} data-snap>
++             {preparing && !pending && !error && !viewError && <div className="contact-preparation" role="status">
++               <span>{t(playing && step >= availableStep ? '正在等待后续动画…' : '正在准备后续动画…')} {Math.round(calculationProgress * 100)}%</span>
++               <progress aria-label={t('计算进度')} value={calculationProgress} max={1}/>
++               <small>{t('已完成部分可播放，后续内容准备中。')}</small>
++             </div>}
+             <div className="pelvic-transport">
+-              <Button className="pelvic-play" disabled={!timeline || pending || error || viewError} onClick={() => {
++              <Button className="pelvic-play" disabled={!timeline || availableStep === 0 || pending || error || viewError} onClick={() => {
+                 if (playing) stop(); else { if (stepRef.current === CONTACT_STEPS) seek(0); setPlaying(true); }
+               }}>{playing ? <Pause/> : <Play/>}{t(playing ? '暂停' : '播放')}</Button>
+               <Button variant="ghost" aria-label={t('复位')} onClick={reset}><RotateCcw/></Button>
+@@ -204,7 +211,7 @@
+
+             </div>
+             <input id="contact-progress" type="range" min={0} max={CONTACT_STEPS} value={step} disabled={!timeline || pending} onChange={event => seek(event.target.valueAsNumber)}/>
+             <div className="pelvic-chapters">{[['起点', 0], ['最大接触', timeline?.peakFrame ?? 160], ['停留', 180], ['退出中', 215], ['回弹', 280]] .map(([label, index]) =>
+-              <button type="button" key={label} disabled={!timeline || pending} onClick={() => seek(Number(index))}>{t(String(label))}</button>)}</div>
++              <button type="button" key={label} disabled={!timeline || pending || (label === '最大接触' ? preparing : Number(index) > availableStep)} onClick={() => seek(Number(index))}>{t(String(label))}</button>)}</div>
+           </section>
+            <ContactReadouts rows={rows} frame={frame} selected={selected} onSelect={id => setSelected(value => value === id ? null : id)}/>
+            <ContactMedicalEvidence pelvic={Boolean(anatomy.pelvic)}/>
+--- before/app/pelvic-embedded-contact.ts
+
++++ app/pelvic-embedded-contact.ts
+
+@@ -18,6 +18,7 @@
+
+   private samples: Sample[] = [];
+   private active: number[] = [];
+   private regions: Region[] = [];
++  private profileGeometry?: { length: number; segments: number; rings: Float64Array; radii: Float64Array; radius: number };
+   lambda: Float64Array;
+ 
+   constructor(parts: { part: ContactPart; vertices: PelvicEmbedding[] }[]) {
+@@ -68,15 +69,28 @@
+
+     this.lambda = new Float64Array(this.samples.length);
+   }
+ 
+-  query({ system, rod, points, profile, query, contact, solve, refresh, penetrationsOnly, updateRod }: ContactQuery) {
+-    const bounds = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
+-    const radius = Math.max(...profile.rings.map(ring => ring.radius)) + 0.002;
+-    const spacing = profile.length / (points.length - 1), radii = new Float64Array(points.length - 1);
++  private geometry(profile: ContactProfile, segments: number) {
++    const cached = this.profileGeometry;
++    let unchanged = cached?.length === profile.length && cached.segments === segments && cached.rings.length === profile.rings.length * 2;
++    for (let index = 0; unchanged && index < profile.rings.length; index++) {
++      const ring = profile.rings[index];
++      unchanged = cached!.rings[index * 2] === ring.height && cached!.rings[index * 2 + 1] === ring.radius;
++    }
++    if (unchanged) return cached!;
++    const spacing = profile.length / segments, radii = new Float64Array(segments);
+     for (let index = 0; index < radii.length; index++) radii[index] = Math.max(profileRadius(profile, index * spacing), profileRadius(profile, (index + 1) * spacing));
+     for (const ring of profile.rings) {
+       const index = Math.min(radii.length - 1, Math.max(0, Math.floor(ring.height / spacing)));
+       radii[index] = Math.max(radii[index], ring.radius);
+     }
++    return this.profileGeometry = { length: profile.length, segments, radii,
++      rings: Float64Array.from(profile.rings.flatMap(ring => [ring.height, ring.radius])),
++      radius: Math.max(...profile.rings.map(ring => ring.radius)) + 0.002 };
++  }
++
++  query({ system, rod, points, profile, query, contact, solve, refresh, penetrationsOnly, updateRod }: ContactQuery) {
++    const bounds = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
++    const { radius, radii } = this.geometry(profile, points.length - 1);
+     query.setRadii(radii);
+     for (const point of points) for (let axis = 0; axis < 3; axis++) {
+       bounds[axis] = Math.min(bounds[axis], point[axis] - radius); bounds[axis + 3] = Math.max(bounds[axis + 3], point[axis] + radius);

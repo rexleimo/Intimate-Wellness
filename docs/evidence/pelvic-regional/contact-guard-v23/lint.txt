@@ -1,0 +1,17 @@
+
+> human-atlas@0.1.0 lint
+> oxlint app tests/pelvic-study.test.mjs tests/organ-study.test.mjs tests/contact-mechanics.test.mjs tests/pelvic-contact.test.mjs tests/contact-streaming.test.mjs tests/pelvic-wasm.test.mjs tests/contact-computation.test.mjs tests/helpers/contact-worker.mjs scripts/benchmark-pelvic-wasm.mjs scripts/helpers/rapier-soft-contact-probe.mjs
+
+
+  ! eslint(no-unused-vars): Variable 'aspect' is declared but never used. Unused variables should start with a '_'.
+     ,-[app/scene.tsx:99:10]
+  98 |   const fit=(view:string,extent=0)=>{
+  99 |    const aspect=camera.aspect,mobile=el.clientWidth<768,normalDistance=mobile?Math.max(4.5,1.8*el.clientHeight/Math.max(160,el.clientHeight-350)/(2*Math.tan(T.MathUtils.degToRad(camera.fov/2)))):4;
+     :          ^^^|^^
+     :             `-- 'aspect' is declared here
+ 100 |    const reservedHeight=mobile?350:270;const availableAspect=Math.max(.35,(el.clientWidth-(mobile?40:340))/Math.max(160,el.clientHeight-reservedHeight));const atlasDistance=Math.max(packingHeight,packingWidth/availableAspect)/(2*Math.tan(T.MathUtils.degToRad(camera.fov/2)))*(el.clientHeight/Math.max(160,el.clientHeight-reservedHeight))*1.08;
+     `----
+  help: Consider removing this declaration.
+
+Found 1 warning and 0 errors.
+Finished in 66ms on 110 files with 96 rules using 12 threads.

@@ -1,0 +1,74 @@
+[
+  {
+    "path": "app/pelvic-elastic-system.ts",
+    "lines": [
+      1,
+      127
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/pelvic-contact-solver.ts",
+    "lines": [
+      1,
+      304
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/pelvic-contact-surface.ts",
+    "lines": [
+      1,
+      62
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-mechanics.ts",
+    "lines": [
+      1,
+      191
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-simulation.worker.ts",
+    "lines": [
+      1,
+      21
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/use-contact-simulation.ts",
+    "lines": [
+      1,
+      80
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-study.tsx",
+    "lines": [
+      1,
+      296
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-study.css",
+    "lines": [
+      1,
+      48
+    ],
+    "status": "changed"
+  },
+  {
+    "path": "app/contact-i18n.ts",
+    "lines": [
+      1,
+      83
+    ],
+    "status": "changed"
+  }
+]

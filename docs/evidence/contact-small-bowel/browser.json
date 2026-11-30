@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "straightLengthMM": 1000,
+  "straightShaftDiameterMM": 30,
+  "straightTip": "Terminal ileum",
+  "silverLengthMM": 1500,
+  "silverTip": "Ileum",
+  "bulgeMM": 3.24,
+  "renderedSkin": {
+    "visible": true,
+    "maximumShiftMM": 16.221516243681148
+  },
+  "reboundBulgeMM": 0.0,
+  "forceModeStaysOutsideSmallBowel": true,
+  "mobileNoOverflow": true,
+  "oldRendererGeometries": [
+    0,
+    13
+  ],
+  "pageErrors": []
+}

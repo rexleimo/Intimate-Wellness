@@ -1,0 +1,12 @@
+(node:2332) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ full-length playback continues past the contact limit, reaches the base and loops along the unchanged atlas (17686.3958ms)
+✔ the skin surface bulges locally, lags the tool, and relaxes after withdrawal (930.9205ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21704.4125

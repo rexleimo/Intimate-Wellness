@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "complete": false,
+  "sourceFilesVerified": 36,
+  "diagnosticArtifactsVerified": 89,
+  "newPreviewArtifacts": [
+    {
+      "path": "docs/evidence/pelvic-regional/landmark-binding-v21/nswt-landmark-preview-setup.py",
+      "sha256": "32298c21304e310c0a808dd830e235f977fe129a2ac1eba573a5a442c10bc0c6",
+      "bytes": 822
+    },
+    {
+      "path": "docs/evidence/pelvic-regional/landmark-binding-v21/nswt-landmark-preview-check.mjs",
+      "sha256": "f3214615805466e508b3dcc83dac92464c3ca2d58c9ede909a54cfa12339f264",
+      "bytes": 4164
+    },
+    {
+      "path": "docs/evidence/pelvic-regional/landmark-binding-v21/nswt-landmark-preview-check.json",
+      "sha256": "48cd9b9b032bc8f65429814a21303308e3d5e512f81d343d2acfa05a4e3e40c8",
+      "bytes": 2523
+    },
+    {
+      "path": "docs/evidence/pelvic-regional/landmark-binding-v21/nswt-landmark-preview-frame.json",
+      "sha256": "5ea4a946d75aa803f808da29b07ffc47ba034e557c884e7ebf5dd68443886144",
+      "bytes": 1303836
+    },
+    {
+      "path": "docs/evidence/pelvic-regional/landmark-binding-v21/nswt-solver-landmark-preview.ts.txt",
+      "sha256": "120b3543d31ebfcf23761d1cf22cb823e0ee9c1585a570609241200741cc4874",
+      "bytes": 38467
+    },
+    {
+      "path": "docs/evidence/pelvic-regional/landmark-binding-v21/nswt-landmark-viewport-check.py",
+      "sha256": "7b2e27321c2bf7fd242d10551d0d076b6ce7ec1b34a6c188c1fdcf55f796cba5",
+      "bytes": 7747
+    },
+    {
+      "path": "docs/evidence/pelvic-regional/landmark-binding-v21/nswt-close-diagnostic-round.py",
+      "sha256": "015d3a2716baba305502267942b4b5280d2b6d07c1b32f2d233cc1072b6f03bb",
+      "bytes": 3763
+    }
+  ],
+  "testGroups": {
+    "regional": 16,
+    "primitive": 15,
+    "force-clock": 1
+  },
+  "localDocumentLinksChecked": 33,
+  "overallEffect": "REJECTED",
+  "graphLimit": "Relevant source targets unindexed; no Git metadata; direct source and consumer review used."
+}

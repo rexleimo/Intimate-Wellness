@@ -1,0 +1,13 @@
+{
+  "status": "CAPTURED",
+  "family": "clear",
+  "size": "M",
+  "peakFrame": 153,
+  "maxAdvance": 0.08861528762064178,
+  "inside": 0.08861528762064178,
+  "residual": 0.000007076732119193352,
+  "limit": null,
+  "bulge": 0.0007622781558893621,
+  "seconds": 822.2818192,
+  "scope": "Current v23 saved peak for read-only viewport and bone diagnostics; not effect acceptance."
+}

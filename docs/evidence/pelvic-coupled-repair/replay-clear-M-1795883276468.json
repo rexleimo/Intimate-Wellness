@@ -1,0 +1,73 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/continuation-clear-M-1795883082840.json",
+  "variant": "current",
+  "index": 73,
+  "seconds": 20.016576599999997,
+  "failure": "Error: Diagnostic stop after the first rejected trial",
+  "equilibrium": {
+    "converged": false,
+    "iterations": 0,
+    "maximum": null,
+    "residual": 0.0008954581435303977,
+    "trace": [
+      {
+        "iteration": 0,
+        "maximum": 0.09036771858591912,
+        "rows": 6625,
+        "primal": 1.0049367581705239e-7,
+        "dual": 0.0002742125062128367,
+        "stationarity": 0.050694976518884945,
+        "linearConverged": false,
+        "cg": 8233,
+        "factorizations": 72,
+        "bandwidth": 960,
+        "nonzeros": 80592,
+        "innerIterations": 129,
+        "energy": 5.30008013346586e-7
+      },
+      {
+        "reason": "quadratic-nonconvergence",
+        "primal": 1.0049367581705239e-7,
+        "stationarity": 0.0002742125062128367
+      }
+    ]
+  },
+  "rejected": [
+    {
+      "depth": 0.032538656887755105,
+      "result": {
+        "converged": false,
+        "iterations": 0,
+        "maximum": null,
+        "residual": 0.0008954581435303977
+      },
+      "residual": 0.0008954581435303977,
+      "strain": 0.6501042633952266,
+      "bone": 2.459613333991394e-11,
+      "trace": [
+        {
+          "iteration": 0,
+          "maximum": 0.09036771858591912,
+          "rows": 6625,
+          "primal": 1.0049367581705239e-7,
+          "dual": 0.0002742125062128367,
+          "stationarity": 0.050694976518884945,
+          "linearConverged": false,
+          "cg": 8233,
+          "factorizations": 72,
+          "bandwidth": 960,
+          "nonzeros": 80592,
+          "innerIterations": 129,
+          "energy": 5.30008013346586e-7
+        },
+        {
+          "reason": "quadratic-nonconvergence",
+          "primal": 1.0049367581705239e-7,
+          "stationarity": 0.0002742125062128367
+        }
+      ]
+    }
+  ],
+  "elapsed": 0,
+  "expectedElapsed": 0.020833333333333332
+}

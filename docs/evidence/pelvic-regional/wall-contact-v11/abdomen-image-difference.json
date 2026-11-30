@@ -1,0 +1,34 @@
+[
+  {
+    "family": "original",
+    "size": [
+      882,
+      639
+    ],
+    "captionExcluded": 35,
+    "differentPixels": 11916,
+    "differenceBounds": [
+      294,
+      40,
+      665,
+      591
+    ],
+    "maximumChannelDifference": 189
+  },
+  {
+    "family": "clear",
+    "size": [
+      882,
+      639
+    ],
+    "captionExcluded": 35,
+    "differentPixels": 2213,
+    "differenceBounds": [
+      294,
+      55,
+      643,
+      424
+    ],
+    "maximumChannelDifference": 37
+  }
+]

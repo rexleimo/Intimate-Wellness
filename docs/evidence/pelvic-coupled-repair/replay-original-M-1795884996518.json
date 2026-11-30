@@ -1,0 +1,80 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/continuation-original-M-1795884620604.json",
+  "variant": "inexact",
+  "index": 60,
+  "seconds": 48.1033934,
+  "frame": {
+    "advance": 0.04464723032069971,
+    "inside": 0.04464549548016792,
+    "residual": 2.3168105880654438e-8,
+    "rodResidual": 9.035439063609374e-11,
+    "strain": 0.14587348462300054,
+    "boneClearance": -2.2688398367091487e-9,
+    "limit": null
+  },
+  "equilibrium": {
+    "converged": true,
+    "iterations": 7,
+    "maximum": 3.878888246338454e-7,
+    "stationarity": 3.4776087922427267e-7,
+    "residual": 8.838490692325909e-8,
+    "trace": [
+      {
+        "iteration": 4,
+        "maximum": 0.000013466686871209034,
+        "rows": 1072,
+        "primal": 8.838490690155218e-8,
+        "dual": 7.153188805605815e-14,
+        "stationarity": 0.000011532691422182935,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 4,
+        "bandwidth": 963,
+        "nonzeros": 59797,
+        "innerIterations": 1,
+        "energy": 4.225403993932162e-8
+      },
+      {
+        "iteration": 4,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 4.2254043550801405e-8,
+        "merit": 4.2253949303537654e-8,
+        "violation": 8.838490692325909e-8
+      },
+      {
+        "iteration": 5,
+        "maximum": 3.5644518024761825e-7,
+        "rows": 1077,
+        "primal": 8.83871746484809e-8,
+        "dual": 2.9039153484182437e-13,
+        "stationarity": 3.205545313755708e-7,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 3,
+        "bandwidth": 963,
+        "nonzeros": 59797,
+        "innerIterations": 1,
+        "energy": 4.225392105227446e-8
+      },
+      {
+        "iteration": 6,
+        "maximum": 3.878888246338454e-7,
+        "rows": 1077,
+        "primal": 6.022667472645851e-10,
+        "dual": 1.0051974736041556e-13,
+        "stationarity": 3.4776087922427267e-7,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 3,
+        "bandwidth": 963,
+        "nonzeros": 59797,
+        "innerIterations": 2,
+        "energy": 4.225392105227446e-8
+      }
+    ]
+  },
+  "rejected": [],
+  "elapsed": 0.020833333333333925,
+  "expectedElapsed": 0.020833333333333332
+}

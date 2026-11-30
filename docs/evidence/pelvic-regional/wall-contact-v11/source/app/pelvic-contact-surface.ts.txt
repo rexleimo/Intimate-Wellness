@@ -1,0 +1,29 @@
+import type { ContactAnatomy, ContactStation, V3 } from './contact-types.ts';
+import type { createPelvicRegionalSupport } from './pelvic-regional-support.ts';
+import type { createPelvicApicalBody } from './pelvic-apical-body.ts';
+import { pelvicWallPoints } from './pelvic-wall-geometry.ts';
+
+/** Visible organs share the solved surrounding tissue field; the luminal wall uses its own exact contact vertices. */
+export function bindPelvicSurfaces(anatomy: ContactAnatomy, stations: ContactStation[], rest: V3[], support: ReturnType<typeof createPelvicRegionalSupport>, apical: ReturnType<typeof createPelvicApicalBody>) {
+  const wall = anatomy.parts.find(part => part.elasticWall);
+  const bindings = anatomy.parts.filter(part => !part.fixed && !part.elasticWall && !['cervix', 'uterus'].includes(part.id)).map(part => ({ part, vertices: part.points.map(support.bind) }));
+  return (positions: V3[]) => {
+    const result = apical.surfaces();
+    if (wall && positions.some((point, node) => point.some((value, axis) => Math.abs(value - rest[node][axis]) > 1e-8))) {
+      result.set(wall.id, new Float32Array(pelvicWallPoints(positions, stations).flat()));
+    }
+    for (const { part, vertices } of bindings) {
+      let moved = false;
+      const points = new Float32Array(part.points.length * 3);
+      vertices.forEach((binding, vertex) => {
+        const offset = support.offsets(binding);
+        for (let axis = 0; axis < 3; axis++) {
+          points[vertex * 3 + axis] = part.points[vertex][axis] + offset[axis];
+          if (Math.abs(offset[axis]) > 1e-8) moved = true;
+        }
+      });
+      if (moved) result.set(part.id, points);
+    }
+    return result;
+  };
+}

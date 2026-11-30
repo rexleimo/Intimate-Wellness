@@ -1,0 +1,51 @@
+import type { V3 } from 'file:///E:/coding/nswt/app/contact-types.ts';
+import type { PelvicElasticSystem } from 'file:///E:/coding/nswt/app/pelvic-elastic-system.ts';
+
+export type ProjectionRow = { nodes: number[]; gradients: V3[]; gap: number; lambda: number; unilateral: boolean; commit?: (lambda: number) => void };
+export type ProjectionContact = { solve(nodes: number[], gradients: V3[], gap: number, lambda: number, relaxation: number, maximumCorrection: number, commit?: (lambda: number) => void): number };
+
+export class CollectingContact implements ProjectionContact {
+  readonly rows: ProjectionRow[] = [];
+  solve(nodes: number[], gradients: V3[], gap: number, lambda: number, _relaxation: number, _maximumCorrection: number, commit?: (lambda: number) => void) {
+    if (gap < 0 || lambda > 0) this.rows.push({ nodes: [...nodes], gradients: gradients.map(value => [...value] as V3), gap, lambda, unilateral: true, commit });
+    return lambda;
+  }
+}
+
+/** One mass-metric projection of the complete linearized contact/length system. */
+export function projectCoupledConstraints(system: PelvicElasticSystem, constraints: ProjectionRow[], options = { maximumCorrection: .0005, relaxation: .65, sweeps: 1024, tolerance: 1e-8 }) {
+  const mass = system.inverseMass, movement = new Float64Array(system.positions.length);
+  const rows = constraints.map(row => {
+    const mapped = new Map<number,V3>();
+    row.nodes.forEach((node, index) => {
+      const sum = mapped.get(node) ?? [0,0,0];
+      for (let axis=0;axis<3;axis++)sum[axis]+=row.gradients[index][axis];
+      mapped.set(node,sum);
+    });
+    const entries=[...mapped],diagonal=entries.reduce((sum,[node,g])=>sum+mass[node]*(g[0]*g[0]+g[1]*g[1]+g[2]*g[2]),0);
+    return {...row,entries,diagonal};
+  });
+  const lambda=Float64Array.from(rows,row=>row.lambda);
+  const gap=(row:typeof rows[number])=>row.entries.reduce((sum,[node,g])=>sum+g[0]*movement[node*3]+g[1]*movement[node*3+1]+g[2]*movement[node*3+2],row.gap);
+  const residual=()=>rows.reduce((maximum,row,index)=>Math.max(maximum,row.unilateral&&lambda[index]===0?Math.max(0,-gap(row)):Math.abs(gap(row))),0);
+  const initialResidual=residual();let sweeps=0;
+  for(;sweeps<options.sweeps;sweeps++) {
+    for(let index=0;index<rows.length;index++) {
+      const row=rows[index];if(row.diagonal<1e-12)continue;
+      const proposed=lambda[index]-gap(row)/row.diagonal;
+      const next=row.unilateral?Math.max(0,proposed):proposed,change=next-lambda[index];
+      lambda[index]=next;
+      if(change===0)continue;
+      for(const [node,g] of row.entries)for(let axis=0;axis<3;axis++)movement[node*3+axis]+=mass[node]*g[axis]*change;
+    }
+    if(sweeps%8===7&&residual()<=options.tolerance){sweeps++;break;}
+  }
+  let largest=0;
+  for(let node=0;node<mass.length;node++)largest=Math.max(largest,Math.hypot(movement[node*3],movement[node*3+1],movement[node*3+2]));
+  const fraction=Math.min(options.relaxation,options.maximumCorrection/Math.max(1e-30,largest));
+  if(!Number.isFinite(fraction)||!movement.every(Number.isFinite)||!lambda.every(Number.isFinite))return {applied:false,sweeps,initialResidual};
+  for(let at=0;at<movement.length;at++){movement[at]*=fraction;system.positions[at]+=movement[at];}
+  rows.forEach((row,index)=>{lambda[index]=row.lambda+fraction*(lambda[index]-row.lambda);row.commit?.(lambda[index]);});
+  const linearResidual=residual();
+  return {applied:true,sweeps,fraction,initialResidual,linearResidual,converged:linearResidual<=options.tolerance};
+}

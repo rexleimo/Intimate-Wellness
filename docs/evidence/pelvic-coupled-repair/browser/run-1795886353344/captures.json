@@ -1,0 +1,738 @@
+{
+  "complete": false,
+  "visualAcceptance": "PENDING_IMAGE_REVIEW",
+  "cycleReports": [
+    "docs/evidence/pelvic-coupled-repair/clear-M-300-1795886283962.json"
+  ],
+  "cases": [
+    {
+      "spec": "clear-M",
+      "captures": [
+        {
+          "image": "clear-M-advancing-en.png",
+          "frame": 62,
+          "phase": "Advancing",
+          "depth": "16.8 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-start-en.png",
+          "frame": 0,
+          "phase": "Approaching",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-contact-en.png",
+          "frame": 73,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-hold-en.png",
+          "frame": 180,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-withdrawing-en.png",
+          "frame": 215,
+          "phase": "Withdrawing",
+          "depth": "7.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-rebound-en.png",
+          "frame": 280,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-cutaway-en.png",
+          "frame": 73,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-full-prop-en.png",
+          "frame": 73,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-abdomen-1x-en.png",
+          "frame": 73,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-abdomen-5x-en.png",
+          "frame": 73,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-mobile-en.png",
+          "frame": 73,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "image": "clear-M-peak-mobile-zh-CN.png",
+          "frame": 73,
+          "phase": "抵达模型穹窿边界",
+          "depth": "32.1 mm",
+          "language": "zh-CN",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        }
+      ],
+      "playback": [
+        {
+          "image": "clear-M-playback-000.png",
+          "frame": 9,
+          "phase": "Approaching",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-030.png",
+          "frame": 37,
+          "phase": "Advancing",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-060.png",
+          "frame": 66,
+          "phase": "Advancing",
+          "depth": "22.7 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-090.png",
+          "frame": 99,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-120.png",
+          "frame": 132,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-150.png",
+          "frame": 154,
+          "phase": "At the modeled vaginal vault",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-180.png",
+          "frame": 200,
+          "phase": "Withdrawing",
+          "depth": "20.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-210.png",
+          "frame": 213,
+          "phase": "Withdrawing",
+          "depth": "10.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-240.png",
+          "frame": 246,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-270.png",
+          "frame": 275,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-300.png",
+          "frame": 300,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        }
+      ],
+      "playbackTrace": [
+        {
+          "frame": 0,
+          "milliseconds": 13619.599999904633,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 3,
+          "milliseconds": 13860.799999952316,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 6,
+          "milliseconds": 13991,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 9,
+          "milliseconds": 14141.199999809265,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 13,
+          "milliseconds": 14289.099999904633,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 16,
+          "milliseconds": 14417.099999904633,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 20,
+          "milliseconds": 14559.399999856949,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 23,
+          "milliseconds": 14713.099999904633,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 27,
+          "milliseconds": 14864.099999904633,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 30,
+          "milliseconds": 14988.099999904633,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 33,
+          "milliseconds": 15118.599999904633,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 37,
+          "milliseconds": 15259.699999809265,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 40,
+          "milliseconds": 15398.699999809265,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 44,
+          "milliseconds": 15547.799999952316,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 47,
+          "milliseconds": 15683.899999856949,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 50,
+          "milliseconds": 15814.399999856949,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 53,
+          "milliseconds": 15952.799999952316,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 57,
+          "milliseconds": 16100.399999856949,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 60,
+          "milliseconds": 16237.099999904633,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 63,
+          "milliseconds": 16378.399999856949,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 66,
+          "milliseconds": 16486.89999985695,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 70,
+          "milliseconds": 16645.5,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 73,
+          "milliseconds": 16786.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 76,
+          "milliseconds": 16899,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 79,
+          "milliseconds": 17041.199999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 83,
+          "milliseconds": 17190.599999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 86,
+          "milliseconds": 17305.099999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 90,
+          "milliseconds": 17460.099999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 93,
+          "milliseconds": 17598.5,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 96,
+          "milliseconds": 17723.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 99,
+          "milliseconds": 17873.5,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 103,
+          "milliseconds": 18016.299999952316,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 106,
+          "milliseconds": 18131.799999952316,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 109,
+          "milliseconds": 18284.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 112,
+          "milliseconds": 18410.299999952316,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 115,
+          "milliseconds": 18536.5,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 119,
+          "milliseconds": 18689.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 122,
+          "milliseconds": 18831.199999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 125,
+          "milliseconds": 18956.5,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 128,
+          "milliseconds": 19073.099999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 132,
+          "milliseconds": 19264.599999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 135,
+          "milliseconds": 19375.099999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 139,
+          "milliseconds": 19522.099999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 142,
+          "milliseconds": 19649.5,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 145,
+          "milliseconds": 19770.599999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 148,
+          "milliseconds": 19916.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 151,
+          "milliseconds": 20033.799999952316,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 154,
+          "milliseconds": 20175.799999952316,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 158,
+          "milliseconds": 20314.199999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 161,
+          "milliseconds": 20436.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 164,
+          "milliseconds": 20577.199999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 167,
+          "milliseconds": 20697.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 171,
+          "milliseconds": 20849,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 174,
+          "milliseconds": 20978.699999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 177,
+          "milliseconds": 21096.799999952316,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 180,
+          "milliseconds": 21255.39999985695,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 184,
+          "milliseconds": 21395.199999809265,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 187,
+          "milliseconds": 21550.599999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 190,
+          "milliseconds": 21670.599999904633,
+          "phase": "At the modeled vaginal vault"
+        },
+        {
+          "frame": 193,
+          "milliseconds": 21783.199999809265,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 197,
+          "milliseconds": 21934.5,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 200,
+          "milliseconds": 22069.599999904633,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 203,
+          "milliseconds": 22197.199999809265,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 206,
+          "milliseconds": 22311.89999985695,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 210,
+          "milliseconds": 22456.5,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 213,
+          "milliseconds": 22607,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 216,
+          "milliseconds": 22739.099999904633,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 219,
+          "milliseconds": 22867.099999904633,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 222,
+          "milliseconds": 22995.299999952316,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 226,
+          "milliseconds": 23149.599999904633,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 229,
+          "milliseconds": 23292.199999809265,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 233,
+          "milliseconds": 23435.799999952316,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 236,
+          "milliseconds": 23568.099999904633,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 239,
+          "milliseconds": 23696.099999904633,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 242,
+          "milliseconds": 23809,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 246,
+          "milliseconds": 23981.699999809265,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 249,
+          "milliseconds": 24112.699999809265,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 252,
+          "milliseconds": 24256.89999985695,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 256,
+          "milliseconds": 24381.599999904633,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 259,
+          "milliseconds": 24516.299999952316,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 262,
+          "milliseconds": 24651.89999985695,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 265,
+          "milliseconds": 24776.199999809265,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 269,
+          "milliseconds": 24938.199999809265,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 272,
+          "milliseconds": 25072.599999904633,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 275,
+          "milliseconds": 25183.299999952316,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 278,
+          "milliseconds": 25323.39999985695,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 281,
+          "milliseconds": 25439.099999904633,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 285,
+          "milliseconds": 25588.599999904633,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 289,
+          "milliseconds": 25768.799999952316,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 292,
+          "milliseconds": 25899.199999809265,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 295,
+          "milliseconds": 26030,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 299,
+          "milliseconds": 26178.199999809265,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 300,
+          "milliseconds": 26232.199999809265,
+          "phase": "Rebound"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "video": "video\\193566a6f4e76e90b924b4de88272a73.webm"
+}

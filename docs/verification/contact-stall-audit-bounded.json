@@ -1,0 +1,52 @@
+{
+  "backend": "typescript",
+  "statePath": "C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-probe-M-85-v14-debug-0.00125-state.json",
+  "reports": [
+    {
+      "name": "hold",
+      "scope": "Current equations replayed from saved original-M frame-85 state; not a complete cycle or exact live-browser frame.",
+      "requestedDelta": 0,
+      "wallMilliseconds": 2008.7181,
+      "error": "Contact computation failed (step-timeout) at frame 85 after 2008.5 ms",
+      "actual": {
+        "notRead": "Aborted computation control rejects further numerical work"
+      },
+      "stats": {
+        "iterations": 138,
+        "lastIteration": 137,
+        "advances": 1,
+        "holds": 0,
+        "contactPasses": 138,
+        "wallVisits": 213906,
+        "embeddedVisits": 781733,
+        "stabilizationSweeps": 0,
+        "rejections": 0,
+        "elasticMilliseconds": 54.572200000002795,
+        "embeddedMilliseconds": 468.747800000001
+      }
+    },
+    {
+      "name": "withdrawal",
+      "scope": "Current equations replayed from saved original-M frame-85 state; not a complete cycle or exact live-browser frame.",
+      "requestedDelta": -0.001,
+      "wallMilliseconds": 2010.1921000000002,
+      "error": "Contact computation failed (step-timeout) at frame 85 after 2010.0 ms",
+      "actual": {
+        "notRead": "Aborted computation control rejects further numerical work"
+      },
+      "stats": {
+        "iterations": 160,
+        "lastIteration": 159,
+        "advances": 1,
+        "holds": 0,
+        "contactPasses": 161,
+        "wallVisits": 248192,
+        "embeddedVisits": 875719,
+        "stabilizationSweeps": 1,
+        "rejections": 0,
+        "elasticMilliseconds": 42.083099999995284,
+        "embeddedMilliseconds": 430.7168000000015
+      }
+    }
+  ]
+}

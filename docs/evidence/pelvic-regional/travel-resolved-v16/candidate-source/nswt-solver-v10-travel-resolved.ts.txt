@@ -1,0 +1,458 @@
+import { add, clamp, cross, dot, length, mix, mul, sub, unit } from 'file:///E:/coding/nswt/app/contact-math.ts';
+import { entranceDirection, profileRadius, profileVolume } from 'file:///E:/coding/nswt/app/contact-profile.ts';
+import { PelvicElasticSystem } from 'file:///E:/coding/nswt/app/pelvic-elastic-system.ts';
+import { bindPelvicSurfaces } from 'file:///E:/coding/nswt/app/pelvic-contact-surface.ts';
+import { pelvicCapNormal, pelvicRimRadiusLimit, pelvicWallAreas, pelvicWallGeometry, PELVIC_ROWS as ROWS, PELVIC_SIDES as SIDES } from 'file:///E:/coding/nswt/app/pelvic-wall-geometry.ts';
+import { pelvicWallContactSamples, projectPelvicRimVector } from 'file:///E:/coding/nswt/app/pelvic-wall-contact.ts';
+import { PelvicRodQuery } from 'file:///E:/coding/nswt/app/pelvic-rod-query.ts';
+import { createPelvicRegionalSupport } from 'file:///E:/coding/nswt/app/pelvic-regional-support.ts';
+import { createPelvicCapQuery } from 'file:///E:/coding/nswt/app/pelvic-cap-contact.ts';
+import { createPelvicApicalBody } from 'file:///E:/coding/nswt/app/pelvic-apical-body.ts';
+import { PelvicRodContact } from 'file:///E:/coding/nswt/app/pelvic-rod-contact.ts';
+import type { ContactAnatomy, ContactFrame, ContactLoading, ContactProfile, ContactRoute, ContactSettings, V3 } from 'file:///E:/coding/nswt/app/contact-types.ts';
+
+const ITERATIONS = 160, DT = 1 / 120, CONTACT_TOLERANCE = 0.0001, POSITION_TOLERANCE = 0.000001;
+
+export function pelvicConstraintLimit(state: { finite: boolean; residual: number; rodResidual: number; volume: number; strainRatio: number }): ContactFrame['limit'] {
+  if (!state.finite || state.residual > CONTACT_TOLERANCE || state.rodResidual > 0.001 || state.volume <= 0) return 'solver';
+  return state.strainRatio > 1 ? 'strain' : null;
+}
+
+export function createPelvicContactSolver(anatomy: ContactRoute, profile: ContactProfile, settings: ContactSettings, loading: ContactLoading) {
+  if (!anatomy.pelvic || !anatomy.parts) throw new Error('Pelvic surface data unavailable');
+  // A rigid prop cannot yield to contact; allow its wall constraints more iterations at the same tolerance.
+  // Contact and active material bounds converge slowly near the vault. Extra iterations change the numerical budget only.
+  const baseIterations = profile.rigid ? ITERATIONS * 2 : ITERATIONS, iterationLimit = baseIterations * 16;
+  const system = new PelvicElasticSystem(), source = anatomy.stations, entry = source[0];
+  const direction = entranceDirection(source, settings.angle), normal = unit(sub(entry.normal, mul(direction, dot(entry.normal, direction))));
+  const { rows, inner } = pelvicWallGeometry(source, anatomy.pelvic.sections!, anatomy.pelvic.fornix);
+  const areas = pelvicWallAreas(inner), rest: V3[] = [], shell: number[][] = [];
+  const perimeters = rows.map((_station, row) => inner.slice(row * SIDES, (row + 1) * SIDES).reduce((sum, point, side, ring) => sum + length(sub(point, ring[(side + 1) % SIDES])), 0));
+  const spans = rows.map((_station, row) => areas.slice(row * SIDES, (row + 1) * SIDES).reduce((sum, area) => sum + area, 0) / perimeters[row]);
+  rows.forEach((station, row) => {
+    shell[row] = [];
+    for (let side = 0; side < SIDES; side++) {
+      const point = inner[row * SIDES + side];
+      rest.push(point);
+      const node = system.add(point, 1000 * station.thickness * areas[row * SIDES + side]);
+      shell[row].push(node);
+    }
+  });
+  shell.forEach((nodes, row) => nodes.forEach((node, side) => {
+    const station = rows[row], nextSide = (side + 1) % SIDES;
+    const width = length(sub(rest[nodes[nextSide]], rest[node]));
+    const materialWidth = Math.max(width, (anatomy.pelvic!.materialPerimeters?.[source.indexOf(station)] ?? anatomy.pelvic!.materialPerimeter) / SIDES);
+    const young = station.young * settings.stiffness;
+    system.edge(node, nodes[nextSide], young * station.thickness * spans[row] / materialWidth, { length: materialWidth, tensionOnly: true });
+    if (row) {
+      const axialLength = Math.max(rows[row].arc - rows[row - 1].arc, length(sub(rest[shell[row - 1][side]], rest[node]))), span = Math.max(1e-6, axialLength);
+      system.edge(shell[row - 1][side], node, young * station.thickness * width / span, { length: axialLength, tensionOnly: true });
+      const diagonal = Math.max(length(sub(rest[shell[row - 1][side]], rest[nodes[nextSide]])),
+        length(sub(rest[shell[row - 1][nextSide]], rest[node])), Math.hypot(span, materialWidth));
+      system.edge(shell[row - 1][side], nodes[nextSide], young * station.thickness * width / span * 0.175, { length: diagonal, tensionOnly: true });
+      system.edge(shell[row - 1][nextSide], node, young * station.thickness * width / span * 0.175, { length: diagonal, tensionOnly: true });
+      if (row > 1) system.bend(shell[row - 2][side], shell[row - 1][side], node, young * station.thickness ** 3 * width / (12 * span ** 3));
+    }
+  }));
+  // The collar belongs to the stiffer cervical face. Diametral fibers keep its contact disk regular under load.
+  const collar = shell.at(-1)!;
+  collar.forEach((node, side) => {
+    const other = collar[(side + SIDES / 2) % SIDES];
+    if (side < SIDES / 2) system.edge(node, other, 80000 * settings.stiffness * rows.at(-1)!.thickness * 0.004 / length(sub(rest[node], rest[other])));
+  });
+  const shellCount = rest.length;
+  const apical = createPelvicApicalBody(system, anatomy as ContactAnatomy, collar, settings.stiffness);
+  const support = createPelvicRegionalSupport(system, anatomy as ContactAnatomy, shell, settings.stiffness, apical.nodes);
+  const rodFirst = system.inverseMass.length, rodCount = Math.min(49, Math.max(17, Math.ceil(profile.length / 0.009) + 1));
+  const spacing = profile.length / (rodCount - 1), rod: number[] = [];
+  let command = -0.018;
+  for (let index = 0; index < rodCount; index++) {
+    rod.push(system.add(add(entry.point, mul(direction, command - profile.length + index * spacing)),
+      profile.rigid || index < 2 ? 0 : 1000 * profileVolume(profile, (index - 0.5) * spacing, (index + 0.5) * spacing)));
+    if (index) system.edge(rod[index - 1], rod[index]);
+    if (index > 1) {
+      const inertia = Math.PI * Math.max(0.001, profileRadius(profile, (index - 1) * spacing)) ** 4 / 4;
+      system.bend(rod[index - 2], rod[index - 1], rod[index], settings.rodYoung * inertia / spacing ** 3);
+    }
+  }
+  const rodMasses = rod.map(node => system.inverseMass[node]);
+  const materialRodContact = new PelvicRodContact(system, rod, vector => projectPelvicRimVector(vector, entry.tangent));
+  let rodContact = new PelvicRodContact(system, rod);
+  const surfaces = bindPelvicSurfaces(anatomy as ContactAnatomy, rows, rest, support, apical);
+  const wallSamples = pelvicWallContactSamples(rows);
+  const capHeights = [...new Set([...profile.rings.map(ring => ring.height), ...rod.map((_node, index) => index * spacing),
+    ...Array.from({ length: Math.ceil(profile.length / 0.002) + 1 }, (_, index) => Math.min(profile.length, index * 0.002))])].sort((a, b) => a - b);
+  const capSamples = capHeights.map(height => {
+    const segment = Math.min(rodCount - 2, Math.floor(height / spacing));
+    const nodes = [...shell.at(-1)!, rod[segment], rod[segment + 1]], gradients: V3[] = nodes.map(() => [0, 0, 0]);
+    return { segment, weight: Math.min(1, height / spacing - segment), radius: profileRadius(profile, height), nodes, gradients };
+  });
+  let wallLambda = new Float64Array(wallSamples.length), capLambda = new Float64Array(capSamples.length);
+  const wallForces = new Float64Array(wallSamples.length);
+  const allSamples = wallSamples.map((_sample, index) => index);
+  let activeSamples = allSamples;
+  let lastRootReaction: V3 = [0, 0, 0], lastNormal = 0, lastResidual = 0;
+  let timeStep = DT;
+  let motionSign = 1;
+  let integratedTime = 0;
+  const tissueEdges = system.edges.filter(edge => edge.a < shellCount && edge.b < shellCount);
+  for (const edge of tissueEdges) {
+    const limit = Math.min(rows[Math.floor(edge.a / SIDES)].strainLimit, rows[Math.floor(edge.b / SIDES)].strainLimit);
+    system.limitLength(edge.a, edge.b, edge.rest * (1 + limit) * (1 - 1e-12));
+  }
+  const entryMaximumPerimeter = system.lengthLimits.filter(limit => limit.a < SIDES && limit.b < SIDES).reduce((sum, limit) => sum + limit.maximum, 0);
+  const entryRadiusLimit = pelvicRimRadiusLimit(entryMaximumPerimeter, SIDES);
+  const rodEdges = system.edges.filter(edge => edge.a >= rodFirst);
+  const rodLengthResidual = () => rodEdges.reduce((maximum, edge) => Math.max(maximum,
+    Math.abs(length(sub(system.point(edge.a), system.point(edge.b))) / edge.rest - 1)), 0);
+  const strainRatio = () => tissueEdges.reduce((maximum, edge) => {
+    const limit = Math.min(rows[Math.floor(edge.a / SIDES)].strainLimit, rows[Math.floor(edge.b / SIDES)].strainLimit);
+    return Math.max(maximum, (length(sub(system.point(edge.a), system.point(edge.b))) / edge.rest - 1) / limit);
+  }, apical.strainRatio());
+
+  const center = (row: number): V3 => {
+    let x = 0, y = 0, z = 0;
+    for (const node of shell[row]) { const at = node * 3; x += system.positions[at]; y += system.positions[at + 1]; z += system.positions[at + 2]; }
+    return [x * (1 / SIDES), y * (1 / SIDES), z * (1 / SIDES)];
+  };
+  function pinRod(depth: number) {
+    rod.forEach((node, index) => {
+      const arc = depth - profile.length + index * spacing;
+      // The external shaft is held along the feed direction; the internal shaft bends freely.
+      const guided = profile.rigid || index < 2 || arc < -0.005;
+      system.inverseMass[node] = guided ? 0 : rodMasses[index];
+      if (guided) system.pin(node, add(entry.point, mul(direction, arc)));
+    });
+  }
+  function projectEntrance() {
+    for (const node of shell[0]) {
+      const offset = dot(sub(system.point(node), entry.point), entry.tangent);
+      for (let axis = 0; axis < 3; axis++) system.positions[node * 3 + axis] -= entry.tangent[axis] * offset;
+    }
+    const shift = sub(entry.point, center(0));
+    for (const node of shell[0]) for (let axis = 0; axis < 3; axis++) system.positions[node * 3 + axis] += shift[axis];
+  }
+  function projectCervicalFace() {
+    const nodes = shell.at(-1)!, total = nodes.reduce((sum, node) => sum + 1 / system.inverseMass[node], 0);
+    const middle = nodes.reduce((sum, node) => add(sum, mul(system.point(node), 1 / (system.inverseMass[node] * total))), [0, 0, 0] as V3);
+    const axis = pelvicCapNormal(nodes.map(node => system.point(node)), middle, anatomy.pelvic!.fornix?.axis ?? rows.at(-1)!.tangent);
+    // Reduced cervical face: a planar membrane may translate, rotate and expand, while the surrounding fornices bend.
+    for (const node of nodes) {
+      const distance = dot(sub(system.point(node), middle), axis);
+      for (let component = 0; component < 3; component++) system.positions[node * 3 + component] -= distance * axis[component];
+    }
+  }
+  const rodPoints = rod.map(node => system.point(node)), rodQuery = new PelvicRodQuery(rodPoints, spacing);
+  function refreshRod() {
+    const changed: number[] = [];
+    rod.forEach((node, index) => {
+      const at = node * 3;
+      if (rodPoints[index][0] === system.positions[at] && rodPoints[index][1] === system.positions[at + 1] && rodPoints[index][2] === system.positions[at + 2]) return;
+      rodPoints[index][0] = system.positions[at]; rodPoints[index][1] = system.positions[at + 1]; rodPoints[index][2] = system.positions[at + 2];
+      changed.push(index);
+    });
+    if (changed.length) rodQuery.refreshMany(changed);
+  }
+  function contacts(solve: boolean, refresh = false, penetrationsOnly = false) {
+    let residual = 0, normalForce = 0, wallResidual = 0, capResidual = 0, worstWall = -1, worstRod = -1;
+    const root: V3 = [0, 0, 0];
+    if (!solve) wallForces.fill(0);
+    refreshRod();
+    const candidates: number[] | undefined = refresh ? [] : undefined;
+    (solve && !refresh ? activeSamples : allSamples).forEach(index => {
+      const sample = wallSamples[index];
+      const midpoint = sample.point(system.positions);
+      const hit = rodQuery.closest(midpoint);
+      if (!hit) { if (solve) wallLambda[index] = 0; return; }
+      const radius = profileRadius(profile, hit.height);
+      if (radius <= 0) { if (solve) wallLambda[index] = 0; return; }
+        const offset = sub(midpoint, hit.point), radial = sub(offset, mul(hit.tangent, dot(offset, hit.tangent)));
+        const distance = length(radial), outward = distance > 1e-9 ? mul(radial, 1 / distance) : rows[Math.floor(sample.nodes[0] / SIDES)].normal;
+        const gap = distance - radius;
+        if (gap < 0.002 || wallLambda[index] > 0) candidates?.push(index);
+        if (gap >= 0 && (wallLambda[index] === 0 || solve && penetrationsOnly)) return;
+        const epsilon = Math.min(0.0001, spacing / 4), low = Math.max(0, hit.height - epsilon), high = Math.min(profile.length, hit.height + epsilon);
+        const slope = (profileRadius(profile, high) - profileRadius(profile, low)) / Math.max(1e-9, high - low);
+        const gradient = sub(outward, mul(hit.tangent, slope));
+        const r0 = rod[hit.segment], r1 = rod[hit.segment + 1];
+        if (solve) {
+          const count = sample.tissueNodes.length;
+          sample.projectGradient(gradient);
+          sample.constraintNodes[count] = r0; sample.constraintNodes[count + 1] = r1;
+          for (let component = 0; component < 3; component++) {
+            sample.gradients[count][component] = gradient[component] * (hit.weight - 1);
+            sample.gradients[count + 1][component] = gradient[component] * -hit.weight;
+          }
+          wallLambda[index] = rodContact.solve(sample.constraintNodes, sample.gradients, gap, wallLambda[index], 0.65, 0.0005);
+          if (system.inverseMass[r0] || system.inverseMass[r1]) refreshRod();
+          return;
+        }
+        residual = Math.max(residual, -gap);
+        if (-gap > wallResidual) { wallResidual = -gap; worstWall = index; }
+        const force = wallLambda[index] / (timeStep * timeStep);
+        wallForces[index] = force * length(gradient);
+        normalForce += force * length(gradient);
+        if (system.inverseMass[r0] === 0) for (let axis = 0; axis < 3; axis++) root[axis] += force * gradient[axis] * (hit.weight - 1);
+        if (system.inverseMass[r1] === 0) for (let axis = 0; axis < 3; axis++) root[axis] -= force * gradient[axis] * hit.weight;
+    });
+    if (candidates) activeSamples = candidates;
+    const nodes = shell.at(-1)!;
+    const reference = anatomy.pelvic!.fornix?.axis ?? rows.at(-1)!.tangent;
+    const capState = () => {
+      const ring = nodes.map(node => system.point(node)), middle = center(ROWS - 1);
+      return { ring, middle, bound: Math.max(...ring.map(point => length(sub(point, middle)))) };
+    };
+    let cap = capState(), capQuery = createPelvicCapQuery(cap.ring, reference);
+    capSamples.forEach(({ segment, weight, radius, nodes: constraintNodes, gradients }, index) => {
+      const r0 = rod[segment], r1 = rod[segment + 1];
+      const point = mix(rodPoints[segment], rodPoints[segment + 1], weight), offset = sub(point, cap.middle);
+      if (length(offset) > cap.bound + radius && dot(offset, reference) < 0) { if (solve) capLambda[index] = 0; return; }
+      const hit = capQuery(point);
+      const tangent = unit(sub(rodPoints[segment + 1], rodPoints[segment]));
+      const extent = radius * Math.sqrt(Math.max(0, 1 - dot(tangent, hit.normal) ** 2));
+      const gap = hit.distance - extent;
+      if (solve && penetrationsOnly && gap >= 0) return;
+      if (solve) {
+        for (let at = 0; at < nodes.length; at++) for (let component = 0; component < 3; component++) gradients[at][component] = hit.normal[component] * -hit.weights[at];
+        for (let component = 0; component < 3; component++) {
+          gradients[nodes.length][component] = hit.normal[component] * (1 - weight);
+          gradients[nodes.length + 1][component] = hit.normal[component] * weight;
+        }
+        const previous = capLambda[index];
+        capLambda[index] = rodContact.solve(constraintNodes, gradients, gap, previous, 0.65, 0.0005);
+        // A changed face multiplier can move the collar; subsequent samples must use its new geometry.
+        if (capLambda[index] !== previous) { cap = capState(); capQuery = createPelvicCapQuery(cap.ring, reference); }
+        if (system.inverseMass[r0] || system.inverseMass[r1]) refreshRod();
+        return;
+      }
+      residual = Math.max(residual, -gap);
+      if (-gap > capResidual) { capResidual = -gap; worstRod = index; }
+      const force = capLambda[index] / (timeStep * timeStep); normalForce += force;
+      for (let component = 0; component < 3; component++) {
+        if (system.inverseMass[r0] === 0) root[component] += force * hit.normal[component] * (1 - weight);
+        if (system.inverseMass[r1] === 0) root[component] += force * hit.normal[component] * weight;
+      }
+    });
+    const embedded = apical.contact.query({ system, rod, points: rodPoints, profile, query: rodQuery, contact: rodContact,
+      solve, refresh, penetrationsOnly, dt: timeStep, updateRod: refreshRod });
+    residual = Math.max(residual, embedded.residual); normalForce += embedded.normalForce;
+    for (let axis = 0; axis < 3; axis++) root[axis] += embedded.root[axis];
+    return { residual: Math.max(0, residual), normalForce, root, wallResidual, capResidual, embeddedResidual: embedded.residual, worstWall, worstRod };
+  }
+  function rootReaction() {
+    const reaction = [...lastRootReaction] as V3;
+    for (const edge of system.edges) {
+      const gradient = unit(sub(system.point(edge.b), system.point(edge.a)));
+      for (const [node, sign] of [[edge.a, -1], [edge.b, 1]]) if (rod.includes(node) && system.inverseMass[node] === 0) {
+        for (let axis = 0; axis < 3; axis++) reaction[axis] += sign * gradient[axis] * edge.lambda / (timeStep * timeStep);
+      }
+    }
+    for (const bend of system.bends) for (const [node, factor] of [[bend.a, 1], [bend.b, -2], [bend.c, 1]]) {
+      if (rod.includes(node) && system.inverseMass[node] === 0) for (let axis = 0; axis < 3; axis++) reaction[axis] += factor * bend.lambda[axis] / (timeStep * timeStep);
+    }
+    return Math.max(0, -dot(reaction, direction) * motionSign);
+  }
+  function stabilizeContacts() {
+    const previousContact = rodContact;
+    rodContact = materialRodContact;
+    try {
+      for (let sweep = 0; sweep < 48; sweep++) {
+        const errors = contacts(false);
+        if (errors.residual <= CONTACT_TOLERANCE / 2 && rodLengthResidual() < 0.001 && strainRatio() <= 1 &&
+          system.minimumVolumeRatio() > 0 && system.positions.every(Number.isFinite)) return true;
+        if (errors.residual > CONTACT_TOLERANCE / 2) contacts(true, sweep % 4 === 0, true);
+        for (let material = 0; material < 8; material++) { system.solveLengthLimits(); projectEntrance(); projectCervicalFace(); }
+        if (!profile.rigid) { system.solveChainLengths(timeStep, rodFirst); system.solveChainLengths(timeStep, rodFirst); }
+      }
+      return contacts(false).residual <= CONTACT_TOLERANCE / 2 && rodLengthResidual() < 0.001 && strainRatio() <= 1 &&
+        system.minimumVolumeRatio() > 0 && system.positions.every(Number.isFinite);
+    } finally {
+      rodContact = previousContact;
+    }
+  }
+  function advance(depth: number) {
+    integratedTime += timeStep;
+    if (depth <= 0 && system.positions.slice(0, rodFirst * 3).every((value, index) => Math.abs(value - system.rest[index]) < 1e-9) &&
+      rod.every((node, index) => length(sub(system.point(node), add(entry.point, mul(direction, command - profile.length + index * spacing)))) < 1e-6)) {
+      rod.forEach((node, index) => system.pin(node, add(entry.point, mul(direction, depth - profile.length + index * spacing))));
+      wallLambda.fill(0); capLambda.fill(0); apical.contact.lambda.fill(0);
+      system.edges.forEach(edge => { edge.lambda = 0; });
+      system.lengthLimits.forEach(limit => { limit.lambda = 0; });
+      system.bends.forEach(bend => { bend.lambda = [0, 0, 0]; });
+      lastResidual = 0; lastNormal = 0; lastRootReaction = [0, 0, 0]; return;
+    }
+    system.predict(timeStep); pinRod(depth); wallLambda.fill(0); capLambda.fill(0); apical.contact.lambda.fill(0);
+    const previousIteration = new Float64Array(system.positions.length);
+    for (let iteration = 0; iteration < iterationLimit; iteration++) {
+      previousIteration.set(system.positions);
+      system.solve(timeStep);
+      system.solveLengthLimits();
+      projectEntrance(); projectCervicalFace();
+      if (!profile.rigid) system.solveChainLengths(timeStep, rodFirst);
+      contacts(true, iteration % 8 === 0);
+      projectEntrance(); projectCervicalFace(); pinRod(depth);
+      if (!profile.rigid) {
+        system.solveChainLengths(timeStep, rodFirst);
+        system.solveChainLengths(timeStep, rodFirst);
+      }
+      system.solveLengthLimits();
+      projectEntrance(); projectCervicalFace();
+      // Resolve contact admissibility after the base elastic phase, retaining mobile rod response.
+      // Failed stabilization restores all mechanics; the next iteration refreshes both contact candidate sets.
+      if (iteration === baseIterations - 1 && rodLengthResidual() < 0.001 && system.minimumVolumeRatio() > 0 && system.positions.every(Number.isFinite)) {
+        const checkpoint = snapshot();
+        if (stabilizeContacts()) break;
+        restore(checkpoint);
+      }
+      if (iteration >= 15 && iteration % 8 === 7 && system.positions.every((value, index) => Math.abs(value - previousIteration[index]) < POSITION_TOLERANCE) &&
+        contacts(false).residual <= CONTACT_TOLERANCE / 2 && rodLengthResidual() < 0.001 && strainRatio() <= 1) break;
+      if (iteration >= baseIterations - 1 && iteration % 8 === 7 && contacts(false).residual < 0.0005 && rodLengthResidual() < 0.001 && strainRatio() <= 1) break;
+    }
+    // Finish sub-millimetre wall gaps around the already solved, length-preserving rod pose.
+    // Large failures are rolled back; contact and material acceptance bounds are unchanged.
+    const remaining = contacts(false).residual;
+    if (remaining > CONTACT_TOLERANCE / 2 && remaining < 0.0005 && rodLengthResidual() < 0.001) {
+      const masses = rod.map(node => system.inverseMass[node]);
+      rod.forEach(node => { system.inverseMass[node] = 0; });
+      for (let iteration = 0; iteration < 48 && contacts(false).residual > CONTACT_TOLERANCE / 2; iteration++) {
+        contacts(true, iteration % 4 === 0, true); system.solveLengthLimits(); projectEntrance(); projectCervicalFace();
+      }
+      rod.forEach((node, index) => { system.inverseMass[node] = masses[index]; });
+    }
+    const result = contacts(false);
+    lastResidual = result.residual; lastNormal = result.normalForce; lastRootReaction = result.root;
+  }
+  function snapshot() { return { positions: [...system.positions], previous: [...system.previous], inverseMass: [...system.inverseMass], previousStep: system.previousStep,
+      command, integratedTime, wallLambda: wallLambda.slice(), capLambda: capLambda.slice(), embeddedLambda: apical.contact.lambda.slice(),
+    edges: system.edges.map(edge => edge.lambda), bends: system.bends.map(bend => [...bend.lambda] as V3),
+    anchors: system.anchors.map(anchor => [...anchor.lambda] as V3), couplings: system.couplings.map(item => [...item.lambda] as V3),
+    volumes: system.volumes.map(item => item.lambda), lengthLimits: system.lengthLimits.map(item => item.lambda),
+    lastResidual, lastNormal, lastRootReaction: [...lastRootReaction] as V3, timeStep }; }
+  function restore(state: ReturnType<typeof snapshot>) {
+    system.positions.splice(0, system.positions.length, ...state.positions); system.previous.splice(0, system.previous.length, ...state.previous);
+    system.inverseMass.splice(0, system.inverseMass.length, ...state.inverseMass);
+    system.previousStep = state.previousStep; command = state.command; integratedTime = state.integratedTime;
+    wallLambda = state.wallLambda; capLambda = state.capLambda;
+    apical.contact.lambda = state.embeddedLambda;
+    system.edges.forEach((edge, index) => { edge.lambda = state.edges[index]; });
+    system.bends.forEach((bend, index) => { bend.lambda = [...state.bends[index]]; });
+    system.anchors.forEach((anchor, index) => { anchor.lambda = [...state.anchors[index]]; });
+    system.couplings.forEach((item, index) => { item.lambda = [...state.couplings[index]]; });
+    system.volumes.forEach((item, index) => { item.lambda = state.volumes[index]; });
+    system.lengthLimits.forEach((item, index) => { item.lambda = state.lengthLimits[index]; });
+    lastResidual = state.lastResidual; lastNormal = state.lastNormal; lastRootReaction = state.lastRootReaction; timeStep = state.timeStep;
+  }
+  function hold(duration: number) {
+    if (duration <= 1e-12) return;
+    const steps = Math.max(1, Math.ceil(duration / DT)); timeStep = duration / steps;
+    for (let step = 0; step < steps; step++) {
+      const held = snapshot(); advance(command);
+      if (constraintLimit()) {
+        const consumed = timeStep; restore(held); integratedTime += consumed;
+        // An inadmissible held substep has zero displacement, so it cannot retain an incoming velocity.
+        system.previous.splice(0, system.previous.length, ...system.positions);
+      }
+    }
+  }
+  function constraintLimit() {
+    return pelvicConstraintLimit({ finite: system.positions.every(Number.isFinite), residual: lastResidual,
+      rodResidual: rodLengthResidual(), volume: system.minimumVolumeRatio(), strainRatio: strainRatio() });
+  }
+  function packPose() {
+    const positions = rod.map(node => system.point(node)), pose = new Float32Array(profile.rings.length * 9);
+    let transported = normal;
+    profile.rings.forEach((ring, index) => {
+      const coordinate = ring.height / spacing, before = Math.min(rod.length - 2, Math.floor(coordinate)), weight = Math.min(1, coordinate - before);
+      const a = positions[before], b = positions[before + 1], point = mix(a, b, weight);
+      const tangent = profile.rigid ? direction : unit(sub(b, a));
+      transported = unit(sub(transported, mul(tangent, dot(transported, tangent))));
+      pose.set([...point, ...transported, ...cross(tangent, transported)], index * 9);
+    });
+    return pose;
+  }
+  globalThis.__pelvicDiagnostic?.({snapshot,restore,system});
+  let stationary: { target: number; dt: number; frame: ContactFrame } | undefined;
+  return { end: profile.length + 0.008, get elapsed() { return integratedTime; },
+    step(requested: number, dt = 1 / 48): ContactFrame {
+      if (!Number.isFinite(requested) || !Number.isFinite(dt) || dt <= 0) throw new Error('Invalid pelvic simulation step');
+      const intended = clamp(requested, -0.018, profile.length + 0.008);
+      // A delayed drive keeps the physical clock and substep travel bound. It must not catch up by shrinking Δt toward zero.
+      const travel = dt * 0.0015 / DT;
+      const target = command + clamp(intended - command, -travel, travel);
+      const steps = Math.max(1, Math.ceil(dt / (DT / 2)), Math.ceil(Math.abs(target - command) / 0.0005));
+      // Memoize only a deterministic failed trial from an exactly motionless state at the same target and time step.
+      // First contact does not create this cache; changed travel or reversal recomputes the system.
+      if (stationary?.target === target && stationary.dt === dt) { integratedTime += dt; return { ...stationary.frame, requested }; }
+      stationary = undefined;
+      const state = snapshot();
+      motionSign = target >= command ? 1 : -1;
+      timeStep = dt / steps;
+      let blocked = false, limit: ContactFrame['limit'] = null;
+      for (let step = 0; step < steps; step++) {
+        const next = command + (target - command) / (steps - step);
+        // A perpendicular rigid section must fit inside the planar rim. This is a geometric impossibility certificate,
+        // not a convergence guess: the bound includes the existing allowed contact residual.
+        if (profile.rigid && settings.angle === 0 && next > 0 && next <= profile.length &&
+          profileRadius(profile, profile.length - next) - CONTACT_TOLERANCE > entryRadiusLimit + 1e-12) {
+          blocked = Math.abs(intended - command) > 1e-8; limit = 'strain'; hold(dt - step * timeStep); break;
+        }
+        const before = snapshot();
+        advance(next);
+        const reaction = rootReaction() + settings.friction * lastNormal;
+        const mechanicalLimit = constraintLimit();
+        if (mechanicalLimit || loading === 'force' && reaction > settings.drive) {
+          const remaining = dt - step * timeStep;
+          restore(before); blocked = Math.abs(intended - command) > 1e-8; limit = mechanicalLimit ?? 'force';
+          hold(remaining);
+          break;
+        }
+        command = next;
+      }
+      const pose = packPose(), field = new Float32Array(source.length * 4), centers = shell.map((_nodes, row) => center(row));
+      let pathLength = 0, strain = 0;
+      centers.forEach((point, index) => { if (index) pathLength += length(sub(point, centers[index - 1])); });
+      const rowStrain = new Float64Array(ROWS);
+      for (const edge of tissueEdges) {
+        const a = Math.floor(edge.a / SIDES), b = Math.floor(edge.b / SIDES);
+        const extension = length(sub(system.point(edge.a), system.point(edge.b))) / edge.rest - 1;
+        rowStrain[a] = Math.max(rowStrain[a], extension); rowStrain[b] = Math.max(rowStrain[b], extension);
+      }
+      contacts(false);
+      const rowLoad = new Float64Array(ROWS), currentAreas = pelvicWallAreas(rest.map((_point, node) => system.point(node)));
+      wallSamples.forEach((sample, index) => sample.nodes.forEach((node, at) => { rowLoad[Math.floor(node / SIDES)] += wallForces[index] * sample.weights[at]; }));
+      rowLoad[ROWS - 1] += capLambda.reduce((sum, value) => sum + value, 0) / (timeStep * timeStep);
+      const rowPressure = rows.map((_station, row) => rowLoad[row] / Math.max(1e-9, currentAreas.slice(row * SIDES, (row + 1) * SIDES).reduce((sum, area) => sum + area, 0)));
+      source.forEach((station, index) => {
+        const row = Math.min(ROWS - 1, Math.round(index / (source.length - 1) * (ROWS - 1)));
+        strain = Math.max(strain, rowStrain[row]);
+        field.set([rowStrain[row] * station.radius, 0, station.radius, rowPressure[row]], index * 4);
+      });
+      let inside = 0, clearance = Infinity;
+      for (let index = 0; index < rod.length - 1; index++) {
+        const a = dot(sub(system.point(rod[index]), entry.point), entry.tangent), b = dot(sub(system.point(rod[index + 1]), entry.point), entry.tangent);
+        inside += spacing * (a >= 0 && b >= 0 ? 1 : a < 0 && b < 0 ? 0 : a >= 0 ? a / (a - b) : b / (b - a));
+      }
+      profile.rings.forEach((ring, index) => {
+        const point = Array.from(pose.subarray(index * 9, index * 9 + 3)) as V3;
+        const n = Array.from(pose.subarray(index * 9 + 3, index * 9 + 6)) as V3, b = Array.from(pose.subarray(index * 9 + 6, index * 9 + 9)) as V3;
+        clearance = Math.min(clearance, dot(sub(point, entry.point), entry.tangent) - ring.radius * Math.hypot(dot(n, entry.tangent), dot(b, entry.tangent)));
+      });
+      inside = clamp(inside, 0, profile.length);
+      const frictionForce = settings.friction * lastNormal, elasticForce = rootReaction();
+      const tip = system.point(rod.at(-1)!), tipOrgan = inside < 1e-7 ? 'outside' : length(sub(tip, centers.at(-1)!)) < 0.018 ? 'fornix' : 'vagina';
+      const frame: ContactFrame = { advance: command, requested, inside, outside: profile.length - inside, fullyInside: clearance >= -1e-7,
+        pose, field, force: elasticForce + frictionForce, elasticForce, bendingForce: 0, frictionForce, dominantOrgan: inside > 0 ? 'vagina' : 'outside',
+        normalForce: lastNormal, elasticEnergy: system.energy(), bendingEnergy: 0, blocked, limit,
+        exceeded: strainRatio() > 1 ? 'strain' : elasticForce + frictionForce > settings.drive ? 'force' : null,
+        strain, tipOrgan, phase: '', residual: lastResidual, ...support.abdomen(), pathLength,
+        vaultLoad: capLambda.reduce((sum, value) => sum + value, 0) / (timeStep * timeStep) + wallSamples.reduce((sum, sample, index) => sum + wallForces[index] *
+          sample.nodes.reduce((weight, node, at) => weight + (node >= (ROWS - 7) * SIDES ? sample.weights[at] : 0), 0), 0),
+        supportVolumeRatio: system.minimumVolumeRatio(),
+        surfacePoints: surfaces(rest.map((_point, node) => system.point(node))), channelCenters: new Float32Array(centers.flat()),
+        contactOutline: new Float32Array(rest.flatMap((_point, node) => system.point(node))) };
+      if (blocked && system.positions.every((value, index) => value === state.positions[index] && value === state.previous[index] && value === system.previous[index])) {
+        stationary = { target, dt, frame };
+      }
+      return frame;
+    } };
+}

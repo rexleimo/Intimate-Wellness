@@ -1,0 +1,102 @@
+{
+  "scope": "Independent rest-versus-loaded vertex containment diagnostic on the saved v16 peak. No simulation changes.",
+  "reports": [
+    {
+      "bone": "pubis",
+      "part": "vagina",
+      "boneTriangles": 5742,
+      "weldedBoundaryOrNonmanifoldEdges": 0,
+      "caveat": null,
+      "restInside": 0,
+      "loadedInside": 4,
+      "newlyInside": 4,
+      "maxLoadedDepth": 0.0006091672786080519,
+      "worst": [
+        {
+          "vertex": 269,
+          "restInside": false,
+          "loadedInside": true,
+          "loadedDepth": 0.0006091672786080519
+        },
+        {
+          "vertex": 66,
+          "restInside": false,
+          "loadedInside": true,
+          "loadedDepth": 0.0004059459003270483
+        },
+        {
+          "vertex": 295,
+          "restInside": false,
+          "loadedInside": true,
+          "loadedDepth": 0.00026959424793489056
+        },
+        {
+          "vertex": 284,
+          "restInside": false,
+          "loadedInside": true,
+          "loadedDepth": 0.00019857726505964908
+        }
+      ]
+    },
+    {
+      "bone": "pubis",
+      "part": "cervix",
+      "boneTriangles": 5742,
+      "weldedBoundaryOrNonmanifoldEdges": 0,
+      "caveat": null,
+      "restInside": 0,
+      "loadedInside": 0,
+      "newlyInside": 0,
+      "maxLoadedDepth": 0,
+      "worst": []
+    },
+    {
+      "bone": "pubis",
+      "part": "uterus",
+      "boneTriangles": 5742,
+      "weldedBoundaryOrNonmanifoldEdges": 0,
+      "caveat": null,
+      "restInside": 0,
+      "loadedInside": 0,
+      "newlyInside": 0,
+      "maxLoadedDepth": 0,
+      "worst": []
+    },
+    {
+      "bone": "sacrum",
+      "part": "vagina",
+      "boneTriangles": 6514,
+      "weldedBoundaryOrNonmanifoldEdges": 0,
+      "caveat": null,
+      "restInside": 0,
+      "loadedInside": 0,
+      "newlyInside": 0,
+      "maxLoadedDepth": 0,
+      "worst": []
+    },
+    {
+      "bone": "sacrum",
+      "part": "cervix",
+      "boneTriangles": 6514,
+      "weldedBoundaryOrNonmanifoldEdges": 0,
+      "caveat": null,
+      "restInside": 0,
+      "loadedInside": 0,
+      "newlyInside": 0,
+      "maxLoadedDepth": 0,
+      "worst": []
+    },
+    {
+      "bone": "sacrum",
+      "part": "uterus",
+      "boneTriangles": 6514,
+      "weldedBoundaryOrNonmanifoldEdges": 0,
+      "caveat": null,
+      "restInside": 0,
+      "loadedInside": 0,
+      "newlyInside": 0,
+      "maxLoadedDepth": 0,
+      "worst": []
+    }
+  ]
+}

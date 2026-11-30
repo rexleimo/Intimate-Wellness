@@ -1,0 +1,43 @@
+{
+  "engine": "@dimforge/rapier3d-compat@0.21.0",
+  "contactTolerance": 0.0001,
+  "result": "REJECTED",
+  "scenarios": [
+    {
+      "shape": "ball",
+      "steps": 120,
+      "physicalSeconds": 0.5,
+      "milliseconds": 254.8446,
+      "maximumPenetration": 0,
+      "firstRejectedStep": null,
+      "finalGap": 0.00029147501840624465
+    },
+    {
+      "shape": "hull",
+      "steps": 120,
+      "physicalSeconds": 0.5,
+      "milliseconds": 1331.2961,
+      "maximumPenetration": 0.0017214044940853028,
+      "firstRejectedStep": 49,
+      "finalGap": -0.00019848708135283643
+    },
+    {
+      "shape": "capsule",
+      "steps": 120,
+      "physicalSeconds": 0.5,
+      "milliseconds": 140.99999999999977,
+      "maximumPenetration": 0,
+      "firstRejectedStep": null,
+      "finalGap": 0.00029987455265871165
+    },
+    {
+      "shape": "cone",
+      "steps": 120,
+      "physicalSeconds": 0.5,
+      "milliseconds": 141.45379999999977,
+      "maximumPenetration": 0.0009619902733971673,
+      "firstRejectedStep": 81,
+      "finalGap": 0.0005558235624979851
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "family": "original",
+  "elapsed": 28458.9491,
+  "max": 0.004175123420796893,
+  "frames": [
+    {
+      "index": 0,
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 0,
+      "pathLength": 0.08054986396762517,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": []
+    },
+    {
+      "index": 60,
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "solver",
+      "strain": 0.843859163730625,
+      "pathLength": 0.08056237151983253,
+      "shape": {
+        "turnDegrees": 0.08542686020923752,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 100,
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "solver",
+      "strain": 0.843859163730625,
+      "pathLength": 0.08056237151983253,
+      "shape": {
+        "turnDegrees": 0.08542686020923752,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 160,
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "solver",
+      "strain": 0.843859163730625,
+      "pathLength": 0.08056237151983253,
+      "shape": {
+        "turnDegrees": 0.08542686020923752,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 190,
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "solver",
+      "strain": 0.843859163730625,
+      "pathLength": 0.08056237151983253,
+      "shape": {
+        "turnDegrees": 0.08542686020923752,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 220,
+      "advance": -0.010194356555879493,
+      "inside": 0,
+      "force": 0.2116547365326536,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 3.6910810541357364e-7,
+      "pathLength": 0.08054985477278515,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder"
+      ]
+    },
+    {
+      "index": 260,
+      "advance": -0.018,
+      "inside": 0,
+      "force": 2.543330189950838e-8,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 8.659739592076221e-15,
+      "pathLength": 0.08054986396762495,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": []
+    },
+    {
+      "index": 300,
+      "advance": -0.018,
+      "inside": 0,
+      "force": 9.254048712480837e-11,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 1.1324274851176597e-14,
+      "pathLength": 0.08054986396762495,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": []
+    }
+  ]
+}

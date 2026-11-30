@@ -1,0 +1,23 @@
+{
+  "variant": "travel-resolved",
+  "baseSourceManifest": "../joint-dual-v14/reviewed-files.json",
+  "candidateFiles": [
+    {
+      "path": "nswt-solver-v10-travel-resolved.ts",
+      "archivePath": "candidate-source/nswt-solver-v10-travel-resolved.ts.txt",
+      "sha256": "35464d86e20ff8fcda7fe5a43b6e1ee22ed41b7734300b5b8b17f49f4194c41f"
+    },
+    {
+      "path": "nswt-mechanics-travel-resolved.ts",
+      "archivePath": "candidate-source/nswt-mechanics-travel-resolved.ts.txt",
+      "sha256": "c906ab8424c473298d62da294be9eca84ff5e6ca61359407a8615ec8b47c7955"
+    },
+    {
+      "path": "nswt-transfer-cycle.mjs",
+      "archivePath": "candidate-source/nswt-transfer-cycle.mjs",
+      "sha256": "60fcea387bdb4292ef3ff3ef9e127c0515bdbbe772111e9fff1fd5b496a3690f"
+    }
+  ],
+  "complete": false,
+  "scope": "Isolated numerical investigation. Current page continues to use joint-dual-v14. No full-cycle or effect pass is implied."
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "Diagnostic only: one hold step from an already-penetrating saved v23 peak; not valid initial-state acceptance.",
+  "milliseconds": 62383.9774,
+  "advance": 0.08861528762064178,
+  "requested": 0.08861528762064178,
+  "limit": "solver",
+  "residual": 0.000007076732119193352,
+  "boneBefore": 0.0006362593873319815,
+  "boneAfter": 0.0006362593873319815,
+  "strain": 1.0017346770873319,
+  "inside": 0.08861528762064178,
+  "bulge": 0.0007622781558893621
+}

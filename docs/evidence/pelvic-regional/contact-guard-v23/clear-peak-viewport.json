@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "complete": false,
+  "scope": "Current v23 clear M saved peak in the actual contact viewport; no simulation or physics change.",
+  "errors": [],
+  "frame": {
+    "advance": 0.08861528762064178,
+    "inside": 0.08861528762064178,
+    "residual": 7.076732119193352e-06,
+    "bulge": 0.0007622781558893621,
+    "limit": null
+  },
+  "disposal": {
+    "resources": 90,
+    "disposed": 90,
+    "unreleased": [],
+    "canvases": 0,
+    "rendererMemory": [
+      {
+        "geometries": 0,
+        "textures": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+(node:42592) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic volume elasticity resists compression without creating net linear momentum (8.9795ms)
+✔ pelvic embedded support transfers equal and opposite corrections to surrounding tissue (0.6445ms)
+✔ pelvic regional bulk transmits wall loading to the atlas abdomen and stays at rest without loading (93.5656ms)
+✔ pelvic fornices surround the cervical collar and share identical rest geometry with the solver (9.7818ms)
+✔ pelvic finite cervical face blocks crossing while its edge permits lateral forniceal contact (1.8414ms)
+✔ pelvic wall thickness stays outside the prop at the recorded forniceal bend (76.6581ms)
+✔ pelvic wall contact gradients include the deformed thickness and constrained entrance (5.9143ms)
+✔ pelvic wall outer contact preserves force and bending moment on its supporting sheet (2.3288ms)
+✔ pelvic apical body carries cervical loading to a deformable uterine surface without prescribing translation (264.2891ms)
+✔ pelvic apical surface embedding preserves a rigid rotation of its solid cage (245.3021ms)
+✔ pelvic embedded organ contact loads its displayed surface and reciprocal solid bindings (5.9241ms)
+✔ pelvic embedded extrapolation retains signed contact weights and conservative motion bounds (0.8279ms)
+✔ pelvic open entrance preserves a planar rim without triangles covering its center (1.1784ms)
+✔ pelvic open entrance polygon has the geometric inradius implied by its material perimeter (0.3733ms)
+✔ pelvic open entrance rejects proven rigid material incompatibility without losing frame time (432.4874ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2232.314
+PROCESS_EXIT_CODE=0

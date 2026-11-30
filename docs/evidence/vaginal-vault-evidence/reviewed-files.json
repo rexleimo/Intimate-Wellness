@@ -1,0 +1,20 @@
+{
+  "app/contact-anatomy.ts": 70,
+  "app/uterine-contact-anatomy.ts": 58,
+  "app/contact-stations.ts": 18,
+  "app/contact-accommodation.ts": 28,
+  "app/contact-mechanics.ts": 187,
+  "app/contact-types.ts": 25,
+  "app/contact-deformation.ts": 86,
+  "app/contact-viewport.ts": 238,
+  "app/contact-pelvic-path.ts": 49,
+  "app/contact-shape-metrics.ts": 27,
+  "app/contact-medical-evidence.tsx": 25,
+  "app/contact-study.tsx": 293,
+  "app/contact-readouts.tsx": 26,
+  "app/use-contact-simulation.ts": 35,
+  "app/pelvic-study.tsx": 500,
+  "app/contact-i18n.ts": 66,
+  "app/contact-study.css": 46,
+  "tests/contact-mechanics.test.mjs": 507
+}

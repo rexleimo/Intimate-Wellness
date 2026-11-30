@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "complete": false,
+  "scope": "Saved rejected v16 state in current viewport; reference binding and disposal only.",
+  "errors": [],
+  "pageText": "Saved v16 state \u8def reference binding check \u8def effect REJECTED",
+  "desktopEnglish": {
+    "markers": [
+      {
+        "id": "entry",
+        "error": 0
+      },
+      {
+        "id": "anterior-fornix",
+        "error": 0
+      },
+      {
+        "id": "posterior-fornix",
+        "error": 0
+      },
+      {
+        "id": "lateral-fornix",
+        "error": 0
+      },
+      {
+        "id": "external",
+        "error": 0
+      },
+      {
+        "id": "internal",
+        "error": 0
+      },
+      {
+        "id": "fundus",
+        "error": 0
+      }
+    ],
+    "lines": [
+      {
+        "points": 35,
+        "error": 0
+      }
+    ],
+    "labels": [
+      {
+        "x": -0.07999999999999971,
+        "y": -0.7985036748260863,
+        "finite": true
+      },
+      {
+        "x": -0.07999999999999971,
+        "y": 0.21099702359531922,
+        "finite": true
+      },
+      {
+        "x": -0.07999999999999975,
+        "y": 0.5089639665565209,
+        "finite": true
+      },
+      {
+        "x": -0.07999999999999965,
+        "y": 0.12912202359532027,
+        "finite": true
+      },
+      {
+        "x": 0.136069997372496,
+        "y": 0.34389698858339324,
+        "finite": true
+      },
+      {
+        "x": 0.08000000000000031,
+        "y": 0.262021988583394,
+        "finite": true
+      },
+      {
+        "x": 0.08000000000000027,
+        "y": 0.1787497576038934,
+        "finite": true
+      }
+    ]
+  },
+  "mobileChinese": {
+    "markers": [
+      {
+        "id": "entry",
+        "error": 0
+      },
+      {
+        "id": "anterior-fornix",
+        "error": 0
+      },
+      {
+        "id": "posterior-fornix",
+        "error": 0
+      },
+      {
+        "id": "lateral-fornix",
+        "error": 0
+      },
+      {
+        "id": "external",
+        "error": 0
+      },
+      {
+        "id": "internal",
+        "error": 0
+      },
+      {
+        "id": "fundus",
+        "error": 0
+      }
+    ],
+    "lines": [
+      {
+        "points": 35,
+        "error": 0
+      }
+    ],
+    "labels": [
+      {
+        "x": -0.14699578942815553,
+        "y": -0.7985036748260858,
+        "finite": true
+      },
+      {
+        "x": -0.08992048192106261,
+        "y": 0.21099702359531994,
+        "finite": true
+      },
+      {
+        "x": -0.07999999999999961,
+        "y": 0.5089639665565201,
+        "finite": true
+      },
+      {
+        "x": -0.07999999999999943,
+        "y": 0.1418005950238912,
+        "finite": true
+      },
+      {
+        "x": 0.34358974358974403,
+        "y": 0.34389698858339296,
+        "finite": true
+      },
+      {
+        "x": 0.0800000000000006,
+        "y": 0.2747005600119638,
+        "finite": true
+      },
+      {
+        "x": 0.08000000000000056,
+        "y": 0.17874975760389256,
+        "finite": true
+      }
+    ]
+  },
+  "disposal": {
+    "resources": 90,
+    "disposed": 90,
+    "unreleased": [],
+    "canvases": 0,
+    "rendererMemory": [
+      {
+        "geometries": 0,
+        "textures": 0
+      }
+    ]
+  }
+}

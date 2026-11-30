@@ -1,0 +1,90 @@
+[
+  {
+    "variant": "v14-debug",
+    "size": "M",
+    "frame": 85,
+    "milliseconds": 30000.4647,
+    "advance": 0.09515190962099127,
+    "elapsed": 0.02083333333333326,
+    "gaps": {
+      "vagina": -4.6259515596598286e-05,
+      "cervix": 1.3432057317727675e-05,
+      "uterus": -1.3255481933621693e-07
+    },
+    "checks": {
+      "completeTime": true,
+      "completeCommand": false,
+      "noFailure": false,
+      "contactResidual": true,
+      "wallStrain": true,
+      "displayedSurfaces": true
+    },
+    "status": "FAIL"
+  },
+  {
+    "variant": "refined",
+    "size": "M",
+    "frame": 85,
+    "milliseconds": 7076.9819,
+    "advance": 0.09556857628765794,
+    "elapsed": 0.02083333333333326,
+    "gaps": {
+      "vagina": -2.9842747654856838e-05,
+      "cervix": -2.1626593385906667e-08,
+      "uterus": -2.388167781515113e-06
+    },
+    "checks": {
+      "completeTime": true,
+      "completeCommand": true,
+      "noFailure": true,
+      "contactResidual": true,
+      "wallStrain": true,
+      "displayedSurfaces": true
+    },
+    "status": "PASS"
+  },
+  {
+    "variant": "refined",
+    "size": "M",
+    "frame": 194,
+    "milliseconds": 5682.4381,
+    "advance": 0.09876942274052479,
+    "elapsed": 0.02083333333333215,
+    "gaps": {
+      "vagina": -3.4011243975423655e-05,
+      "cervix": -2.4689728143432316e-06,
+      "uterus": 0.005287696042619914
+    },
+    "checks": {
+      "completeTime": true,
+      "completeCommand": true,
+      "noFailure": true,
+      "contactResidual": true,
+      "wallStrain": true,
+      "displayedSurfaces": true
+    },
+    "status": "PASS"
+  },
+  {
+    "variant": "adaptive",
+    "size": "M",
+    "frame": 85,
+    "milliseconds": 9088.8547,
+    "advance": 0.09556857628765794,
+    "elapsed": 0.02083333333333348,
+    "gaps": {
+      "vagina": -3.679450360598302e-05,
+      "cervix": 1.60866271023824e-05,
+      "uterus": 2.993969195860466e-06
+    },
+    "checks": {
+      "completeTime": true,
+      "completeCommand": true,
+      "noFailure": true,
+      "contactResidual": true,
+      "wallStrain": true,
+      "displayedSurfaces": true
+    },
+    "status": "PASS"
+  }
+]

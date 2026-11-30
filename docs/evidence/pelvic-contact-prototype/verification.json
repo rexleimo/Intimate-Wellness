@@ -1,0 +1,91 @@
+{
+  "status": "REJECTED",
+  "complete": false,
+  "date": "2026-11-27",
+  "checks": {
+    "npm run check": {
+      "status": "PASS"
+    },
+    "npm run lint": {
+      "status": "PASS",
+      "warnings": [
+        "existing app/scene.tsx:99 unused aspect"
+      ]
+    },
+    "npm run build": {
+      "status": "PASS",
+      "warnings": [
+        "existing large bundle warning"
+      ]
+    },
+    "pelvic contact core": {
+      "status": "PASS",
+      "tests": 6
+    },
+    "pelvic clear catalogue": {
+      "status": "PASS",
+      "profiles": 4
+    },
+    "pelvic original/M": {
+      "status": "PASS"
+    },
+    "pelvic stiffness comparison": {
+      "status": "FAIL",
+      "reason": "No comparable root position with inside > 10 mm"
+    },
+    "legacy contact-core": {
+      "status": "PASS",
+      "tests": 21
+    },
+    "legacy shared": {
+      "status": "PASS",
+      "tests": 2
+    },
+    "legacy catalogue": {
+      "status": "PASS",
+      "tests": 1,
+      "profiles": 24
+    },
+    "legacy organs": {
+      "status": "PASS",
+      "tests": 5
+    },
+    "browser default and clear": {
+      "status": "PASS",
+      "scope": "UI and geometry assertions only; physical behavior rejected"
+    },
+    "browser bowel mode parity": {
+      "status": "PASS",
+      "meshDifferenceM": 0,
+      "bulgeBothMM": 8.49
+    },
+    "npm run test:contact": {
+      "status": "INCOMPLETE",
+      "reason": "55 second tool timeout; focused groups run separately"
+    },
+    "npm test": {
+      "status": "NOT_RUN",
+      "reason": "Known pelvic acceptance failure; no full-suite pass claimed"
+    },
+    "all 24 new pelvic timelines": {
+      "status": "INCOMPLETE",
+      "reason": "Only clear S/M/L/XL and original/M verified on final solver"
+    },
+    "CRG detect_changes": {
+      "status": "INCONCLUSIVE",
+      "reason": "Target source symbols not indexed; no git history; zero risk is not evidence"
+    }
+  },
+  "missing": [
+    "Credible wall unfolding and support model",
+    "Equal-depth bending-stiffness comparison",
+    "Independent displayed triangle mesh penetration verification",
+    "All 24 final pelvic timelines and actual image acceptance"
+  ],
+  "version": {
+    "impact": "patch",
+    "current": "0.1.0",
+    "recommended": "no change until acceptance",
+    "released": false
+  }
+}

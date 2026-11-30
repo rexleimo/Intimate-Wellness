@@ -1,0 +1,40 @@
+{
+  "overallModelAcceptance": "REJECTED",
+  "completePhysiologicalEffect": false,
+  "researchAndContentWork": "verified",
+  "sourceCount": 9,
+  "sourceAccess": "Per-source access and limitations recorded in sources.json.",
+  "engineeringChecks": [
+    {
+      "command": "npm run check",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "exitCode": 0
+    }
+  ],
+  "browserContent": {
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "linksPerLanguage": 9,
+    "pageErrors": [],
+    "numericalTimelineValidated": false
+  },
+  "unchangedNumericalAndRuntimeFiles": 13,
+  "matchesPreviousNumericalSnapshot": true,
+  "documentLinksExist": true,
+  "verdictSections": 4,
+  "fullTestSuiteRun": false,
+  "graph": "Target not indexed; changed symbols unresolved; Git history unavailable. Direct source audit used.",
+  "previousCompletionVerdictSuperseded": true
+}

@@ -1,0 +1,4324 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/replay-original-M-1795919300073.json",
+  "family": "original",
+  "size": "M",
+  "settings": {
+    "drive": 10,
+    "friction": 0.18,
+    "stiffness": 1,
+    "rodYoung": 300000,
+    "angle": 0
+  },
+  "partialStateContinuation": true,
+  "numericalCycleComplete": false,
+  "frames": [
+    {
+      "index": 203,
+      "advance": 0.07074144788161642,
+      "inside": 0.07073039278681562,
+      "residual": 6.252175646713899e-10,
+      "rodResidual": 3.892886013545649e-11,
+      "strain": 0.22352334615147096,
+      "boneClearance": -7.514449910220055e-10,
+      "limit": null,
+      "seconds": 205.08842039999996,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 14,
+        "maximum": 3.542504425333806e-7,
+        "stationarity": 1.5246158952408173e-7,
+        "residual": 7.514449910220055e-10,
+        "trace": [
+          {
+            "iteration": 11,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 3.637194280858365e-7,
+            "merit": 3.6371615919270134e-7,
+            "violation": 7.249412624621473e-10
+          },
+          {
+            "iteration": 12,
+            "maximum": 0.00002691316612142201,
+            "rows": 1545,
+            "primal": 9.853243468832678e-10,
+            "dual": 1.100777683967247e-11,
+            "stationarity": 0.00001958241315638249,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 4,
+            "bandwidth": 966,
+            "nonzeros": 78087,
+            "innerIterations": 21,
+            "energy": 3.6371614942677235e-7
+          },
+          {
+            "iteration": 12,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 3.6371615911544934e-7,
+            "merit": 3.6371575231554113e-7,
+            "violation": 7.514449910220055e-10
+          },
+          {
+            "iteration": 13,
+            "maximum": 3.542504425333806e-7,
+            "rows": 1539,
+            "primal": 8.246079115716549e-10,
+            "dual": 8.160866480947764e-12,
+            "stationarity": 1.5246158952408173e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 966,
+            "nonzeros": 78087,
+            "innerIterations": 2,
+            "energy": 3.637157182335208e-7
+          }
+        ]
+      }
+    },
+    {
+      "index": 204,
+      "advance": 0.06822020955996348,
+      "inside": 0.0681946032987149,
+      "residual": 9.629818378367267e-10,
+      "rodResidual": 1.0946799022804043e-12,
+      "strain": 0.28166442503226774,
+      "boneClearance": -4.8136420907204e-10,
+      "limit": null,
+      "seconds": 216.31695899999997,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 6,
+        "maximum": 0.0000014560679771909347,
+        "stationarity": 2.520492897485431e-7,
+        "residual": 9.629818378367267e-10,
+        "trace": [
+          {
+            "iteration": 3,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.3835143441338064e-7,
+            "merit": 2.3833627380353686e-7,
+            "violation": 9.679505871622379e-10
+          },
+          {
+            "iteration": 4,
+            "maximum": 0.0000047077231869787295,
+            "rows": 1482,
+            "primal": 9.632362929207726e-10,
+            "dual": 5.032313539378266e-12,
+            "stationarity": 0.0000010896615289468718,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 969,
+            "nonzeros": 71643,
+            "innerIterations": 5,
+            "energy": 2.383363540635408e-7
+          },
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.3833627384573975e-7,
+            "merit": 2.3833625452610576e-7,
+            "violation": 9.629818378367267e-10
+          },
+          {
+            "iteration": 5,
+            "maximum": 0.0000014560679771909347,
+            "rows": 1482,
+            "primal": 7.999475635793104e-10,
+            "dual": 9.997140131173325e-12,
+            "stationarity": 2.520492897485431e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 969,
+            "nonzeros": 71643,
+            "innerIterations": 2,
+            "energy": 2.383362862767871e-7
+          }
+        ]
+      }
+    },
+    {
+      "index": 205,
+      "advance": 0.06558638549458315,
+      "inside": 0.06554668515992483,
+      "residual": 2.7563883152962777e-10,
+      "rodResidual": 6.1166627318698374e-12,
+      "strain": 0.30447981620829023,
+      "boneClearance": -1.0307252656450796e-10,
+      "limit": null,
+      "seconds": 219.21686029999995,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 9,
+        "maximum": 3.3285548392949224e-7,
+        "stationarity": 7.335015417476351e-8,
+        "residual": 2.7563883152962777e-10,
+        "trace": [
+          {
+            "iteration": 6,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.0958799713795191e-7,
+            "merit": 2.0958529383455876e-7,
+            "violation": 1.9032886685218539e-10
+          },
+          {
+            "iteration": 7,
+            "maximum": 0.000005801782529633604,
+            "rows": 1404,
+            "primal": 4.4508900459151073e-10,
+            "dual": 2.535410168445491e-12,
+            "stationarity": 0.000005791434299292701,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 4,
+            "bandwidth": 969,
+            "nonzeros": 73079,
+            "innerIterations": 2,
+            "energy": 2.0958530646893097e-7
+          },
+          {
+            "iteration": 7,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.0958529383301602e-7,
+            "merit": 2.0958526961778957e-7,
+            "violation": 2.7563883152962777e-10
+          },
+          {
+            "iteration": 8,
+            "maximum": 3.3285548392949224e-7,
+            "rows": 1408,
+            "primal": 3.2114618256890857e-10,
+            "dual": 1.1052685119603712e-12,
+            "stationarity": 7.335015417476351e-8,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 969,
+            "nonzeros": 72878,
+            "innerIterations": 2,
+            "energy": 2.0958528139177957e-7
+          }
+        ]
+      }
+    },
+    {
+      "index": 206,
+      "advance": 0.062850210753087,
+      "inside": 0.06282397393853774,
+      "residual": 5.514053493638335e-10,
+      "rodResidual": 3.3589131476219336e-10,
+      "strain": 0.2586658653282279,
+      "boneClearance": -5.031581898188266e-11,
+      "limit": null,
+      "seconds": 205.5265843000001,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 7,
+        "maximum": 0.0000010225930390870456,
+        "stationarity": 3.0317448917792595e-7,
+        "residual": 5.514053493638335e-10,
+        "trace": [
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.1703471317901954e-7,
+            "merit": 2.1703125229812976e-7,
+            "violation": 5.890356560905645e-10
+          },
+          {
+            "iteration": 5,
+            "maximum": 0.000014648604651459252,
+            "rows": 1287,
+            "primal": 5.570664245428847e-10,
+            "dual": 3.937973458288672e-12,
+            "stationarity": 0.000005900137064823039,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 5,
+            "bandwidth": 971,
+            "nonzeros": 69964,
+            "innerIterations": 3,
+            "energy": 2.1703128469571713e-7
+          },
+          {
+            "iteration": 5,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.1703125231578732e-7,
+            "merit": 2.1703119153398583e-7,
+            "violation": 5.514053493638335e-10
+          },
+          {
+            "iteration": 6,
+            "maximum": 0.0000010225930390870456,
+            "rows": 1288,
+            "primal": 8.305187667169873e-10,
+            "dual": 9.365197409968022e-13,
+            "stationarity": 3.0317448917792595e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 971,
+            "nonzeros": 69964,
+            "innerIterations": 2,
+            "energy": 2.1703120324406376e-7
+          }
+        ]
+      }
+    },
+    {
+      "index": 207,
+      "advance": 0.06002192040308661,
+      "inside": 0.05999667040997411,
+      "residual": 1.440672496486477e-10,
+      "rodResidual": 8.564438047642398e-11,
+      "strain": 0.25020403278214687,
+      "boneClearance": -9.452706103592243e-10,
+      "limit": null,
+      "seconds": 275.62679579999997,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 11,
+        "maximum": 0.0000010080523897802384,
+        "stationarity": 4.474997820468653e-7,
+        "residual": 9.452706103592243e-10,
+        "trace": [
+          {
+            "iteration": 8,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.4611062679109619e-7,
+            "merit": 1.4611057638981854e-7,
+            "violation": 9.441166152653223e-10
+          },
+          {
+            "iteration": 9,
+            "maximum": 0.000004919953011556338,
+            "rows": 1504,
+            "primal": 9.456555242005393e-10,
+            "dual": 2.8673171452169557e-12,
+            "stationarity": 0.0000025736059818567347,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 4,
+            "bandwidth": 963,
+            "nonzeros": 69609,
+            "innerIterations": 7,
+            "energy": 1.461105698009258e-7
+          },
+          {
+            "iteration": 9,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.4611057641637106e-7,
+            "merit": 1.4611055988513148e-7,
+            "violation": 9.452706103592243e-10
+          },
+          {
+            "iteration": 10,
+            "maximum": 0.0000010080523897802384,
+            "rows": 1504,
+            "primal": 9.47757065009154e-10,
+            "dual": 2.6853305125713642e-12,
+            "stationarity": 4.474997820468653e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 963,
+            "nonzeros": 69609,
+            "innerIterations": 3,
+            "energy": 1.461105545708087e-7
+          }
+        ]
+      }
+    },
+    {
+      "index": 208,
+      "advance": 0.057111749512193576,
+      "inside": 0.05707489094406742,
+      "residual": 7.076525224830937e-10,
+      "rodResidual": 1.7035262089848402e-12,
+      "strain": 0.2829730128250072,
+      "boneClearance": -6.315818049309932e-10,
+      "limit": null,
+      "seconds": 112.55671599999978,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 14,
+        "maximum": 0.0000026410357153305866,
+        "stationarity": 9.209285058876244e-7,
+        "residual": 7.076525224830937e-10,
+        "trace": [
+          {
+            "iteration": 11,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.3753336268249548e-7,
+            "merit": 1.3753335077032278e-7,
+            "violation": 9.186053720454168e-10
+          },
+          {
+            "iteration": 12,
+            "maximum": 0.0000035828989118229666,
+            "rows": 1317,
+            "primal": 7.302954524732911e-10,
+            "dual": 1.343623375471381e-12,
+            "stationarity": 0.000001268675482062686,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 968,
+            "nonzeros": 69907,
+            "innerIterations": 3,
+            "energy": 1.3753338508000931e-7
+          },
+          {
+            "iteration": 12,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.375333509184522e-7,
+            "merit": 1.375333443763546e-7,
+            "violation": 7.076525224830937e-10
+          },
+          {
+            "iteration": 13,
+            "maximum": 0.0000026410357153305866,
+            "rows": 1318,
+            "primal": 5.312580413611277e-10,
+            "dual": 1.182427195192318e-12,
+            "stationarity": 9.209285058876244e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 968,
+            "nonzeros": 69907,
+            "innerIterations": 3,
+            "energy": 1.375333688752699e-7
+          }
+        ]
+      }
+    },
+    {
+      "index": 209,
+      "advance": 0.05412993314801946,
+      "inside": 0.05410848626784201,
+      "residual": 2.8421731735692576e-8,
+      "rodResidual": 9.89630599690372e-12,
+      "strain": 0.2683491223255714,
+      "boneClearance": -3.334145478062948e-11,
+      "limit": null,
+      "seconds": 132.78148839999992,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 7,
+        "maximum": 1.7470797509132322e-7,
+        "stationarity": 1.5374205172364293e-7,
+        "residual": 2.8421731735692576e-8,
+        "trace": [
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 4.5425229004602514e-8,
+            "merit": 4.5418592100993505e-8,
+            "violation": 2.8122312804386733e-8
+          },
+          {
+            "iteration": 5,
+            "maximum": 0.000021300755074775795,
+            "rows": 1080,
+            "primal": 8.569761614675481e-10,
+            "dual": 1.8751090373436917e-13,
+            "stationarity": 0.00001881740469089219,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 4,
+            "bandwidth": 969,
+            "nonzeros": 65011,
+            "innerIterations": 2,
+            "energy": 4.5418590965027555e-8
+          },
+          {
+            "iteration": 5,
+            "stage": "accepted",
+            "fraction": 0.0078125,
+            "initialMerit": 4.5418592051784206e-8,
+            "merit": 4.541859176601803e-8,
+            "violation": 2.8421731735692576e-8
+          },
+          {
+            "iteration": 6,
+            "maximum": 1.7470797509132322e-7,
+            "rows": 1080,
+            "primal": 1.9196778182749542e-10,
+            "dual": 5.703953229615804e-13,
+            "stationarity": 1.5374205172364293e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 969,
+            "nonzeros": 65011,
+            "innerIterations": 2,
+            "energy": 4.5418590392614726e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 210,
+      "advance": 0.05108670637817586,
+      "inside": 0.051062605152025195,
+      "residual": 5.759133210215403e-10,
+      "rodResidual": 6.31420915553349e-10,
+      "strain": 0.20439728250434652,
+      "boneClearance": -2.6700177631611526e-11,
+      "limit": null,
+      "seconds": 90.07134019999998,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 8,
+        "maximum": 0.0000016141782487502287,
+        "stationarity": 8.25669998181235e-7,
+        "residual": 5.759133210215403e-10,
+        "trace": [
+          {
+            "iteration": 5,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 8.632152104578474e-8,
+            "merit": 8.632143048244745e-8,
+            "violation": 4.4579458877506235e-10
+          },
+          {
+            "iteration": 6,
+            "maximum": 0.0000021344069462028583,
+            "rows": 1330,
+            "primal": 8.200478871242694e-10,
+            "dual": 2.8378125623820747e-13,
+            "stationarity": 0.000001799869080639476,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 4,
+            "bandwidth": 958,
+            "nonzeros": 67231,
+            "innerIterations": 10,
+            "energy": 8.632144613617349e-8
+          },
+          {
+            "iteration": 6,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 8.632143059368206e-8,
+            "merit": 8.632142215129982e-8,
+            "violation": 5.759133210215403e-10
+          },
+          {
+            "iteration": 7,
+            "maximum": 0.0000016141782487502287,
+            "rows": 1330,
+            "primal": 9.36867677315802e-10,
+            "dual": 1.6581423805936877e-12,
+            "stationarity": 8.25669998181235e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 958,
+            "nonzeros": 67231,
+            "innerIterations": 7,
+            "energy": 8.632142372939734e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 211,
+      "advance": 0.047992304270274365,
+      "inside": 0.047982567713727844,
+      "residual": 6.651463081818707e-10,
+      "rodResidual": 1.6762147225790613e-12,
+      "strain": 0.15075750835413682,
+      "boneClearance": -1.0349103281208663e-10,
+      "limit": null,
+      "seconds": 126.63002490000008,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 7,
+        "maximum": 3.9325157111323486e-8,
+        "stationarity": 1.939150366173226e-8,
+        "residual": 6.651463081818707e-10,
+        "trace": [
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 3.9714441707181785e-8,
+            "merit": 3.9709684217948123e-8,
+            "violation": 7.960948701211276e-10
+          },
+          {
+            "iteration": 5,
+            "maximum": 0.0000036834165089823735,
+            "rows": 1329,
+            "primal": 6.651330133538461e-10,
+            "dual": 2.6014885276817587e-13,
+            "stationarity": 0.0000014038005522584364,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 960,
+            "nonzeros": 64476,
+            "innerIterations": 2,
+            "energy": 3.970967972367561e-8
+          },
+          {
+            "iteration": 5,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 3.970968422365445e-8,
+            "merit": 3.970968106057235e-8,
+            "violation": 6.651463081818707e-10
+          },
+          {
+            "iteration": 6,
+            "maximum": 3.9325157111323486e-8,
+            "rows": 1329,
+            "primal": 5.084667105478234e-10,
+            "dual": 1.2095453064989742e-12,
+            "stationarity": 1.939150366173226e-8,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 960,
+            "nonzeros": 64476,
+            "innerIterations": 2,
+            "energy": 3.9709676978193695e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 212,
+      "advance": 0.044856961891926526,
+      "inside": 0.044855192537358014,
+      "residual": 1.0179682078347677e-9,
+      "rodResidual": 6.167313326699286e-10,
+      "strain": 0.14163518642644624,
+      "boneClearance": -7.342048988047817e-10,
+      "limit": null,
+      "seconds": 105.75640919999988,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 5,
+        "maximum": 0.000001642959734808614,
+        "stationarity": 9.808533144253567e-7,
+        "residual": 1.0179682078347677e-9,
+        "trace": [
+          {
+            "iteration": 2,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 4.579763435505604e-8,
+            "merit": 3.159906537155645e-8,
+            "violation": 6.850164857562456e-9
+          },
+          {
+            "iteration": 3,
+            "maximum": 0.00010471221738439072,
+            "rows": 1138,
+            "primal": 7.6825451514045e-10,
+            "dual": 7.583170135904522e-13,
+            "stationarity": 0.0000897095060249303,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 14,
+            "bandwidth": 960,
+            "nonzeros": 58890,
+            "innerIterations": 9,
+            "energy": 3.159920504849289e-8
+          },
+          {
+            "iteration": 3,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 3.1599007174561456e-8,
+            "merit": 3.159314333350451e-8,
+            "violation": 1.0179682078347677e-9
+          },
+          {
+            "iteration": 4,
+            "maximum": 0.000001642959734808614,
+            "rows": 1132,
+            "primal": 2.7900156404026195e-10,
+            "dual": 1.0019344132672885e-13,
+            "stationarity": 9.808533144253567e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 960,
+            "nonzeros": 58890,
+            "innerIterations": 2,
+            "energy": 3.159314773415336e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 213,
+      "advance": 0.04169091431074395,
+      "inside": 0.04168879945054207,
+      "residual": 1.2870030904185247e-10,
+      "rodResidual": 1.7341683644644945e-11,
+      "strain": 0.158177478693313,
+      "boneClearance": -1.938568631781806e-11,
+      "limit": null,
+      "seconds": 80.25141730000009,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 6,
+        "maximum": 2.4780000982702467e-7,
+        "stationarity": 2.388219740041584e-7,
+        "residual": 1.2870030904185247e-10,
+        "trace": [
+          {
+            "iteration": 3,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.7090578898078136e-8,
+            "merit": 2.7066093572308626e-8,
+            "violation": 0.000012937764352103009
+          },
+          {
+            "iteration": 4,
+            "maximum": 0.0000453891690134386,
+            "rows": 931,
+            "primal": 1.516716407149102e-10,
+            "dual": 3.809231332610609e-13,
+            "stationarity": 0.00004404077645783897,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 10,
+            "bandwidth": 965,
+            "nonzeros": 57505,
+            "innerIterations": 3,
+            "energy": 2.6955264361871898e-8
+          },
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.7067852740605524e-8,
+            "merit": 2.6956383245711996e-8,
+            "violation": 1.2870030904185247e-10
+          },
+          {
+            "iteration": 5,
+            "maximum": 2.4780000982702467e-7,
+            "rows": 936,
+            "primal": 1.0920044636773554e-10,
+            "dual": 1.9534065066005456e-13,
+            "stationarity": 2.388219740041584e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 965,
+            "nonzeros": 57202,
+            "innerIterations": 2,
+            "energy": 2.6956384112150782e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 214,
+      "advance": 0.038504396594338214,
+      "inside": 0.038504396300703306,
+      "residual": 6.684671802196471e-11,
+      "rodResidual": 6.700417998217745e-12,
+      "strain": 0.14916630606299552,
+      "boneClearance": 3.1808926354204533e-11,
+      "limit": null,
+      "seconds": 91.40001429999992,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 6,
+        "maximum": 0.0000013679046801069975,
+        "stationarity": 6.833313112197928e-7,
+        "residual": 6.684671802196471e-11,
+        "trace": [
+          {
+            "iteration": 3,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.2494448645810186e-8,
+            "merit": 2.081716967875612e-8,
+            "violation": 5.183665133311966e-9
+          },
+          {
+            "iteration": 4,
+            "maximum": 0.000004041945062140621,
+            "rows": 829,
+            "primal": 2.013795199881067e-10,
+            "dual": 1.4997763404981276e-14,
+            "stationarity": 0.0000041042536784354585,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 5,
+            "bandwidth": 960,
+            "nonzeros": 59032,
+            "innerIterations": 2,
+            "energy": 2.0817185462255433e-8
+          },
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.081716973385941e-8,
+            "merit": 2.081715341264842e-8,
+            "violation": 6.684671802196471e-11
+          },
+          {
+            "iteration": 5,
+            "maximum": 0.0000013679046801069975,
+            "rows": 830,
+            "primal": 1.961934134810444e-11,
+            "dual": 2.30134763695706e-14,
+            "stationarity": 6.833313112197928e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 960,
+            "nonzeros": 59056,
+            "innerIterations": 2,
+            "energy": 2.0817153556342995e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 215,
+      "advance": 0.035307643810320886,
+      "inside": 0.03530764156114607,
+      "residual": 1.563783151974692e-10,
+      "rodResidual": 3.475664200891515e-12,
+      "strain": 0.11541985824299439,
+      "boneClearance": 0.0012686771611250933,
+      "limit": null,
+      "seconds": 92.86081300000008,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 7,
+        "maximum": 1.579757576767956e-7,
+        "stationarity": 1.0731886957995806e-7,
+        "residual": 1.563783151974692e-10,
+        "trace": [
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.751800184801506e-8,
+            "merit": 1.6717658920531768e-8,
+            "violation": 8.302282443878673e-10
+          },
+          {
+            "iteration": 5,
+            "maximum": 0.000018822202643757274,
+            "rows": 708,
+            "primal": 1.8196891417895468e-10,
+            "dual": 2.5240545766632674e-14,
+            "stationarity": 0.000017263747638339246,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 6,
+            "bandwidth": 951,
+            "nonzeros": 59358,
+            "innerIterations": 3,
+            "energy": 1.6717661334179626e-8
+          },
+          {
+            "iteration": 5,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.6717658711791658e-8,
+            "merit": 1.671758580941656e-8,
+            "violation": 1.563783151974692e-10
+          },
+          {
+            "iteration": 6,
+            "maximum": 1.579757576767956e-7,
+            "rows": 710,
+            "primal": 7.005517463083459e-11,
+            "dual": 2.170731926311115e-14,
+            "stationarity": 1.0731886957995806e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 951,
+            "nonzeros": 59358,
+            "innerIterations": 2,
+            "energy": 1.67175862290035e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 216,
+      "advance": 0.03211089102630356,
+      "inside": 0.03211089089747096,
+      "residual": 1.4261058546267103e-9,
+      "rodResidual": 7.955855974017823e-10,
+      "strain": 0.12363310689499052,
+      "boneClearance": 0.002575722622507304,
+      "limit": null,
+      "seconds": 67.93725380000006,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 10,
+        "maximum": 4.910619101603289e-7,
+        "stationarity": 1.852198563071921e-7,
+        "residual": 1.4261058546267103e-9,
+        "trace": [
+          {
+            "iteration": 7,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.4072728557024257e-8,
+            "merit": 1.3969084776980663e-8,
+            "violation": 1.2278229048869236e-9
+          },
+          {
+            "iteration": 8,
+            "maximum": 0.000042028552518395997,
+            "rows": 326,
+            "primal": 6.299851073811e-10,
+            "dual": 1.3151302386897065e-14,
+            "stationarity": 0.00003769453399370971,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 12,
+            "bandwidth": 940,
+            "nonzeros": 51483,
+            "innerIterations": 6,
+            "energy": 1.3969088442182528e-8
+          },
+          {
+            "iteration": 8,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.3969056989525992e-8,
+            "merit": 1.396763948636269e-8,
+            "violation": 1.4261058546267103e-9
+          },
+          {
+            "iteration": 9,
+            "maximum": 4.910619101603289e-7,
+            "rows": 330,
+            "primal": 2.615376554863479e-10,
+            "dual": 1.2089128605120286e-14,
+            "stationarity": 1.852198563071921e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 940,
+            "nonzeros": 51483,
+            "innerIterations": 2,
+            "energy": 1.3967641621976298e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 217,
+      "advance": 0.02892437330989782,
+      "inside": 0.028924373284975276,
+      "residual": 2.369105460564259e-10,
+      "rodResidual": 1.8361534515065614e-10,
+      "strain": 0.1328666091393973,
+      "boneClearance": 0.0025158637105262794,
+      "limit": null,
+      "seconds": 49.99878300000005,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 6,
+        "maximum": 3.802159457779338e-7,
+        "stationarity": 3.805704001840382e-7,
+        "residual": 2.369105460564259e-10,
+        "trace": [
+          {
+            "iteration": 3,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.4781394791378232e-8,
+            "merit": 1.2912553718835013e-8,
+            "violation": 0.000020776566132625194
+          },
+          {
+            "iteration": 4,
+            "maximum": 0.00003207308830337294,
+            "rows": 421,
+            "primal": 2.937229984181327e-10,
+            "dual": 1.5571594483333373e-14,
+            "stationarity": 0.000012556375894340234,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 12,
+            "bandwidth": 962,
+            "nonzeros": 47768,
+            "innerIterations": 3,
+            "energy": 1.2652392576228225e-8
+          },
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.2912957218586339e-8,
+            "merit": 1.26526081992058e-8,
+            "violation": 2.369105460564259e-10
+          },
+          {
+            "iteration": 5,
+            "maximum": 3.802159457779338e-7,
+            "rows": 399,
+            "primal": 3.359026880953019e-11,
+            "dual": 2.359094210118547e-14,
+            "stationarity": 3.805704001840382e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 962,
+            "nonzeros": 47376,
+            "innerIterations": 2,
+            "energy": 1.2652608283794443e-8
+          }
+        ]
+      }
+    },
+    {
+      "index": 218,
+      "advance": 0.02575832572871524,
+      "inside": 0.02575832572239492,
+      "residual": 3.039954369297967e-11,
+      "rodResidual": 4.664046926450283e-13,
+      "strain": 0.09859784157894236,
+      "boneClearance": 0.002341080787774004,
+      "limit": null,
+      "seconds": 50.15403509999998,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 11,
+        "maximum": 1.5936900517170263e-7,
+        "stationarity": 2.48921822163443e-8,
+        "residual": 3.039954369297967e-11,
+        "trace": [
+          {
+            "iteration": 8,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 9.766803288107397e-9,
+            "merit": 9.737525904093725e-9,
+            "violation": 0.000002283337925359927
+          },
+          {
+            "iteration": 9,
+            "maximum": 0.0000037449547133167447,
+            "rows": 574,
+            "primal": 4.067372000975065e-11,
+            "dual": 1.914133501207193e-14,
+            "stationarity": 0.0000020503225935661037,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 965,
+            "nonzeros": 47450,
+            "innerIterations": 2,
+            "energy": 9.73492128067123e-9
+          },
+          {
+            "iteration": 9,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 9.73753004925677e-9,
+            "merit": 9.734919316008238e-9,
+            "violation": 3.039954369297967e-11
+          },
+          {
+            "iteration": 10,
+            "maximum": 1.5936900517170263e-7,
+            "rows": 576,
+            "primal": 2.655282605594891e-11,
+            "dual": 1.6209236852717028e-14,
+            "stationarity": 2.48921822163443e-8,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 965,
+            "nonzeros": 47450,
+            "innerIterations": 2,
+            "energy": 9.73491935539635e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 219,
+      "advance": 0.022622983350367415,
+      "inside": 0.02262298331989203,
+      "residual": 7.817705450237665e-10,
+      "rodResidual": 1.3826251255011357e-10,
+      "strain": 0.08594164193781495,
+      "boneClearance": 0.00241709973839803,
+      "limit": null,
+      "seconds": 51.992317499999885,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 14,
+        "maximum": 6.605416015971359e-7,
+        "stationarity": 5.24306301310708e-7,
+        "residual": 7.817705450237665e-10,
+        "trace": [
+          {
+            "iteration": 11,
+            "stage": "accepted",
+            "fraction": 0.5,
+            "initialMerit": 6.8295575681597025e-9,
+            "merit": 6.812542443415457e-9,
+            "violation": 0.000002118775805642556
+          },
+          {
+            "iteration": 12,
+            "maximum": 0.000033468178770473534,
+            "rows": 233,
+            "primal": 7.790347527321612e-10,
+            "dual": 1.1163525471485977e-14,
+            "stationarity": 0.000012031393979491962,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 15,
+            "bandwidth": 944,
+            "nonzeros": 42836,
+            "innerIterations": 4,
+            "energy": 6.8111355700999636e-9
+          },
+          {
+            "iteration": 12,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 6.812558571736595e-9,
+            "merit": 6.802999103334325e-9,
+            "violation": 7.817705450237665e-10
+          },
+          {
+            "iteration": 13,
+            "maximum": 6.605416015971359e-7,
+            "rows": 307,
+            "primal": 4.892889351621735e-10,
+            "dual": 1.4062894981592794e-14,
+            "stationarity": 5.24306301310708e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 944,
+            "nonzeros": 42836,
+            "innerIterations": 3,
+            "energy": 6.803000160777353e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 220,
+      "advance": 0.019528581242465898,
+      "inside": 0.019528581240779566,
+      "residual": 4.012118119738888e-10,
+      "rodResidual": 2.2182256032010628e-13,
+      "strain": 0.06619351809002505,
+      "boneClearance": 0.002315654435510123,
+      "limit": null,
+      "seconds": 30.6188115000003,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 9,
+        "maximum": 1.8236450990917044e-7,
+        "stationarity": 1.7453184661270156e-7,
+        "residual": 4.012118119738888e-10,
+        "trace": [
+          {
+            "iteration": 6,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 5.039088271310537e-9,
+            "merit": 5.03892999393739e-9,
+            "violation": 4.4052403035208654e-10
+          },
+          {
+            "iteration": 7,
+            "maximum": 0.0000011536275384536783,
+            "rows": 277,
+            "primal": 6.277341928213606e-10,
+            "dual": 1.2786628321109318e-14,
+            "stationarity": 0.0000010911642312432105,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 927,
+            "nonzeros": 38849,
+            "innerIterations": 5,
+            "energy": 5.038930965245456e-9
+          },
+          {
+            "iteration": 7,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 5.038929999731969e-9,
+            "merit": 5.0389298634910234e-9,
+            "violation": 4.012118119738888e-10
+          },
+          {
+            "iteration": 8,
+            "maximum": 1.8236450990917044e-7,
+            "rows": 277,
+            "primal": 2.878163084727793e-10,
+            "dual": 1.5126609839086706e-14,
+            "stationarity": 1.7453184661270156e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 927,
+            "nonzeros": 38849,
+            "innerIterations": 2,
+            "energy": 5.0389299244670484e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 221,
+      "advance": 0.016485354472622296,
+      "inside": 0.01648535446898141,
+      "residual": 1.4232183429552154e-10,
+      "rodResidual": 5.411893155837788e-12,
+      "strain": 0.0568359267520584,
+      "boneClearance": 0.002283986916221844,
+      "limit": null,
+      "seconds": 38.21033129999973,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 11,
+        "maximum": 2.4099430499078014e-7,
+        "stationarity": 1.9611257033569073e-7,
+        "residual": 1.4232183429552154e-10,
+        "trace": [
+          {
+            "iteration": 8,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 3.9653994870347655e-9,
+            "merit": 3.94270279541599e-9,
+            "violation": 1.4613138715584284e-12
+          },
+          {
+            "iteration": 9,
+            "maximum": 0.0000015377618411564795,
+            "rows": 283,
+            "primal": 1.471900992129995e-10,
+            "dual": 1.4180298705132282e-14,
+            "stationarity": 0.0000010836658421022533,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 934,
+            "nonzeros": 37581,
+            "innerIterations": 2,
+            "energy": 3.942704441274934e-9
+          },
+          {
+            "iteration": 9,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 3.942702794157358e-9,
+            "merit": 3.942702443259574e-9,
+            "violation": 1.4232183429552154e-10
+          },
+          {
+            "iteration": 10,
+            "maximum": 2.4099430499078014e-7,
+            "rows": 283,
+            "primal": 1.5103815376855025e-10,
+            "dual": 1.2710674888240771e-14,
+            "stationarity": 1.9611257033569073e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 934,
+            "nonzeros": 37581,
+            "innerIterations": 2,
+            "energy": 3.942702465723243e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 222,
+      "advance": 0.01350353810844819,
+      "inside": 0.013503538103280723,
+      "residual": 5.092596567496015e-10,
+      "rodResidual": 2.0401458300511877e-12,
+      "strain": 0.05892350283565562,
+      "boneClearance": 0.0023067194658977497,
+      "limit": null,
+      "seconds": 23.80119480000017,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 8,
+        "maximum": 6.624778526168849e-7,
+        "stationarity": 7.371653079863182e-7,
+        "residual": 5.092596567496015e-10,
+        "trace": [
+          {
+            "iteration": 5,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 4.500286060165474e-9,
+            "merit": 4.4826748572570955e-9,
+            "violation": 1.4313922016762867e-10
+          },
+          {
+            "iteration": 6,
+            "maximum": 0.000044643699541047904,
+            "rows": 173,
+            "primal": 7.412234519156128e-10,
+            "dual": 1.885005765763393e-14,
+            "stationarity": 0.00008186539505383566,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 4,
+            "bandwidth": 931,
+            "nonzeros": 37311,
+            "innerIterations": 3,
+            "energy": 4.482678947162073e-9
+          },
+          {
+            "iteration": 6,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 4.4826748344269974e-9,
+            "merit": 4.482287462892494e-9,
+            "violation": 5.092596567496015e-10
+          },
+          {
+            "iteration": 7,
+            "maximum": 6.624778526168849e-7,
+            "rows": 173,
+            "primal": 7.28399480782806e-10,
+            "dual": 3.038479707420873e-14,
+            "stationarity": 7.371653079863182e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 931,
+            "nonzeros": 37311,
+            "innerIterations": 2,
+            "energy": 4.482287557324448e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 223,
+      "advance": 0.01059336721755516,
+      "inside": 0.010593367214848425,
+      "residual": 3.897489422786527e-10,
+      "rodResidual": 1.9759749392278536e-12,
+      "strain": 0.04270048909382673,
+      "boneClearance": 0.002283306038542752,
+      "limit": null,
+      "seconds": 31.428282799999696,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 11,
+        "maximum": 4.206665615206289e-7,
+        "stationarity": 3.5140269226679193e-7,
+        "residual": 3.897489422786527e-10,
+        "trace": [
+          {
+            "iteration": 8,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.9750581343775866e-9,
+            "merit": 2.8618009619306924e-9,
+            "violation": 1.424192169529464e-9
+          },
+          {
+            "iteration": 9,
+            "maximum": 0.0000018894679824534396,
+            "rows": 151,
+            "primal": 7.710764524448441e-10,
+            "dual": 1.3771647227431757e-14,
+            "stationarity": 0.0000015088849081677906,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 936,
+            "nonzeros": 34866,
+            "innerIterations": 2,
+            "energy": 2.8618018366105146e-9
+          },
+          {
+            "iteration": 9,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.8618009638608443e-9,
+            "merit": 2.861800665286792e-9,
+            "violation": 3.897489422786527e-10
+          },
+          {
+            "iteration": 10,
+            "maximum": 4.206665615206289e-7,
+            "rows": 151,
+            "primal": 5.397279233077449e-10,
+            "dual": 7.865329164918023e-15,
+            "stationarity": 3.5140269226679193e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 936,
+            "nonzeros": 34866,
+            "innerIterations": 2,
+            "energy": 2.8618007157037162e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 224,
+      "advance": 0.00776507686755476,
+      "inside": 0.007765076866884296,
+      "residual": 8.173609718014838e-11,
+      "rodResidual": 7.738254481637341e-14,
+      "strain": 0.036132451004533106,
+      "boneClearance": 0.0022674287673598447,
+      "limit": null,
+      "seconds": 16.568256599999962,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 10,
+        "maximum": 6.408970765663361e-7,
+        "stationarity": 5.778251248875852e-7,
+        "residual": 8.173609718014838e-11,
+        "trace": [
+          {
+            "iteration": 7,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.8528640563569606e-9,
+            "merit": 1.833980614371821e-9,
+            "violation": 9.790663071940209e-12
+          },
+          {
+            "iteration": 8,
+            "maximum": 0.0000029509536809115602,
+            "rows": 152,
+            "primal": 3.196952503591587e-10,
+            "dual": 8.900227738923847e-15,
+            "stationarity": 0.0000026363416488113957,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 930,
+            "nonzeros": 36032,
+            "innerIterations": 4,
+            "energy": 1.83398324345383e-9
+          },
+          {
+            "iteration": 8,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.833980620137046e-9,
+            "merit": 1.8339793719781964e-9,
+            "violation": 8.173609718014838e-11
+          },
+          {
+            "iteration": 9,
+            "maximum": 6.408970765663361e-7,
+            "rows": 152,
+            "primal": 5.213556206971193e-10,
+            "dual": 1.2220652806226929e-14,
+            "stationarity": 5.778251248875852e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 930,
+            "nonzeros": 36032,
+            "innerIterations": 2,
+            "energy": 1.8339794808878327e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 225,
+      "advance": 0.005028902126058624,
+      "inside": 0.005028902126013399,
+      "residual": 9.182602769153489e-12,
+      "rodResidual": 6.888822845496634e-12,
+      "strain": 0.0197192651192466,
+      "boneClearance": 0.002260155793234181,
+      "limit": null,
+      "seconds": 11.428290200000163,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 3,
+        "maximum": 0.0000011280225346033537,
+        "stationarity": 9.332854218013554e-7,
+        "residual": 2.123785424867214e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.6368296970002433e-9,
+            "merit": 8.01473674967501e-10,
+            "violation": 2.1611401362052474e-12
+          },
+          {
+            "iteration": 1,
+            "maximum": 0.000009688107415286951,
+            "rows": 113,
+            "primal": 1.3582387499601635e-10,
+            "dual": 7.740935668710951e-15,
+            "stationarity": 0.000007255885454046243,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 4,
+            "bandwidth": 924,
+            "nonzeros": 33115,
+            "innerIterations": 2,
+            "energy": 8.014792042885831e-10
+          },
+          {
+            "iteration": 1,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 8.01473607298896e-10,
+            "merit": 8.014333818810263e-10,
+            "violation": 2.123785424867214e-11
+          },
+          {
+            "iteration": 2,
+            "maximum": 0.0000011280225346033537,
+            "rows": 113,
+            "primal": 2.4831165213383466e-11,
+            "dual": 1.1418717446388367e-14,
+            "stationarity": 9.332854218013554e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 930,
+            "nonzeros": 33620,
+            "innerIterations": 2,
+            "energy": 8.014337325108687e-10
+          }
+        ]
+      }
+    },
+    {
+      "index": 226,
+      "advance": 0.0023950780606782907,
+      "inside": 0.0023950780606571995,
+      "residual": 2.1113689914474807e-11,
+      "rodResidual": 3.3052449666115535e-12,
+      "strain": 0.003845381388643654,
+      "boneClearance": 0.0022719101555258563,
+      "limit": null,
+      "seconds": 9.542174199999776,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 6,
+        "maximum": 5.42917201782951e-10,
+        "stationarity": 5.047109896482993e-10,
+        "residual": 2.7670190655892588e-11,
+        "trace": [
+          {
+            "iteration": 3,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.64356819781389e-11,
+            "merit": 1.6434144169980068e-11,
+            "violation": 2.767110450279872e-11
+          },
+          {
+            "iteration": 4,
+            "maximum": 7.780958613508673e-7,
+            "rows": 95,
+            "primal": 2.767021287613872e-11,
+            "dual": 1.1924416388992907e-15,
+            "stationarity": 0.0000010109218363723793,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 924,
+            "nonzeros": 32515,
+            "innerIterations": 2,
+            "energy": 1.6434143823460053e-11
+          },
+          {
+            "iteration": 4,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.6434144579575667e-11,
+            "merit": 1.643372099304011e-11,
+            "violation": 2.7670190655892588e-11
+          },
+          {
+            "iteration": 5,
+            "maximum": 5.42917201782951e-10,
+            "rows": 95,
+            "primal": 2.7670069645602268e-11,
+            "dual": 9.70140690012934e-16,
+            "stationarity": 5.047109896482993e-10,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 924,
+            "nonzeros": 32515,
+            "innerIterations": 2,
+            "energy": 1.6433720609202424e-11
+          }
+        ]
+      }
+    },
+    {
+      "index": 227,
+      "advance": -0.00012616026097464483,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00024078683312800386,
+      "boneClearance": 0.0022448316244265635,
+      "limit": null,
+      "seconds": 5.270464000000152,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 3,
+        "maximum": 2.0070112828936605e-7,
+        "stationarity": 3.347005230917075e-7,
+        "residual": 2.4870540499443697e-10,
+        "trace": [
+          {
+            "iteration": 0,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 5.057456607814938e-10,
+            "merit": 1.044576028798195e-12,
+            "violation": 3.47032683378724e-10
+          },
+          {
+            "iteration": 1,
+            "maximum": 0.0000031647755084338336,
+            "rows": 50,
+            "primal": 2.4870543566632334e-10,
+            "dual": 3.9416868345916606e-18,
+            "stationarity": 0.000003339836914264061,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 929,
+            "nonzeros": 30741,
+            "innerIterations": 1,
+            "energy": 1.0445758555256257e-12
+          },
+          {
+            "iteration": 1,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.0445760779685244e-12,
+            "merit": 1.0432332274850117e-12,
+            "violation": 2.4870540499443697e-10
+          },
+          {
+            "iteration": 2,
+            "maximum": 2.0070112828936605e-7,
+            "rows": 50,
+            "primal": 2.4870524002500474e-10,
+            "dual": 2.8690933779417355e-18,
+            "stationarity": 3.347005230917075e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 32546,
+            "innerIterations": 1,
+            "energy": 1.0432330893914643e-12
+          }
+        ]
+      }
+    },
+    {
+      "index": 228,
+      "advance": -0.0025245777712886025,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.0001259814389160674,
+      "boneClearance": 0.002254602905430162,
+      "limit": null,
+      "seconds": 1.8513050999999978,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 3,
+        "maximum": 4.616688005769327e-8,
+        "stationarity": 5.141217518412715e-8,
+        "residual": 1.447191991216885e-10,
+        "trace": [
+          {
+            "iteration": 0,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 9.43307304672922e-10,
+            "merit": 7.220494797381664e-13,
+            "violation": 1.3414293894425944e-10
+          },
+          {
+            "iteration": 1,
+            "maximum": 0.000002465656287217478,
+            "rows": 52,
+            "primal": 1.4471915370926277e-10,
+            "dual": 7.218197322301406e-18,
+            "stationarity": 0.000004162349111025844,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 922,
+            "nonzeros": 34902,
+            "innerIterations": 1,
+            "energy": 7.220494200395408e-13
+          },
+          {
+            "iteration": 1,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 7.220496422602437e-13,
+            "merit": 7.063016777922796e-13,
+            "violation": 1.447191991216885e-10
+          },
+          {
+            "iteration": 2,
+            "maximum": 4.616688005769327e-8,
+            "rows": 52,
+            "primal": 1.4471309534126708e-10,
+            "dual": 6.021790209591796e-18,
+            "stationarity": 5.141217518412715e-8,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 927,
+            "nonzeros": 35052,
+            "innerIterations": 1,
+            "energy": 7.06301622276249e-13
+          }
+        ]
+      }
+    },
+    {
+      "index": 229,
+      "advance": -0.004789939402652016,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.000041546503177780636,
+      "boneClearance": 0.002254140198027012,
+      "limit": null,
+      "seconds": 1.6753773000002838,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 2,
+        "maximum": 1.1856622735995695e-7,
+        "stationarity": 2.6198919602567386e-7,
+        "residual": 3.55166382415284e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 0.000040067540470696695,
+            "rows": 52,
+            "primal": 3.551663981298627e-11,
+            "dual": 9.674568605341948e-18,
+            "stationarity": 0.00004000757584960476,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 930,
+            "nonzeros": 34754,
+            "innerIterations": 1,
+            "energy": 3.807898255622423e-11
+          },
+          {
+            "iteration": 0,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 8.412026542967626e-10,
+            "merit": 4.406767085293709e-13,
+            "violation": 3.55166382415284e-11
+          },
+          {
+            "iteration": 1,
+            "maximum": 1.1856622735995695e-7,
+            "rows": 53,
+            "primal": 3.547829499339568e-11,
+            "dual": 6.137272483380442e-19,
+            "stationarity": 2.6198919602567386e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 935,
+            "nonzeros": 35262,
+            "innerIterations": 1,
+            "energy": 4.406767088029958e-13
+          }
+        ]
+      }
+    },
+    {
+      "index": 230,
+      "advance": -0.006912010087453277,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00016751018029137477,
+      "boneClearance": 0.0022541748211673592,
+      "limit": null,
+      "seconds": 1.6242277999999932,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 2,
+        "maximum": 5.373069767984575e-7,
+        "stationarity": 7.377643752135394e-7,
+        "residual": 2.594289713608866e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 0.000002957791022001619,
+            "rows": 52,
+            "primal": 4.462568386146094e-11,
+            "dual": 9.692977428049604e-19,
+            "stationarity": 0.0000019697481285190297,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 922,
+            "nonzeros": 37808,
+            "innerIterations": 1,
+            "energy": 2.377638148848099e-13
+          },
+          {
+            "iteration": 0,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 2.3776381816710184e-13,
+            "merit": 9.877648437508468e-14,
+            "violation": 2.594289713608866e-11
+          },
+          {
+            "iteration": 1,
+            "maximum": 5.373069767984575e-7,
+            "rows": 52,
+            "primal": 2.940585162938133e-11,
+            "dual": 6.709169249054156e-19,
+            "stationarity": 7.377643752135394e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 3,
+            "bandwidth": 929,
+            "nonzeros": 36976,
+            "innerIterations": 1,
+            "energy": 9.877648173803195e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 231,
+      "advance": -0.008880554758080778,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.000018019773770250325,
+      "boneClearance": 0.0022535178679538755,
+      "limit": null,
+      "seconds": 1.2130504999998957,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 2,
+        "maximum": 5.678840245354294e-8,
+        "stationarity": 6.918351491221002e-8,
+        "residual": 1.1905305734305482e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 0.0000025941752630422418,
+            "rows": 52,
+            "primal": 1.1906078552909272e-11,
+            "dual": 1.1338724162564344e-19,
+            "stationarity": 0.0000015062761749709529,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 929,
+            "nonzeros": 33987,
+            "innerIterations": 1,
+            "energy": 1.971217833060434e-13
+          },
+          {
+            "iteration": 0,
+            "stage": "accepted",
+            "fraction": 1,
+            "initialMerit": 1.971217863040477e-13,
+            "merit": 6.44051646563463e-14,
+            "violation": 1.1905305734305482e-11
+          },
+          {
+            "iteration": 1,
+            "maximum": 5.678840245354294e-8,
+            "rows": 52,
+            "primal": 1.2754690954855721e-11,
+            "dual": 1.092888911020341e-19,
+            "stationarity": 6.918351491221002e-8,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34504,
+            "innerIterations": 1,
+            "energy": 6.44051644539666e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 232,
+      "advance": -0.010685338346922993,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 1.0721429999996908,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 3.6122187477004514e-7,
+        "stationarity": 4.6719938476985913e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 3.6122187477004514e-7,
+            "rows": 52,
+            "primal": 1.8761013319634407e-11,
+            "dual": 8.575454559102908e-20,
+            "stationarity": 4.6719938476985913e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 4.563815929655592e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 233,
+      "advance": -0.012316125786368343,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.9000723000001162,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 3.612218740553695e-7,
+        "stationarity": 4.6719938476985913e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 3.612218740553695e-7,
+            "rows": 52,
+            "primal": 9.947262276172896e-12,
+            "dual": 3.7538208909449097e-19,
+            "stationarity": 4.6719938476985913e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 4.563815929655592e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 234,
+      "advance": -0.013762682008805219,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6885516999997199,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.77283005177052e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 235,
+      "advance": -0.015014771946622027,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6007746999999508,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.051916731289598e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 236,
+      "advance": -0.016062160532207215,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.7288301999997348,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.439590862371993e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 237,
+      "advance": -0.0168946126979492,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5982431000000797,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.558496379770458e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 238,
+      "advance": -0.017501893376236366,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6160627999999561,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.946412353729385e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 239,
+      "advance": -0.017873767499457155,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.2656542480726785e-14,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5551806000000797,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.33408648481178e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 240,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6378247000002302,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.721760615894174e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 241,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.46446010000025856,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.110402118482699e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 242,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.44412880000006405,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.498076249565094e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 243,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4052800999996252,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.885750380647488e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 244,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.43352790000010283,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.273666354606415e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 245,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.39601220000023024,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.661340485688808e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 246,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4249591000000946,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.049014616771203e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 247,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.47156609999993815,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.436688747853597e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 248,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.7339166999999434,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.555836108128595e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 249,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5747849000003189,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.9435102392109895e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 250,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.598630100000184,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.331184370293384e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 251,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5000131000000984,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.719100344252311e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 252,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6544028000002727,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.107500003964303e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 253,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5738644000003115,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.495174135046698e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 254,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6602892999998293,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.883090109005625e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 255,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5115817999998108,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.270764240088018e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 256,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5606650999998674,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.6584383711704125e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 257,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4893462999998592,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.04635434512934e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 258,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6648105000001379,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.434028476211734e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 259,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5201562000000849,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.552933993610199e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 260,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5806625000000931,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.940608124692594e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 261,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.46292889999970793,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.328524098651521e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 262,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.46381210000021383,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.716198229733915e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 263,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4485666999998502,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.104597889445908e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 264,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4981265000002459,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.492513863404835e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 265,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4927713999999687,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.880187994487229e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 266,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4937423000000417,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.267862125569622e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 267,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4720578000000678,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.655778099528549e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 268,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5179739999999292,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.043452230610944e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 269,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4484320000000298,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.431126361693338e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 270,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5844037999999709,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.5500318790918035e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 271,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.49601459999987857,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.937947853050731e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 272,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.576033900000155,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.325621984133125e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 273,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5472234000000171,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.713296115215518e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 274,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.618809599999804,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.1019376178040445e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 275,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6585381999998353,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.489611748886439e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 276,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5948403999996371,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.877285879968833e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 277,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.49727019999967886,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.265201853927759e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 278,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5911714999997058,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.652875985010154e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 279,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5416481000003405,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.040550116092548e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 280,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5605542999999598,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.428466090051475e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 281,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4456044000000693,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.54737160744994e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 282,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5486027999999933,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.935045738532335e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 283,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.46443180000036954,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.322719869614729e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 284,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6073439000002109,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.710635843573656e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 285,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.4581514000003226,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.099035503285649e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 286,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5481737999999896,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.486709634368043e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 287,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5018023999999277,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.87462560832697e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 288,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6429904999998398,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.262299739409363e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 289,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5158009999999776,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.649973870491758e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 290,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6422579000000842,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.037889844450685e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 291,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.565657399999909,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 8.425563975533079e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 292,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.672992499999702,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.544469492931545e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 293,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.5949148999997415,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 4.932143624013939e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 294,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6602343000001274,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.320059597972866e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 295,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.7073971000001765,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 5.707733729055259e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 296,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.803944700000342,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.096133388767253e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 297,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.6588686000001617,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.48404936272618e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 298,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.7723232999998145,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 6.871723493808574e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 299,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.7845487999999896,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.259397624890968e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    },
+    {
+      "index": 300,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0.00007119717153369898,
+      "boneClearance": 0.00225400108875496,
+      "limit": null,
+      "seconds": 0.7688523999997414,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 1,
+        "maximum": 4.945511417773827e-7,
+        "stationarity": 5.296083979228773e-7,
+        "residual": 1.0070211591689526e-11,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 4.945511417773827e-7,
+            "rows": 52,
+            "primal": 1.0656780856205729e-11,
+            "dual": 7.647313598849895e-19,
+            "stationarity": 5.296083979228773e-7,
+            "linearConverged": true,
+            "cg": 0,
+            "factorizations": 2,
+            "bandwidth": 928,
+            "nonzeros": 34084,
+            "innerIterations": 1,
+            "energy": 8.11345054160994e-14
+          }
+        ]
+      }
+    }
+  ],
+  "finalDisplacement": 0.0000021643940160664903,
+  "elapsed": 6.270833333333447,
+  "seconds": 2387.4308564
+}

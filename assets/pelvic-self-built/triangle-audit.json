@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "part": "vagina",
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    },
+    {
+      "part": "cervix",
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    },
+    {
+      "part": "uterus",
+      "nonadjacentIntersections": 0,
+      "pairs": []
+    }
+  ],
+  "passed": true,
+  "scope": "Within each tissue surface at rest; excludes adjacent triangles, does not establish loaded contact or organ-pair separation."
+}

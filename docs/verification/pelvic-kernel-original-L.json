@@ -1,0 +1,88 @@
+{
+  "backend": "custom-rust-wasm-experimental",
+  "family": "original",
+  "size": "L",
+  "result": "REJECTED",
+  "completed": 75,
+  "milliseconds": 4144.7104,
+  "kernelMilliseconds": 3484.677699999999,
+  "maximumGap": 0.00010382111278807102,
+  "peak": 0.10950549993752928,
+  "last": {
+    "index": 75,
+    "requested": 0.11391381195335278,
+    "advance": 0.11325549993275731,
+    "limit": 0,
+    "residual": 0.00005847144762946739,
+    "rodResidual": 1.942890293094024e-14,
+    "strainRatio": 0.9999999900005343,
+    "volume": 0.6060564414722572,
+    "elapsed": 1.583333333333332,
+    "iterations": 1112,
+    "visits": 2929400,
+    "acceptedFraction": 0.9999999987274735,
+    "firstTrial": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "frameMilliseconds": 176.82949999999983,
+    "displayedResidual": 0.00010382111278807102,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        -0.04217490367591381,
+        0.8181900978088379,
+        -0.0694698877632618
+      ],
+      "height": 0.3320176515470538,
+      "segment": 215
+    },
+    "referenceStrainRatio": 0.999999981665813,
+    "referenceRodResidual": 2.4646951146678475e-14,
+    "referenceVolume": 0.6060564414722572
+  },
+  "failed": {
+    "index": 75,
+    "requested": 0.11391381195335278,
+    "advance": 0.11325549993275731,
+    "limit": 0,
+    "residual": 0.00005847144762946739,
+    "rodResidual": 1.942890293094024e-14,
+    "strainRatio": 0.9999999900005343,
+    "volume": 0.6060564414722572,
+    "elapsed": 1.583333333333332,
+    "iterations": 1112,
+    "visits": 2929400,
+    "acceptedFraction": 0.9999999987274735,
+    "firstTrial": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "frameMilliseconds": 176.82949999999983,
+    "displayedResidual": 0.00010382111278807102,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        -0.04217490367591381,
+        0.8181900978088379,
+        -0.0694698877632618
+      ],
+      "height": 0.3320176515470538,
+      "segment": 215
+    },
+    "referenceStrainRatio": 0.999999981665813,
+    "referenceRodResidual": 2.4646951146678475e-14,
+    "referenceVolume": 0.6060564414722572,
+    "exhaustive": {
+      "uterus": 4.1030840918637734e-7,
+      "cervix": -0.0000014409609570727178,
+      "vagina": -0.00010382111278807102
+    }
+  }
+}

@@ -1,0 +1,447 @@
+[
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-apical-batch.ts.txt",
+    "bytes": 5907,
+    "sha256": "5e7a2bf88696823267a2b7b1ecec759554cc1edba58b87491ee64bdfa2f1cf55"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-batch-bone-replay.mjs",
+    "bytes": 4040,
+    "sha256": "41a36bdf0da43de20432b7941b88426eced0c866fd65cd15a96b8a5172549a21"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-batch-candidate-setup.py",
+    "bytes": 5517,
+    "sha256": "ade63dac0d452e30f41b1e398dc9d83a3be3837c0b6e2e439c24ef9f11c1a81d"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-batch-diagnostic-setup.py",
+    "bytes": 1851,
+    "sha256": "43adb71e88b1afd271fdb6e754d31c97f7a7cec0cc1ec79dfb25708a6f74ff21"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-bone-contact-candidate.ts.txt",
+    "bytes": 2568,
+    "sha256": "4cf25fa70c9aa95ba3963f8133057fe21b3e1efa0303573aad6bf95e873a6350"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-bone-contact-replay.mjs",
+    "bytes": 3930,
+    "sha256": "9385efc5c5788a7602b9b766c17a2985c5c73a915392ad8525d5a2270ecf2f9b"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-bone-contact-setup.py",
+    "bytes": 3091,
+    "sha256": "33424a86e600bf63e54483e00ae7792b520e4e340210bb95c89692746edd46f2"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-bone-query-candidate.ts.txt",
+    "bytes": 5925,
+    "sha256": "ca4d4450a3c89a0bf205f66569f66f17e083310604e2d944f28cf2e5dfd39e0d"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-bone-query-check.json",
+    "bytes": 1195,
+    "sha256": "9228da1971733f8bbec9d37e51ed70456c16fdf9bc49cd2dd2f801ed87d651b4"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-bone-query-check.mjs",
+    "bytes": 2872,
+    "sha256": "3fd53f26028b9d6450f05dc8e44f37d4a14e5cc4da85c6398c1962e2e3c47ea6"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-bounded-elastic-setup.py",
+    "bytes": 1779,
+    "sha256": "31819fd18c5d6ee862fbeb3b1dad7196dd76a495d22157eb6c772cf07d8ad035"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-contact-release-setup.py",
+    "bytes": 471,
+    "sha256": "5adcb06b45574ec7430c4bdc4bcdd99621d8855076ec26d27d14b0f6d4ced595"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-coupled-projection-check.json",
+    "bytes": 1442,
+    "sha256": "0eabf52ba8cf465e997dbc11347dbb1e7a4f0ec2a5c3d3023d457625b956f28f"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-coupled-projection-check.mjs",
+    "bytes": 3395,
+    "sha256": "ca98137355f5cc80823c55355741ac3f0acfcf4535f0f2ce5ba016aa83c0dc88"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-coupled-projection-diagnostic.ts.txt",
+    "bytes": 3621,
+    "sha256": "e25c88bf4f92e249ffa2e34267737734b4111a226f17d24c6b908625a95cad90"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-coupled-projection.ts.txt",
+    "bytes": 3505,
+    "sha256": "c6c0597af8e40958fb03b790e374a474de3e2ae689e800ddd995de69ed259a91"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-cycle-verdict.py",
+    "bytes": 1048,
+    "sha256": "669455fcfb6cc70301f05a0f787ea29cb633dd25420a3bc70b6c51de42935819"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-direct-trial-batch-diagnostic-state.json",
+    "bytes": 512659,
+    "sha256": "a36f3a337ebe1b9f3b03b32862bee2caa5896055ec8293192e3bffa4373b3fa2"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-direct-trial-batch-diagnostic.json",
+    "bytes": 249918,
+    "sha256": "25bf7d9d9d1cdfa95ca222647cd26df103d6cff29cf431923eb79010cf47900e"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-direct-trial.mjs",
+    "bytes": 2704,
+    "sha256": "9db0fb6ad10823843d2bd04a99752c1c44b0112f7aff2c1cb18b20b3c0fd838f"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-elastic-energy-check.json",
+    "bytes": 581,
+    "sha256": "7ff38d2b054636ed62a1f252485c00eb869acd2eff7259c123d10c061617b0d2"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-elastic-energy-check.mjs",
+    "bytes": 2562,
+    "sha256": "5fd23ccc0a7a0d193c59eca219518d5e3c221632847359f52ef516fffc3d5b7a"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-elastic-energy.ts.txt",
+    "bytes": 8295,
+    "sha256": "d38895e777266fc082939cfb940d49d204ef71fa801cd6a779c3fd0cbbc58b64"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-embedded-batch.ts.txt",
+    "bytes": 10365,
+    "sha256": "10d9df14255e9f38f15e3fbba7eb54a0986977e8808e7c272438a00d39827e91"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-benchmark-energy-capped.json",
+    "bytes": 274,
+    "sha256": "b40922488452a3184d0e1721862649f843c0b7a5e42206efbfb587cf55c8212c"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-benchmark.mjs",
+    "bytes": 2102,
+    "sha256": "9a115d73a695b43374422ebb3de831def00182031bd853ce28142d94fa9cf834"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-candidate-setup.py",
+    "bytes": 5168,
+    "sha256": "6c6aac0da1f844b0a26c5016fde3b9099f6380ee44f3c2621c457e1984b58c3d"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-cycle-setup.py",
+    "bytes": 2439,
+    "sha256": "e34a440b6e6a613ecf7470d6a25dd8bd5bc7b08493572c6c0dfac1ffc4765e74"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-cycle.mjs",
+    "bytes": 4296,
+    "sha256": "2ab82aae135d113bd08502a60f4e1465f4e68e6f30feb0457722ad810d9d53c0"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-owned-energy-capped.json",
+    "bytes": 3150,
+    "sha256": "7bc950861c93294bc2216c13b114b0f540db4cdeec36e5014fdc0c1b83d20145"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-owned-status.mjs",
+    "bytes": 3774,
+    "sha256": "268d17b4d451dfb14c56c58e0aff336fd555c90d47a89b52144d963bcfcb5a7e"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-prefix-energy-bone-guard-before.json",
+    "bytes": 540514,
+    "sha256": "51c543d66125fab61e9936748091138569e96700e128fdb29fda012a78cf454a"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-prefix-energy-bone-guard-trace.json",
+    "bytes": 66747,
+    "sha256": "ae980a2f30d096ca8238d64e30375e2ad1cce0bf7e70a11feab32def4df0d7ff"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-prefix-energy-bone-guard.json",
+    "bytes": 18508,
+    "sha256": "e9a1dd146b8af60d6779e7d7d1313bde3581143f48eadc23d8cb451207d8f08a"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-energy-prefix.mjs",
+    "bytes": 2904,
+    "sha256": "45e7660371a491954b9a1d17848d35cd8eb915885a8d0adba638397870dd9e03"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-mechanics-energy-bone-capped.ts.txt",
+    "bytes": 14329,
+    "sha256": "020c889bd15f59383077cdb25e98a646deb1f8d94c70eae97e07a1be66c10ea8"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-mechanics-energy-bone-guard.ts.txt",
+    "bytes": 14328,
+    "sha256": "ab660ea2bfc25fded1bd15dd8819375986e58e4c1816bf07ad6b4ad33c18a31f"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-projection-summary.json",
+    "bytes": 94282,
+    "sha256": "a3ade87f69dc8956bbfb44563a252d50b1b2179c7ec66cd79a2f0c6be025e61c"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-projection-summary.mjs",
+    "bytes": 2759,
+    "sha256": "dd73df2e90d7e62410eaa959d5ad4e22995eba184195673222e8217ca707d033"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-regional-job.py",
+    "bytes": 389,
+    "sha256": "35bb311002de64e735034010d45f13d5808684fd115552300a4df9dbc017243d"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-batch-bone-diagnostic.ts.txt",
+    "bytes": 37215,
+    "sha256": "af2214c352b2c2b07020d3dc7bdc5b5410613e8dbf97e4fb5085a4873dee82bd"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-batch-bone.ts.txt",
+    "bytes": 37031,
+    "sha256": "18b5dd57d26bd5f16c9b691f4b3801f42af9983911b9f0b2caffa15c3d769801"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-batch-diagnostic.ts.txt",
+    "bytes": 36549,
+    "sha256": "77e7dc0ce465183dc3fe1bde7187589d1c52f1802a54ce42b8f6a8f21db77cfc"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-batch.ts.txt",
+    "bytes": 36365,
+    "sha256": "52cbfbeb4a8ee3b078afa224a4a5ee1d9845056af0a1b19aa2871fa0be7c85a4"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-bone-contact.ts.txt",
+    "bytes": 34745,
+    "sha256": "a07c9661dd5a950a6b572dccd3219efb32d5a98db0f54f1630f791b7343c5ade"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-bounded-elastic.ts.txt",
+    "bytes": 35358,
+    "sha256": "fbda2721a2a538ec3b774454c26ecbe95ad5c85ab1dae5915294f54b53d1a39a"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-contact-release.ts.txt",
+    "bytes": 34091,
+    "sha256": "4efa56d29bf096165e570ee8931926578396828dbd1670ef1a638b442b8610ef"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-energy-bone-capped.ts.txt",
+    "bytes": 35551,
+    "sha256": "302a3aa539748ba4326262d462fcf58fa6f39a3b5590ab7bd72240e3b0331e87"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-energy-bone-guard.ts.txt",
+    "bytes": 35066,
+    "sha256": "b9f3bfddff29b2585e8948118a65eafbe1d68036efb62afabc0ff3de72c41d99"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-energy-capped.ts.txt",
+    "bytes": 34880,
+    "sha256": "a14dcb996e2e3f9ec61a3eb64db636e17c34e2b0ce50543cb972502ec2fb3b85"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-energy-guard.ts.txt",
+    "bytes": 34395,
+    "sha256": "01f1b726b49614ff190f71b1ecd2d8dccfef3f5bb8c2b87e7d11c01f5dbb86c1"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v10-v16-debug.ts.txt",
+    "bytes": 34090,
+    "sha256": "993d371ddc783633e608404502a8b4409ab48a507ae04e02d1f9fddd73b98576"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-solver-v16-preview.ts.txt",
+    "bytes": 37341,
+    "sha256": "6781ebbada66c0c43b0651a591e460dd1060a8e29365fcc612135ff6b8a9eacd"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-transfer-cycle.mjs",
+    "bytes": 2883,
+    "sha256": "60fcea387bdb4292ef3ff3ef9e127c0515bdbbe772111e9fff1fd5b496a3690f"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-bone-overlap.mjs",
+    "bytes": 3727,
+    "sha256": "59cc85f7845c4b0897e72245a54f2afc19c03d1633bd13c15c5081a0fb4ba8bb"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-bone-sample-check.mjs",
+    "bytes": 3623,
+    "sha256": "47f7cc40e64f4f0094aed2a5708a313cc25a8c3ce9f78a186a9145de725e9f1d"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-preview-frame.json",
+    "bytes": 1301232,
+    "sha256": "2c43bc6e48a5e70b25c3b2fcc6498c8df5f4a87eca835e89992327a27130421e"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-preview-setup.py",
+    "bytes": 829,
+    "sha256": "dbcd43b09dade0b957d7d827072f93aee6b29f577f180a53aa407f8cba0c8b30"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-preview-ui.py",
+    "bytes": 3058,
+    "sha256": "14a9b49b253dd301ab285568721f55ae37b034cb9957ccfd52b5f2e1cea1dc9e"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-preview.mjs",
+    "bytes": 1987,
+    "sha256": "d7873e13c55fb442dca76bd184ebeb85a8c2b85d469e1cee41875c7cba7f4e4d"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-batch-bone-state.json",
+    "bytes": 585680,
+    "sha256": "8ca5d75def131f40b36c5ef0e32b617552cfc463ccc8b54631a659834e2701f1"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-batch-bone.json",
+    "bytes": 100794,
+    "sha256": "dd0b5c855bd51a62287ff028980ace84bd71b6807523cd16b16a79e0525ee13c"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-batch-state.json",
+    "bytes": 538391,
+    "sha256": "cb59f4b8d02ef239b8b04591727c6ac03aad3e61d0ad303413f4ff3e5ef4b8f4"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-batch.json",
+    "bytes": 97715,
+    "sha256": "2e09e7eff37a8e41e26afa278b826daf356581d23519a8cb0cd014b7b71d3aae"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-bone-contact-state.json",
+    "bytes": 585680,
+    "sha256": "8ca5d75def131f40b36c5ef0e32b617552cfc463ccc8b54631a659834e2701f1"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-bone-contact.json",
+    "bytes": 55484,
+    "sha256": "c5835aafea0269119b216278a87d03ab60d0a3f2e832be25562e45801f1fc51f"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-bounded-elastic-state.json",
+    "bytes": 538392,
+    "sha256": "f7cbb710b57a24752045e65e8e022106a4f322167831ae7e88aea6c55d66edd5"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-bounded-elastic.json",
+    "bytes": 53475,
+    "sha256": "2f3c8e7cc2004f2aaf17b1902819ff7df433e1ec3cfae1706137b845c57ac82f"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-contact-release-state.json",
+    "bytes": 538391,
+    "sha256": "cb59f4b8d02ef239b8b04591727c6ac03aad3e61d0ad303413f4ff3e5ef4b8f4"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-contact-release.json",
+    "bytes": 53196,
+    "sha256": "d378e3f944e90e93f78cc462328e1df0a4ae1be5dbd7446fba63a31c2cb7ac6e"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-energy-capped-state.json",
+    "bytes": 538414,
+    "sha256": "f71da976b23aa7110427754bc7f105c9a749520d8bd1a3be51753f881f58d6f1"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-energy-capped.json",
+    "bytes": 142349,
+    "sha256": "fe2faee4464bfe618e49617eb036c15917443472c75a904e9393f38d52b7a531"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-energy-guard-state.json",
+    "bytes": 538414,
+    "sha256": "f71da976b23aa7110427754bc7f105c9a749520d8bd1a3be51753f881f58d6f1"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-energy-guard.json",
+    "bytes": 142915,
+    "sha256": "975355d46500c22158a25f8b253b2a7e6d4360064eecee0a9242bc4270470a54"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-setup.py",
+    "bytes": 1660,
+    "sha256": "ae12b126fb32e8671d82bbbdeefa85a1170522c6e9e04465df7ff612c6e7b2a7"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-v16-debug-settle-state.json",
+    "bytes": 538391,
+    "sha256": "cb59f4b8d02ef239b8b04591727c6ac03aad3e61d0ad303413f4ff3e5ef4b8f4"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-v16-debug-settle.json",
+    "bytes": 157446,
+    "sha256": "1d09b7901b314244a4baaf55b134dec127af100b4e3449c56f71718df99cb755"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-v16-debug-state.json",
+    "bytes": 538392,
+    "sha256": "f7cbb710b57a24752045e65e8e022106a4f322167831ae7e88aea6c55d66edd5"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay-v16-debug.json",
+    "bytes": 52847,
+    "sha256": "da615646419868956b8dbde698cc2827537fc956e2cf299715ea6ee1340aa8e1"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-replay.mjs",
+    "bytes": 3755,
+    "sha256": "55f34e51262cd6dc02dbcce8924d40895a07a9a4c2d22eb23b9a4ea96989c466"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/nswt-v16-stationary-peak.json",
+    "bytes": 538392,
+    "sha256": "8f04c6f9a7472b27de5dcf9537a865a0bc1855c1ccb022e33ae56ce91604cd0e"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/regional-batch-bone-replay.log",
+    "bytes": 827,
+    "sha256": "9eb764453fff0e9170a335a30854c09b8de222681649eaad8dbef9cb3ef49e50"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/regional-batch-contact-replay.log",
+    "bytes": 669,
+    "sha256": "28727c7c007bf53541711640b4f28169c99f65a52baad1223ddff6114c763707"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/regional-energy-bone-prefix.log",
+    "bytes": 10213,
+    "sha256": "7a38487c0efe7a29730e16be05dac602a1d08753d0457a5a6bfd7fbc881c7d93"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/regional-energy-capped-replay.log",
+    "bytes": 1152,
+    "sha256": "35d4f575bc9abbf5efd9f1739ca655d4d32c2d2651db966ec2f308397982fd0f"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/regional-energy-guard-replay.log",
+    "bytes": 676,
+    "sha256": "663864c8f82c8b524e0d742446757fa25b7dc72762acac4a2c29acfd7601a773"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/isolated/regional-v16-bone-surface-check.log",
+    "bytes": 1173,
+    "sha256": "120f7968823bad951ab6b3f3edbbb41ff64ffdf0154a396bcc2e6d40f9ac921b"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/bone-overlap.json",
+    "bytes": 2434,
+    "sha256": "9b1da45feb2f36f0b6caff5bcafd45cd1697b628d21ab4cd52031194daf91822"
+  },
+  {
+    "path": "docs/evidence/pelvic-regional/diagnostic-projections-v20/bone-overlap-surfaces.json",
+    "bytes": 4317,
+    "sha256": "a65192b26246220f3075213dc014f2dea15a2e3b3c0451180ff6cfa8128c9e4b"
+  }
+]

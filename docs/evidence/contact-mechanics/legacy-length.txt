@@ -1,0 +1,9 @@
+✔ full-length playback continues past the contact limit, reaches the base and loops along the unchanged atlas (15520.4113ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17639.5829

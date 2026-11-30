@@ -1,0 +1,182 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/clear-M-300-1795883260264.json",
+  "variant": "restoration-direct-long",
+  "index": 73,
+  "seconds": 300.0345722,
+  "failure": "ContactComputationError: Contact computation failed (step-timeout) at frame 73 after 300034.6 ms",
+  "equilibrium": {
+    "trace": [
+      {
+        "iteration": 15,
+        "stage": "accepted",
+        "fraction": 0.00003580399607865561,
+        "initialMerit": 1.3090098258366518e-7,
+        "merit": 1.3090091478418667e-7,
+        "violation": 0.000036360257627758574
+      },
+      {
+        "iteration": 16,
+        "maximum": 0.0017047244772278646,
+        "rows": 1302,
+        "primal": 0.00007150302889908007,
+        "dual": 6.262457499345133e-12,
+        "stationarity": 0.0009951026822120333,
+        "linearConverged": false,
+        "cg": 0,
+        "factorizations": 16,
+        "bandwidth": 969,
+        "nonzeros": 90338,
+        "innerIterations": 1,
+        "energy": 4.733417413889848e-8
+      },
+      {
+        "iteration": 16,
+        "stage": "accepted",
+        "fraction": 0.00003580353134205724,
+        "initialMerit": 1.309011064127627e-7,
+        "merit": 1.30901038798275e-7,
+        "violation": 0.00003636151583967344
+      },
+      {
+        "iteration": 17,
+        "maximum": 0.001704746607224104,
+        "rows": 1303,
+        "primal": 0.00007150447055326085,
+        "dual": 3.958507044665682e-11,
+        "stationarity": 0.0009951481919828894,
+        "linearConverged": false,
+        "cg": 0,
+        "factorizations": 16,
+        "bandwidth": 969,
+        "nonzeros": 90338,
+        "innerIterations": 1,
+        "energy": 4.733427988640587e-8
+      }
+    ]
+  },
+  "rejected": [
+    {
+      "depth": 0.03294294642857143,
+      "result": {
+        "converged": false,
+        "iterations": 26,
+        "maximum": 6.103515625e-8,
+        "residual": 0.00030873263286464864
+      },
+      "residual": 0.00030873263286464864,
+      "strain": 0.9896002243130024,
+      "bone": -0.00012986543601904138,
+      "trace": [
+        {
+          "iteration": 25,
+          "maximum": 0.012216936495631393,
+          "rows": 1850,
+          "primal": 0.0018344693338156642,
+          "dual": 1.9183925702360685e-14,
+          "stationarity": 0.00760944427656642,
+          "linearConverged": false,
+          "cg": 0,
+          "factorizations": 46,
+          "bandwidth": 957,
+          "nonzeros": 85704,
+          "innerIterations": 3,
+          "energy": 0.0000011090201481394935
+        },
+        {
+          "iteration": 25,
+          "stage": "accepted",
+          "fraction": 0.000004995946100876052,
+          "initialMerit": 0.0003950251380360993,
+          "merit": 0.000395020789066514,
+          "violation": 0.00030873263286464864
+        },
+        {
+          "iteration": 26,
+          "maximum": 0.012209564999410736,
+          "rows": 1850,
+          "primal": 0.0009825828536211077,
+          "dual": 2.6843912681280992e-14,
+          "stationarity": 0.0076095750220052175,
+          "linearConverged": false,
+          "cg": 0,
+          "factorizations": 47,
+          "bandwidth": 957,
+          "nonzeros": 85704,
+          "innerIterations": 3,
+          "energy": 0.0000011090216867179157
+        },
+        {
+          "reason": "merit-line-search",
+          "initialMerit": 0.00039501964557527356,
+          "lastMerit": 0.0015893307335173858,
+          "initialViolation": 0.00030873263286464864,
+          "lastViolation": 0.0009812822026750746,
+          "penalty": 2283.665782462326,
+          "fraction": 0.0000012497405979030725
+        }
+      ]
+    },
+    {
+      "depth": 0.03274080165816327,
+      "result": {
+        "converged": false,
+        "iterations": 64,
+        "maximum": 0.0005,
+        "residual": 0.000018478150992207176
+      },
+      "residual": 1.2213293720808593e-7,
+      "strain": 1.0020288863582703,
+      "bone": 0.0000032411627030786884,
+      "trace": [
+        {
+          "iteration": 62,
+          "maximum": 0.0032852129686943804,
+          "rows": 1301,
+          "primal": 0.0034129355807541307,
+          "dual": 4.1750697936923356e-11,
+          "stationarity": 0.002550148739860841,
+          "linearConverged": false,
+          "cg": 0,
+          "factorizations": 44,
+          "bandwidth": 969,
+          "nonzeros": 118678,
+          "innerIterations": 3,
+          "energy": 2.663193305454843e-7
+        },
+        {
+          "iteration": 62,
+          "stage": "accepted",
+          "fraction": 0.30439426896498073,
+          "initialMerit": 3.115319923994655e-7,
+          "merit": 3.0944461860234834e-7,
+          "violation": 0.000021077791695418846
+        },
+        {
+          "iteration": 63,
+          "maximum": 0.0030401769219480994,
+          "rows": 1331,
+          "primal": 0.00002850209982874385,
+          "dual": 2.7458981616567827e-12,
+          "stationarity": 0.0022245534617981655,
+          "linearConverged": false,
+          "cg": 0,
+          "factorizations": 45,
+          "bandwidth": 969,
+          "nonzeros": 118674,
+          "innerIterations": 3,
+          "energy": 2.5700225097807603e-7
+        },
+        {
+          "iteration": 63,
+          "stage": "accepted",
+          "fraction": 0.16446411272657369,
+          "initialMerit": 3.099127310348591e-7,
+          "merit": 2.9299776716255964e-7,
+          "violation": 0.000018478150992207176
+        }
+      ]
+    }
+  ],
+  "elapsed": 0.006510416666666519,
+  "expectedElapsed": 0.020833333333333332
+}

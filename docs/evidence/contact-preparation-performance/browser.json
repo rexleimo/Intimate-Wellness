@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "firstReadyMs": 12452.99999997951,
+  "clearReadyMs": 1952.999999979511,
+  "cachedReturnMs": 234.99999986961484,
+  "progressText": "Preparing the full animation\u2026 5%\n\nOnce ready, playback and seeking do not need another calculation.",
+  "cachedAndPlaybackNoNewSolve": true,
+  "defaultPeakInsideMM": "4.0",
+  "supersededWorkerCancelled": true,
+  "jobs": [
+    {
+      "id": 1,
+      "angle": 0,
+      "length": 0.29
+    },
+    {
+      "id": 2,
+      "angle": 0,
+      "length": 0.135
+    },
+    {
+      "id": 3,
+      "angle": 6,
+      "length": 0.135
+    },
+    {
+      "id": 4,
+      "angle": 8,
+      "length": 0.135
+    }
+  ],
+  "completed": [
+    {
+      "id": 1,
+      "bytes": 29971476
+    },
+    {
+      "id": 2,
+      "bytes": 6200772
+    },
+    {
+      "id": 4,
+      "bytes": 6361068
+    }
+  ],
+  "errors": []
+}

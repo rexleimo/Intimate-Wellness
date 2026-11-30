@@ -1,0 +1,36 @@
+{
+  "english": {
+    "tag": "Model under revision · physiological behavior unvalidated",
+    "stopExplanation": "This model stops at first vault contact. That rule is unvalidated and does not establish human capacity.\nWall and support parameters are not calibrated against human measurements.",
+    "evidence": "Medical evidence & imaging\n\nContact constraints couple wall and prop, including flexible prop shape. Materials, supports and neighboring tissue transfer remain reduced approximations, unvalidated against human loading images.\n\nThe vaginal fornices surround the cervix. The uterine, vaginal and peritoneal cavities are distinct. Forniceal space, arousal and abdominal wall mechanics are not fully modeled.\n\nNCI / SEER · Female pelvic anatomy\n\nAnterior, posterior and lateral fornices surround the cervix. The pouch of Douglas lies between uterus and rectum; it is not a large open continuation of the vaginal lumen.\n\nCleveland Clinic · Vagina · 2025\n\nArousal can change vaginal dimensions and cervical position. Patient education ranges do not calibrate accommodation of these props.\n\nSchultz et al. · BMJ 1999 · MRI\n\nSmall-sample MRI shows deep penetration occupying a vaginal fornix with uterine elevation, without uterine enlargement during arousal. The reported 120° describes the penile body relative to its root, not a prop bend.\n\nAppelbaum et al. · 2018 · T2 MRI\n\nGel-distension MRI supports a narrow lower zone, wedge-shaped transition and expanded forniceal zone. Of 107 scans, 100 entered qualitative and 89 quantitative analyses. This does not establish universal capacity or passage of large props.\n\nLuo et al. · 2016 · MRI\n\nMRI of 80 women shows substantial variation in regional vaginal axes and dimensions. An axis at 90° to horizontal is not a local right-angle bend.\n\nDubik et al. · 2025 · Biomechanics review\n\nTissue is nonlinear, viscoelastic and direction-dependent. One modulus cannot validate all large deformations. Current reaction and pressure remain uncalibrated model outputs.\n\nZhang et al. · 2024 · 3D ultrasound\n\nPublic abstract only: pressure, volume and 3D shape were recorded in 16 patients with prolapse. Such loading measurements are needed for validation; these are not arousal parameters for healthy populations.\n\nHarlaar et al. · 2008 · Pelvic anatomy\n\nVaginal wall and peritoneum separate the posterior fornix from the pouch of Douglas. Surgical transvaginal access is not a normally open passage.\n\nCleveland Clinic · Abdominal distension · 2026\n\nAbdominal distension has multiple causes and does not establish an open communicating cavity. Insertion depth and abdominal wall displacement have not been validated together for this model.",
+    "links": [
+      "https://training.seer.cancer.gov/cervical-uterine/anatomy/",
+      "https://my.clevelandclinic.org/health/body/22469-vagina",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC28302/figure/F3/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211784/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916004/figure/F5/",
+      "https://www.nature.com/articles/s44294-024-00047-7",
+      "https://doi.org/10.1002/mp.16810",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2471397/",
+      "https://my.clevelandclinic.org/health/symptoms/21819-abdominal-distension-distended-abdomen"
+    ]
+  },
+  "chinese": {
+    "tag": "模型待重建 · 医学效果未验收",
+    "stopExplanation": "当前模型在首次穹窿接触后停止；这项规则未经医学验证，不能代表人体容纳上限。\n壁面与支撑参数尚未用人体实测校准。",
+    "evidence": "医学依据与真实 MRI\n\n壁面和道具通过接触约束相互作用，柔性姿态参与计算。材料、支撑与邻近组织传递仍为降阶近似，尚未经人体加载影像验证。\n\n阴道穹窿围绕宫颈；宫腔、阴道腔与壁外的腹膜腔需要区分。当前模型尚未完整表达穹窿空间、兴奋状态及腹壁受力响应。\n\nNCI / SEER · Female pelvic anatomy\n\n宫颈周围有前、后和侧穹窿。Douglas 腔位于子宫与直肠之间，不是阴道腔直接延续的大通道。\n\nCleveland Clinic · Vagina · 2025\n\n兴奋可改变阴道长度、宽度和宫颈位置；科普范围不能直接作为当前道具的容纳参数。\n\nSchultz et al. · BMJ 1999 · MRI\n\n小样本影像显示深部进入可占据阴道穹窿，并伴随子宫位置上移；未观察到性唤起时子宫体积增大。文中约 120° 指阴茎体与其根部的关系，不能套用为道具折角。\n\nAppelbaum et al. · 2018 · T2 MRI\n\n凝胶扩张 MRI 支持较窄下段、楔形过渡区及较宽穹窿区。107 次扫描中 100 次纳入定性、89 次纳入定量分析；研究不建立通用容量或粗道具通行尺寸。\n\nLuo et al. · 2016 · MRI\n\n80 人研究显示阴道分段走向和尺寸存在明显个体差异。相对水平线的 90° 是轴线方向，并非局部直角弯折。\n\nDubik et al. · 2025 · Biomechanics review\n\n组织具有非线性、黏弹性及方向差异；现有数据不足以用一个模量验证全部大变形。当前反力和压力仍是未校准的模型值。\n\nZhang et al. · 2024 · 3D ultrasound\n\n仅核查公开摘要：16 名脱垂患者的研究同时记录压力、体积和三维形状，提示需要加载验证；不能直接外推为健康人群的兴奋参数。\n\nHarlaar et al. · 2008 · Pelvic anatomy\n\n后穹窿与 Douglas 腔之间隔有阴道壁及腹膜。经阴道腹腔手术的通路不能画成正常开放通道。\n\nCleveland Clinic · Abdominal distension · 2026\n\n腹部膨隆有多种原因，不能凭外形认定存在相通空腔。当前没有与本模型匹配的插入深度—腹壁隆起加载验证。",
+    "links": [
+      "https://training.seer.cancer.gov/cervical-uterine/anatomy/",
+      "https://my.clevelandclinic.org/health/body/22469-vagina",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC28302/figure/F3/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211784/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916004/figure/F5/",
+      "https://www.nature.com/articles/s44294-024-00047-7",
+      "https://doi.org/10.1002/mp.16810",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2471397/",
+      "https://my.clevelandclinic.org/health/symptoms/21819-abdominal-distension-distended-abdomen"
+    ]
+  },
+  "pageErrors": [],
+  "scope": "Status and source content captured only. Numerical timeline and new physiological behavior were not verified."
+}

@@ -1,0 +1,98 @@
+{
+  "scope": "Actual current production Worker, original M, default prescribed settings",
+  "wallMilliseconds": 10205.032200000001,
+  "updates": [
+    {
+      "milliseconds": 668.0826,
+      "completed": 1,
+      "percent": 0
+    },
+    {
+      "milliseconds": 797.0875000000001,
+      "completed": 4,
+      "percent": 1
+    },
+    {
+      "milliseconds": 903.0942,
+      "completed": 8,
+      "percent": 3
+    },
+    {
+      "milliseconds": 1006.2054,
+      "completed": 12,
+      "percent": 4
+    },
+    {
+      "milliseconds": 1128.9318,
+      "completed": 16,
+      "percent": 5
+    },
+    {
+      "milliseconds": 1227.385,
+      "completed": 20,
+      "percent": 7
+    },
+    {
+      "milliseconds": 1330.0046,
+      "completed": 24,
+      "percent": 8
+    },
+    {
+      "milliseconds": 1436.4948000000002,
+      "completed": 28,
+      "percent": 9
+    },
+    {
+      "milliseconds": 1565.1429999999998,
+      "completed": 33,
+      "percent": 11
+    },
+    {
+      "milliseconds": 1668.7877,
+      "completed": 37,
+      "percent": 12
+    },
+    {
+      "milliseconds": 1773.3902,
+      "completed": 41,
+      "percent": 14
+    },
+    {
+      "milliseconds": 2042.2105,
+      "completed": 42,
+      "percent": 14
+    },
+    {
+      "milliseconds": 2374.4022000000004,
+      "completed": 43,
+      "percent": 14
+    },
+    {
+      "milliseconds": 3216.6124,
+      "completed": 44,
+      "percent": 15
+    },
+    {
+      "milliseconds": 4699.5413,
+      "completed": 45,
+      "percent": 15
+    },
+    {
+      "milliseconds": 6317.7917,
+      "completed": 46,
+      "percent": 15
+    },
+    {
+      "milliseconds": 8199.114300000001,
+      "completed": 47,
+      "percent": 16
+    }
+  ],
+  "result": {
+    "id": 1,
+    "error": "Contact computation failed (step-timeout) at frame 47 after 2007.3 ms",
+    "reason": "step-timeout",
+    "failedFrame": 47,
+    "milliseconds": 2007.2549999999992
+  }
+}

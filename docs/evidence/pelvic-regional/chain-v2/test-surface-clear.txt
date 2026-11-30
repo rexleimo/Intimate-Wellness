@@ -1,0 +1,2429 @@
+(node:22628) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Pelvic trial rejected {
+  next: 0.02946914455782313,
+  residual: 0.000038155684116674554,
+  normalForce: 5.8101403412406105,
+  root: [ 0.04099145707181558, -2.351939292226438, -0.08275483510930304 ],
+  wallResidual: 0.000038155684116674554,
+  capResidual: 0,
+  worstWall: 23,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0064411864072735,
+  edge: {
+    a: 11,
+    b: 0,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000560202979930791,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030003972789115648,
+  residual: 0.00003930271209836439,
+  normalForce: 6.007339264335372,
+  root: [ 0.032348106504751915, -2.3936899116141266, -0.07849498723144814 ],
+  wallResidual: 0.00003930271209836439,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 0,
+  strain: 1.0186962811272846,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005418345271711946,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390918496172496,
+  normalForce: 6.072765507882983,
+  root: [ 0.026848473819539344, -2.4133710690741013, -0.08184542099953407 ],
+  wallResidual: 0.0000390918496172496,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230122243075739,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436278229825707,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003908870401434991,
+  normalForce: 6.072864462145667,
+  root: [ 0.026902156656034446, -2.413417058191576, -0.08180093715603197 ],
+  wallResidual: 0.00003908870401434991,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230154374316995,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436277303985181,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003908854716355367,
+  normalForce: 6.073156386947739,
+  root: [ 0.02691461207446965, -2.413581161118224, -0.08173441601927277 ],
+  wallResidual: 0.00003908854716355367,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230162673813958,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436332416402517,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003908952125968729,
+  normalForce: 6.073170971859557,
+  root: [ 0.026874459181652686, -2.4135910885750596, -0.08177715439673666 ],
+  wallResidual: 0.00003908952125968729,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230169963621536,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436333152417342,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909019354373516,
+  normalForce: 6.073152401894831,
+  root: [ 0.026845712978173446, -2.4135794205550885, -0.0818086007405252 ],
+  wallResidual: 0.00003909019354373516,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230181231153332,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436326530189298,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909053182176922,
+  normalForce: 6.07317655525305,
+  root: [ 0.02683597655046991, -2.413592651838579, -0.0818048664155762 ],
+  wallResidual: 0.00003909053182176922,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230188151601387,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331342951589,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909055669602812,
+  normalForce: 6.073189304032605,
+  root: [ 0.026836104644506732, -2.413600437965332, -0.08179799554300232 ],
+  wallResidual: 0.00003909055669602812,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230190260061194,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633431053156,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090460242793834,
+  normalForce: 6.073181633857993,
+  root: [ 0.02683914858284983, -2.413596341284884, -0.08179675119658184 ],
+  wallResidual: 0.000039090460242793834,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230189327889099,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436332916116268,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909038006513765,
+  normalForce: 6.0731736877744185,
+  root: [ 0.0268423275413796, -2.4135917330764305, -0.08179592049004185 ],
+  wallResidual: 0.00003909038006513765,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187235891297,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331553662422,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035256455598,
+  normalForce: 6.073171088137451,
+  root: [ 0.0268441006667042, -2.4135901707139045, -0.08179436450651592 ],
+  wallResidual: 0.00003909035256455598,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230185874375912,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331305396813,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909036406831573,
+  normalForce: 6.073171199799301,
+  root: [ 0.026844321049016757, -2.4135902353917618, -0.08179319996672967 ],
+  wallResidual: 0.00003909036406831573,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230185909502174,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331393434561,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909038617367494,
+  normalForce: 6.073173063043267,
+  root: [ 0.026843978952663466, -2.413591342937401, -0.08179242638835814 ],
+  wallResidual: 0.00003909038617367494,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230186766292437,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331552416103,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909039624594435,
+  normalForce: 6.073175893191989,
+  root: [ 0.026843880367381532, -2.4135930326982913, -0.08179175721778019 ],
+  wallResidual: 0.00003909039624594435,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187637217414,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633175064517,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903874860557,
+  normalForce: 6.073178245879012,
+  root: [ 0.026844191913501774, -2.4135944708559847, -0.0817912545711188 ],
+  wallResidual: 0.0000390903874860557,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230188130278595,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331866687065,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090366993090736,
+  normalForce: 6.0731793778486125,
+  root: [ 0.0268447308795815, -2.413595205139035, -0.08179098725515707 ],
+  wallResidual: 0.000039090366993090736,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230188244902747,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331855270794,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909034612598408,
+  normalForce: 6.073179486102673,
+  root: [ 0.0268452521105628, -2.413595322063137, -0.08179089560814229 ],
+  wallResidual: 0.00003909034612598408,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230188129745181,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331778138752,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090332689641766,
+  normalForce: 6.073179058644494,
+  root: [ 0.026845578365979332, -2.4135950939319404, -0.08179091075876702 ],
+  wallResidual: 0.000039090332689641766,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187936823991,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331702422822,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090328809665564,
+  normalForce: 6.073178490925884,
+  root: [ 0.02684565140837555, -2.4135947565385734, -0.08179099780130246 ],
+  wallResidual: 0.000039090328809665564,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187771896435,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331658188138,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909033236479745,
+  normalForce: 6.073178020185115,
+  root: [ 0.026845523685610297, -2.4135944608780395, -0.08179112916949247 ],
+  wallResidual: 0.00003909033236479745,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187679480793,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331648591179,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909033957221267,
+  normalForce: 6.073177728718166,
+  root: [ 0.026845299607055777, -2.413594266126177, -0.08179127388492312 ],
+  wallResidual: 0.00003909033957221267,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187653977272,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331663260721,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909034692379035,
+  normalForce: 6.073177586733091,
+  root: [ 0.02684507787124227, -2.413594162096286, -0.0817914054153507 ],
+  wallResidual: 0.00003909034692379035,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187664155366,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331686383545,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090352202484496,
+  normalForce: 6.0731775259245815,
+  root: [ 0.026844919973537523, -2.4135941123226186, -0.08179150675851264 ],
+  wallResidual: 0.000039090352202484496,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187678771427,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331704735384,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035469107716,
+  normalForce: 6.073177494146232,
+  root: [ 0.026844844647677293, -2.4135940867714827, -0.08179157113293166 ],
+  wallResidual: 0.00003909035469107716,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187681106204,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331712380103,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035481876669,
+  normalForce: 6.073177469637092,
+  root: [ 0.026844838599888503, -2.4135940712293857, -0.08179160084891082 ],
+  wallResidual: 0.00003909035481876669,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187669928756,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331710192187,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903535756118,
+  normalForce: 6.073177450759389,
+  root: [ 0.026844873210551786, -2.4135940624274475, -0.08179160431792572 ],
+  wallResidual: 0.0000390903535756118,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187652662253,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363317026480776,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090351970628295,
+  normalForce: 6.07317744202684,
+  root: [ 0.026844919558858267, -2.413594060782467, -0.0817915920804098 ],
+  wallResidual: 0.000039090351970628295,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018763778894,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331694580078,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903506955545,
+  normalForce: 6.073177445750112,
+  root: [ 0.026844957669397092, -2.4135940660712425, -0.08179157357672984 ],
+  wallResidual: 0.0000390903506955545,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187630345333,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331689159711,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035002329017,
+  normalForce: 6.073177459881777,
+  root: [ 0.026844979254672108, -2.4135940763595114, -0.08179155547535527 ],
+  wallResidual: 0.00003909035002329017,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187630926777,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331687323331,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909034989155527,
+  normalForce: 6.073177479459785,
+  root: [ 0.026844985452268082, -2.413594088718226, -0.08179154134613832 ],
+  wallResidual: 0.00003909034989155527,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187636984038,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331688299439,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035007124487,
+  normalForce: 6.073177499084056,
+  root: [ 0.026844982242673354, -2.4135941003580066, -0.08179153218985565 ],
+  wallResidual: 0.00003909035007124487,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187644898852,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316905905144,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903503273074,
+  normalForce: 6.073177514824804,
+  root: [ 0.02684497606714958, -2.4135941094213216, -0.08179152735208935 ],
+  wallResidual: 0.0000390903503273074,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187651722094,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331692846235,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035051098686,
+  normalForce: 6.073177525003214,
+  root: [ 0.02684497121855654, -2.413594115232792, -0.08179152546340397 ],
+  wallResidual: 0.00003909035051098686,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187655997245,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331694312861,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035057766616,
+  normalForce: 6.073177529929722,
+  root: [ 0.026844969229222804, -2.413594118093132, -0.08179152515127719 ],
+  wallResidual: 0.00003909035057766616,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187657692955,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331694861521,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350554361886,
+  normalForce: 6.07317753106231,
+  root: [ 0.026844969626168492, -2.4135941188374535, -0.08179152542725157 ],
+  wallResidual: 0.000039090350554361886,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187657612637,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331694756456,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350493882486,
+  normalForce: 6.073177530122628,
+  root: [ 0.026844971121595253, -2.4135941184008285, -0.08179152577494536 ],
+  wallResidual: 0.000039090350493882486,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765674054,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331694372512,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035043965156,
+  normalForce: 6.073177528486339,
+  root: [ 0.02684497255379089, -2.413594117524975, -0.08179152604247472 ],
+  wallResidual: 0.00003909035043965156,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187655813214,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331694000227,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035041223946,
+  normalForce: 6.073177526964194,
+  root: [ 0.02684497332032476, -2.4135941166571055, -0.08179152626795087 ],
+  wallResidual: 0.00003909035041223946,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187655181444,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633169377492,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350411906394,
+  normalForce: 6.073177525853169,
+  root: [ 0.026844973357396613, -2.413594115977275, -0.08179152652653204 ],
+  wallResidual: 0.000039090350411906394,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654888832,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693705558,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903504276334,
+  normalForce: 6.073177525131727,
+  root: [ 0.026844972918914797, -2.4135941154966174, -0.08179152685223182 ],
+  wallResidual: 0.0000390903504276334,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654819831,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693734415,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035044754455,
+  normalForce: 6.073177524655975,
+  root: [ 0.026844972329270488, -2.4135941151552958, -0.08179152722347002 ],
+  wallResidual: 0.00003909035044754455,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654831844,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693794144,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903504634936,
+  normalForce: 6.073177524287369,
+  root: [ 0.02684497182130595, -2.41359411488847, -0.08179152758516166 ],
+  wallResidual: 0.0000390903504634936,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654833123,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693841875,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035047266682,
+  normalForce: 6.073177523956736,
+  root: [ 0.026844971499951097, -2.413594114662066, -0.08179152788475542 ],
+  wallResidual: 0.00003909035047266682,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654790972,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693861543,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035047559156,
+  normalForce: 6.073177523655241,
+  root: [ 0.02684497136338136, -2.413594114469306, -0.08179152809218503 ],
+  wallResidual: 0.00003909035047559156,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654716105,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693857102,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035047471032,
+  normalForce: 6.073177523408022,
+  root: [ 0.026844971356751773, -2.4135941143202393, -0.08179152820506505 ],
+  wallResidual: 0.00003909035047471032,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765463524,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693840302,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350472312935,
+  normalForce: 6.07317752323926,
+  root: [ 0.02684497141500136, -2.4135941142238337, -0.0817915282409835 ],
+  wallResidual: 0.000039090350472312935,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654571414,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633169382241,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046962758,
+  normalForce: 6.07317752315902,
+  root: [ 0.026844971492838533, -2.413594114182062, -0.08179152822736392 ],
+  wallResidual: 0.00003909035046962758,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765453309,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938083875,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046756673,
+  normalForce: 6.073177523151511,
+  root: [ 0.026844971560202945, -2.413594114183369, -0.08179152818810301 ],
+  wallResidual: 0.00003909035046756673,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654520981,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938012225,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350466109564,
+  normalForce: 6.073177523194796,
+  root: [ 0.026844971611638194, -2.413594114213705, -0.08179152814268725 ],
+  wallResidual: 0.000039090350466109564,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765452545,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693798271,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046539486,
+  normalForce: 6.073177523260132,
+  root: [ 0.026844971644333932, -2.4135941142558424, -0.08179152810093662 ],
+  wallResidual: 0.00003909035046539486,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765453935,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693798684,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046498546,
+  normalForce: 6.073177523327517,
+  root: [ 0.026844971663036874, -2.413594114297991, -0.08179152806771228 ],
+  wallResidual: 0.00003909035046498546,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654555631,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693800415,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350464846685,
+  normalForce: 6.073177523384888,
+  root: [ 0.026844971671651906, -2.413594114333341, -0.08179152804373406 ],
+  wallResidual: 0.000039090350464846685,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765457043,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633169380256,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350464843215,
+  normalForce: 6.073177523428082,
+  root: [ 0.026844971673412713, -2.4135941143596558, -0.08179152802779471 ],
+  wallResidual: 0.000039090350464843215,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654582572,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693804706,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350464916074,
+  normalForce: 6.073177523457795,
+  root: [ 0.026844971670999165, -2.4135941143774198, -0.0817915280180667 ],
+  wallResidual: 0.000039090350464916074,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654591703,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693806675,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046512424,
+  normalForce: 6.073177523476988,
+  root: [ 0.026844971666698404, -2.4135941143886517, -0.08179152801285676 ],
+  wallResidual: 0.00003909035046512424,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654598388,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693808346,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046531506,
+  normalForce: 6.073177523488327,
+  root: [ 0.026844971662284528, -2.413594114395257, -0.08179152801084508 ],
+  wallResidual: 0.00003909035046531506,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654602645,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809618,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465356694,
+  normalForce: 6.0731775234939285,
+  root: [ 0.026844971658330843, -2.4135941143983812, -0.081791528010863 ],
+  wallResidual: 0.000039090350465356694,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765460528,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693810519,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046550588,
+  normalForce: 6.073177523494998,
+  root: [ 0.02684497165487049, -2.413594114398894, -0.08179152801185095 ],
+  wallResidual: 0.00003909035046550588,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654606713,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693811287,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046551282,
+  normalForce: 6.073177523493847,
+  root: [ 0.026844971654381388, -2.413594114398064, -0.08179152801399361 ],
+  wallResidual: 0.00003909035046551282,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654606024,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693811004,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046555098,
+  normalForce: 6.073177523489865,
+  root: [ 0.026844971653748155, -2.4135941143955866, -0.0817915280160497 ],
+  wallResidual: 0.00003909035046555098,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654604832,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693810807,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046551629,
+  normalForce: 6.073177523484339,
+  root: [ 0.026844971652800212, -2.413594114392189, -0.0817915280176771 ],
+  wallResidual: 0.00003909035046551629,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765460367,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693810837,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046552323,
+  normalForce: 6.073177523479918,
+  root: [ 0.026844971653930114, -2.4135941143895683, -0.08179152801961086 ],
+  wallResidual: 0.00003909035046552323,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654601672,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633169381013,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465412205,
+  normalForce: 6.073177523475382,
+  root: [ 0.026844971653905758, -2.4135941143868007, -0.08179152802099504 ],
+  wallResidual: 0.000039090350465412205,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654600407,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809842,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465471185,
+  normalForce: 6.073177523472006,
+  root: [ 0.026844971653833923, -2.4135941143847353, -0.08179152802193311 ],
+  wallResidual: 0.000039090350465471185,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599587,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809669,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465492,
+  normalForce: 6.073177523469791,
+  root: [ 0.026844971653741622, -2.413594114383379, -0.08179152802257475 ],
+  wallResidual: 0.000039090350465492,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654598988,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809564,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465537105,
+  normalForce: 6.073177523468154,
+  root: [ 0.02684497165282797, -2.4135941143824238, -0.08179152802262737 ],
+  wallResidual: 0.000039090350465537105,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599132,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809882,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903504655718,
+  normalForce: 6.073177523468466,
+  root: [ 0.026844971653762314, -2.4135941143825006, -0.08179152802305378 ],
+  wallResidual: 0.0000390903504655718,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459841,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809493,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465492,
+  normalForce: 6.073177523468461,
+  root: [ 0.02684497165382102, -2.4135941143825876, -0.08179152802302564 ],
+  wallResidual: 0.000039090350465492,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654598581,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809492,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046546078,
+  normalForce: 6.073177523468592,
+  root: [ 0.0268449716530433, -2.4135941143826365, -0.08179152802260496 ],
+  wallResidual: 0.00003909035046546078,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599063,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938098385,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046546078,
+  normalForce: 6.073177523469666,
+  root: [ 0.02684497165417463, -2.4135941143833493, -0.08179152802267992 ],
+  wallResidual: 0.00003909035046546078,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654598732,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809506,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046550588,
+  normalForce: 6.073177523469879,
+  root: [ 0.02684497165412647, -2.4135941143834754, -0.08179152802251724 ],
+  wallResidual: 0.00003909035046550588,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654598908,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809535,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465537105,
+  normalForce: 6.0731775234698215,
+  root: [ 0.026844971653303483, -2.413594114383471, -0.08179152802204372 ],
+  wallResidual: 0.000039090350465537105,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459954,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633169380992,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046543996,
+  normalForce: 6.073177523470776,
+  root: [ 0.026844971654280105, -2.4135941143840465, -0.08179152802220167 ],
+  wallResidual: 0.00003909035046543996,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459907,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095615,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046551629,
+  normalForce: 6.073177523470765,
+  root: [ 0.026844971654184785, -2.41359411438402, -0.08179152802213158 ],
+  wallResidual: 0.00003909035046551629,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599188,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809584,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046561343,
+  normalForce: 6.073177523470569,
+  root: [ 0.026844971653318856, -2.4135941143839346, -0.08179152802181819 ],
+  wallResidual: 0.00003909035046561343,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599547,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809928,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465401796,
+  normalForce: 6.07317752347112,
+  root: [ 0.026844971654193372, -2.4135941143842254, -0.08179152802207154 ],
+  wallResidual: 0.000039090350465401796,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599177,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938096,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046548853,
+  normalForce: 6.073177523471072,
+  root: [ 0.0268449716540501, -2.413594114384115, -0.08179152802207751 ],
+  wallResidual: 0.00003909035046548853,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459918,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809605,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465533635,
+  normalForce: 6.073177523470571,
+  root: [ 0.026844971653220636, -2.4135941143839115, -0.08179152802179272 ],
+  wallResidual: 0.000039090350465533635,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599776,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938099715,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465408735,
+  normalForce: 6.073177523471083,
+  root: [ 0.02684497165413993, -2.4135941143842157, -0.08179152802210524 ],
+  wallResidual: 0.000039090350465408735,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599199,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809611,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465526696,
+  normalForce: 6.073177523470517,
+  root: [ 0.026844971653245387, -2.4135941143838973, -0.08179152802185843 ],
+  wallResidual: 0.000039090350465526696,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459972,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809939,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046538792,
+  normalForce: 6.073177523470903,
+  root: [ 0.02684497165418015, -2.4135941143840958, -0.08179152802213546 ],
+  wallResidual: 0.00003909035046538792,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599197,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095895,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465464246,
+  normalForce: 6.073177523470868,
+  root: [ 0.026844971654068538, -2.4135941143840087, -0.08179152802215853 ],
+  wallResidual: 0.000039090350465464246,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599103,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809588,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046544343,
+  normalForce: 6.073177523470916,
+  root: [ 0.026844971654121773, -2.413594114384125, -0.08179152802217061 ],
+  wallResidual: 0.00003909035046544343,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599143,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809595,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046549547,
+  normalForce: 6.073177523470815,
+  root: [ 0.026844971654079532, -2.413594114384033, -0.08179152802218262 ],
+  wallResidual: 0.00003909035046549547,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599188,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809606,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465478124,
+  normalForce: 6.073177523471022,
+  root: [ 0.026844971654139186, -2.413594114384167, -0.08179152802219412 ],
+  wallResidual: 0.000039090350465478124,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599165,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809587,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046558568,
+  normalForce: 6.073177523470325,
+  root: [ 0.026844971653229383, -2.413594114383777, -0.08179152802185467 ],
+  wallResidual: 0.00003909035046558568,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599725,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809955,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046542608,
+  normalForce: 6.073177523470873,
+  root: [ 0.026844971654177482, -2.413594114384086, -0.08179152802214842 ],
+  wallResidual: 0.00003909035046542608,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599192,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095895,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465492,
+  normalForce: 6.073177523470884,
+  root: [ 0.026844971654108846, -2.4135941143840713, -0.08179152802212246 ],
+  wallResidual: 0.000039090350465492,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599197,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809603,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046555098,
+  normalForce: 6.0731775234709735,
+  root: [ 0.026844971654091214, -2.413594114384058, -0.08179152802210932 ],
+  wallResidual: 0.00003909035046555098,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599059,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809598,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046548853,
+  normalForce: 6.073177523470975,
+  root: [ 0.02684497165410504, -2.4135941143840354, -0.08179152802212379 ],
+  wallResidual: 0.00003909035046548853,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599143,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095945,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046549894,
+  normalForce: 6.073177523470839,
+  root: [ 0.02684497165408828, -2.413594114384042, -0.08179152802215894 ],
+  wallResidual: 0.00003909035046549894,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459922,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809599,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465481594,
+  normalForce: 6.073177523470874,
+  root: [ 0.026844971654015067, -2.4135941143839914, -0.08179152802216318 ],
+  wallResidual: 0.000039090350465481594,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599137,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809599,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465408735,
+  normalForce: 6.073177523470898,
+  root: [ 0.026844971654103173, -2.4135941143841015, -0.08179152802214634 ],
+  wallResidual: 0.000039090350465408735,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599174,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809601,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465492,
+  normalForce: 6.073177523470924,
+  root: [ 0.026844971654035994, -2.4135941143840323, -0.08179152802214926 ],
+  wallResidual: 0.000039090350465492,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599163,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809599,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465481594,
+  normalForce: 6.073177523470916,
+  root: [ 0.026844971654123268, -2.413594114384106, -0.08179152802213265 ],
+  wallResidual: 0.000039090350465481594,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599108,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809589,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046550241,
+  normalForce: 6.073177523470868,
+  root: [ 0.026844971654135404, -2.4135941143840722, -0.08179152802215177 ],
+  wallResidual: 0.00003909035046550241,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599114,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809574,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903504655718,
+  normalForce: 6.073177523470253,
+  root: [ 0.026844971653216525, -2.4135941143837396, -0.08179152802181741 ],
+  wallResidual: 0.0000390903504655718,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599636,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.00000543633169380996,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465544044,
+  normalForce: 6.073177523470985,
+  root: [ 0.026844971654142298, -2.4135941143840633, -0.08179152802211931 ],
+  wallResidual: 0.000039090350465544044,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599026,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809591,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046552323,
+  normalForce: 6.073177523470791,
+  root: [ 0.026844971654135505, -2.4135941143840345, -0.08179152802214336 ],
+  wallResidual: 0.00003909035046552323,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599165,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095895,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046555792,
+  normalForce: 6.0731775234702345,
+  root: [ 0.02684497165317167, -2.4135941143837165, -0.08179152802187187 ],
+  wallResidual: 0.00003909035046555792,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599674,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809963,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465544044,
+  normalForce: 6.073177523470889,
+  root: [ 0.026844971654157744, -2.4135941143840816, -0.08179152802216656 ],
+  wallResidual: 0.000039090350465544044,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599159,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809595,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046549547,
+  normalForce: 6.07317752347083,
+  root: [ 0.026844971654074404, -2.413594114384053, -0.08179152802215683 ],
+  wallResidual: 0.00003909035046549547,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459922,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938096005,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046542608,
+  normalForce: 6.073177523470878,
+  root: [ 0.02684497165407907, -2.413594114384093, -0.08179152802215824 ],
+  wallResidual: 0.00003909035046542608,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459923,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809603,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046542261,
+  normalForce: 6.073177523470893,
+  root: [ 0.026844971654100054, -2.4135941143841, -0.08179152802215647 ],
+  wallResidual: 0.00003909035046542261,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459917,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938096056,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465464246,
+  normalForce: 6.073177523471032,
+  root: [ 0.02684497165415638, -2.41359411438416, -0.08179152802217414 ],
+  wallResidual: 0.000039090350465464246,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599148,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809586,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465530166,
+  normalForce: 6.073177523470417,
+  root: [ 0.02684497165321308, -2.413594114383844, -0.08179152802186454 ],
+  wallResidual: 0.000039090350465530166,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599652,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809954,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.0000390903504654469,
+  normalForce: 6.073177523470922,
+  root: [ 0.02684497165415524, -2.413594114384111, -0.08179152802216914 ],
+  wallResidual: 0.0000390903504654469,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459917,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809586,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046548506,
+  normalForce: 6.073177523470911,
+  root: [ 0.026844971654072274, -2.413594114384029, -0.08179152802216379 ],
+  wallResidual: 0.00003909035046548506,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599132,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809589,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046549894,
+  normalForce: 6.07317752347092,
+  root: [ 0.026844971654119844, -2.4135941143841153, -0.08179152802215024 ],
+  wallResidual: 0.00003909035046549894,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599197,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809598,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046550935,
+  normalForce: 6.073177523470935,
+  root: [ 0.02684497165413676, -2.413594114384107, -0.08179152802217822 ],
+  wallResidual: 0.00003909035046550935,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599137,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095784,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046558221,
+  normalForce: 6.073177523470273,
+  root: [ 0.02684497165322787, -2.413594114383734, -0.08179152802184919 ],
+  wallResidual: 0.00003909035046558221,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599692,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809956,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465540574,
+  normalForce: 6.0731775234709895,
+  root: [ 0.02684497165415744, -2.4135941143840647, -0.08179152802213079 ],
+  wallResidual: 0.000039090350465540574,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599037,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809591,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465544044,
+  normalForce: 6.0731775234703544,
+  root: [ 0.026844971653278527, -2.4135941143838058, -0.08179152802184081 ],
+  wallResidual: 0.000039090350465544044,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459961,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809946,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465401796,
+  normalForce: 6.073177523470956,
+  root: [ 0.026844971654158244, -2.413594114384133, -0.08179152802213803 ],
+  wallResidual: 0.000039090350465401796,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599314,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809598,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046548853,
+  normalForce: 6.073177523470807,
+  root: [ 0.026844971654097858, -2.4135941143840336, -0.08179152802213695 ],
+  wallResidual: 0.00003909035046548853,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459918,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095945,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046555445,
+  normalForce: 6.073177523470848,
+  root: [ 0.026844971654078256, -2.4135941143839794, -0.08179152802214203 ],
+  wallResidual: 0.00003909035046555445,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599043,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809595,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046550935,
+  normalForce: 6.073177523470849,
+  root: [ 0.026844971654138346, -2.4135941143840762, -0.08179152802215815 ],
+  wallResidual: 0.00003909035046550935,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599099,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.0000054363316938095945,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.000039090350465408735,
+  normalForce: 6.073177523470987,
+  root: [ 0.026844971654140355, -2.4135941143841357, -0.08179152802218724 ],
+  wallResidual: 0.000039090350465408735,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.023018765459921,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809588,
+    tensionOnly: true
+  }
+}
+Pelvic trial rejected {
+  next: 0.030188775510204085,
+  residual: 0.00003909035046542955,
+  normalForce: 6.073177523471006,
+  root: [ 0.026844971654171254, -2.4135941143841677, -0.08179152802217116 ],
+  wallResidual: 0.00003909035046542955,
+  capResidual: 0,
+  worstWall: 19,
+  worstRod: -1,
+  rod: 1.3211653993039363e-14,
+  strain: 1.0230187654599165,
+  edge: {
+    a: 1,
+    b: 2,
+    rest: 0.005913457971126871,
+    compliance: 0.06061320571960606,
+    lambda: -0.000005436331693809578,
+    tensionOnly: true
+  }
+}
+✖ pelvic rendered surface clear opens under contact and stays outside the displayed original-size prop (197260.9622ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198708.3338
+
+✖ failing tests:
+
+test at tests\pelvic-contact.test.mjs:356:45
+✖ pelvic rendered surface clear opens under contact and stays outside the displayed original-size prop (197260.9622ms)
+  AssertionError [ERR_ASSERTION]: clear: displayed mesh penetrates at frame 50
+      at TestContext.<anonymous> (file:///E:/coding/nswt/tests/pelvic-contact.test.mjs:364:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

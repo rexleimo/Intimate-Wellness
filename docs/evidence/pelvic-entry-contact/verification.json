@@ -1,0 +1,158 @@
+{
+  "scope": "Local software mechanism and browser validation; human calibration and user visual acceptance remain separate.",
+  "pelvicCatalogue": {
+    "status": "PASS",
+    "specifications": 24,
+    "fullTimelines": true
+  },
+  "pelvicFocused": {
+    "core": 6,
+    "primitive": 4,
+    "surfaceAndVaultOriginal": 4,
+    "surfaceClear": 1,
+    "stiffness": 1
+  },
+  "legacyFocused": {
+    "contactCore": 21,
+    "sharedModes": 2
+  },
+  "engineeringChecks": [
+    {
+      "command": "npm run check",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "exitCode": 0
+    }
+  ],
+  "browser": {
+    "status": "PASS",
+    "readyMs": 29265.999999828637,
+    "defaultPeakInsideMM": 82.5,
+    "duringPlaybackInsideMM": 82.5,
+    "loadedDisplacementsM": {
+      "uterus": 0.003321862584234885,
+      "cervix": 0.012653727975971018,
+      "vagina": 0.022956615941679036,
+      "ovaries": 0,
+      "tubes": 0,
+      "bladder": 0.0052137969454070735,
+      "rectum": 0.00028573926393163926,
+      "sacrum": 0
+    },
+    "releasedDisplacementsM": {
+      "uterus": 0,
+      "cervix": 0,
+      "vagina": 0,
+      "ovaries": 0,
+      "tubes": 0,
+      "bladder": 0,
+      "rectum": 0,
+      "sacrum": 0
+    },
+    "closeupProjectionExtent": 0.8573318200670644,
+    "continuousPlaybackAndWithdrawal": true,
+    "playbackNoRecompute": true,
+    "mobileAndChinese": true,
+    "errors": []
+  },
+  "clearBrowser": {
+    "status": "PASS",
+    "clearTotalMM": 135,
+    "clearBendDegrees": 0,
+    "clearInsideMM": 78.5,
+    "vaultContactRatherThanSolverStop": true,
+    "released": {
+      "uterus": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "cervix": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "vagina": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "ovaries": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "tubes": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "bladder": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "rectum": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "sacrum": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      }
+    },
+    "oldRendererMemory": [
+      {
+        "geometries": 0,
+        "textures": 0
+      },
+      {
+        "geometries": 26,
+        "textures": 1
+      }
+    ],
+    "errors": []
+  },
+  "bowelBrowser": {
+    "status": "PASS",
+    "selectionRetainedBothDirections": true,
+    "progressAndPlaybackRetainedOnModeChange": true,
+    "sharedAngleDegrees": 8,
+    "scaleRetainedBothDirections": true,
+    "clearMTotalMM": 135,
+    "renderedMeshDifferenceM": 0,
+    "contactBulgeMM": 8.49,
+    "fullLengthBulgeMM": 8.49,
+    "silver1500SmallBowelAndWithdrawal": true,
+    "mobileNoOverflow": true,
+    "oldRendererGeometries": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      26
+    ],
+    "pageErrors": []
+  },
+  "fullNpmTestRun": false,
+  "limitations": [
+    "Discrete surface samples do not prove continuous nonpenetration.",
+    "Catalogue PASS does not prove human capacity or deepest physically feasible insertion.",
+    "No active arousal physiology, tangential stick/slip, self-contact, or human calibration.",
+    "CRG did not resolve changed symbols; no Git baseline exists.",
+    "One parallel browser run timed out at 68% without page errors; isolated rerun passed."
+  ]
+}

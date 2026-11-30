@@ -1,0 +1,3020 @@
+{
+  "label": "baseline",
+  "family": "original",
+  "elapsedMs": 15419.8768,
+  "maxAdvance": 0.004175123420796893,
+  "peakFrame": 43,
+  "hash": "72f71f10eca9f76b3b0e63707759613d3e7d18bc962bf1e4e7c02191523d3ca1",
+  "metrics": [
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017951862973760932,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.3608723706946458e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017808373177842566,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.423552427431014e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017570912536443148,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.563080839699659e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017240862973760932,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.3711280314949497e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.016819606413994166,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.676655741116974e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.016308524781341108,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 1.2727301330909799e-28,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.015708999999999997,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 3.324633454421722e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.015022413994169094,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 5.4641144478465085e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.014250148688046646,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 1.5849066136380082e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.013393586005830902,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 3.344302912316723e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.012454107871720115,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.6033450012994923e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.011433096209912534,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 6.55791132938495e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.010331932944606412,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.5522194155073744e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.009151999999999997,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.7456156015525723e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.007894679300291545,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 3.523396104200423e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.006561352769679299,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.1670818849261495e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.005153402332361513,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.4850379638218544e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.003672209912536443,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 6.53411525364368e-28,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.00211915743440233,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 6.385715320084326e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.0004956268221574349,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.614071559057674e-27,
+      "strain": 0,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": 0.0011970000000000001,
+      "inside": 0.0008685250374980214,
+      "force": 1.2397249999294198,
+      "elasticEnergy": 0.00010962648178244698,
+      "strain": 1.9984014443252818e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": 0.0029573411078717207,
+      "inside": 0.0028768825598339343,
+      "force": 0.37591452355900196,
+      "elasticEnergy": 0.00006299380616103421,
+      "strain": 0.2698795434060308,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.6645577904607144,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": 0.004175123420796893,
+      "inside": 0.0040019929078360435,
+      "force": 0.018079359487003403,
+      "elasticEnergy": 0.000568335334250768,
+      "strain": 0.843859163730625,
+      "residual": 0,
+      "limit": "solver",
+      "blocked": true
+    },
+    {
+      "advance": -0.004274130805488821,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0.000012938898230713311,
+      "strain": 0.0012916438786818585,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.0049262568350476165,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 0.0006402613061386789,
+      "strain": 0.0007655676826734403,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.005584769300151601,
+      "inside": 0,
+      "force": 1.377745534521489,
+      "elasticEnergy": 0.0001518944510364175,
+      "strain": 0.00010727513945241185,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.006247539388952379,
+      "inside": 0,
+      "force": 0.037261718926190034,
+      "elasticEnergy": 2.4198167782065364e-8,
+      "strain": 0.00010914907226844406,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.006912438289601553,
+      "inside": 0,
+      "force": 0.10588469792828205,
+      "elasticEnergy": 0.000002494583112691042,
+      "strain": 0.00005645777001106467,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.007577337190250727,
+      "inside": 0,
+      "force": 0.255126446429998,
+      "elasticEnergy": 0.000003863031003399915,
+      "strain": 0.000004412470304915317,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.008240107279051506,
+      "inside": 0,
+      "force": 0.2057251610026001,
+      "elasticEnergy": 0.000002567724957409586,
+      "strain": 0.0000027191718117158814,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.00889861974415549,
+      "inside": 0,
+      "force": 0.21202174090648032,
+      "elasticEnergy": 0.000002465650116713997,
+      "strain": 0.000004126634235879223,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.009550745773714283,
+      "inside": 0,
+      "force": 0.21085488279429246,
+      "elasticEnergy": 0.000002442835406042573,
+      "strain": 0.0000013381371248843976,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.010194356555879493,
+      "inside": 0,
+      "force": 0.2116547365326536,
+      "elasticEnergy": 0.000002476849921713506,
+      "strain": 3.6910810541357364e-7,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.01082732327880272,
+      "inside": 0,
+      "force": 0.20379704985148345,
+      "elasticEnergy": 0.0000025722719917724895,
+      "strain": 3.0498527858746627e-7,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.011447517130635567,
+      "inside": 0,
+      "force": 0.19299689323692262,
+      "elasticEnergy": 0.000002577217827076876,
+      "strain": 1.727916061344814e-7,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.012052809299529638,
+      "inside": 0,
+      "force": 0.19208882157659046,
+      "elasticEnergy": 0.0000025732593320009354,
+      "strain": 5.565102556559509e-8,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.01264107097363654,
+      "inside": 0,
+      "force": 0.19710392276292243,
+      "elasticEnergy": 0.0000024439543316907146,
+      "strain": 6.32372072484344e-8,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.01321017334110787,
+      "inside": 0,
+      "force": 0.18705904954796793,
+      "elasticEnergy": 0.000002481691059142244,
+      "strain": 2.225114537068862e-8,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.013757987590095236,
+      "inside": 0,
+      "force": 0.17598619704126375,
+      "elasticEnergy": 0.00000248244298054703,
+      "strain": 7.969508608596243e-9,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.01428238490875024,
+      "inside": 0,
+      "force": 0.1734164052722049,
+      "elasticEnergy": 0.000002439878927801841,
+      "strain": 7.0283052711062055e-9,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.014781236485224485,
+      "inside": 0,
+      "force": 0.1563504028797925,
+      "elasticEnergy": 0.000002566044548010129,
+      "strain": 4.465516401097602e-9,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.015252413507669583,
+      "inside": 0,
+      "force": 0.14549551074890973,
+      "elasticEnergy": 0.0000025556753444805623,
+      "strain": 2.8197055801371107e-9,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.015693787164237125,
+      "inside": 0,
+      "force": 0.14429343761145547,
+      "elasticEnergy": 0.000002565830236479831,
+      "strain": 7.247626943041041e-10,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.016103228643078716,
+      "inside": 0,
+      "force": 0.14071809397471605,
+      "elasticEnergy": 0.000002473583957214566,
+      "strain": 5.378484324580768e-10,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.016478609132345962,
+      "inside": 0,
+      "force": 0.13120179490951253,
+      "elasticEnergy": 0.0000024942690303303827,
+      "strain": 4.778983875297627e-10,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.016817799820190476,
+      "inside": 0,
+      "force": 0.09707130352617266,
+      "elasticEnergy": 0.0000025513832803863624,
+      "strain": 2.2782620234806927e-10,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.01711867189476385,
+      "inside": 0,
+      "force": 0.08242603065181288,
+      "elasticEnergy": 0.0000022212212658538943,
+      "strain": 6.661604601276849e-11,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017379096544217685,
+      "inside": 0,
+      "force": 0.06744442753988499,
+      "elasticEnergy": 0.0000014439784759084566,
+      "strain": 4.791345098453803e-11,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017596944956703595,
+      "inside": 0,
+      "force": 0.0513084424282641,
+      "elasticEnergy": 7.890468975497437e-7,
+      "strain": 4.3436809704644475e-11,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.01777008832037318,
+      "inside": 0,
+      "force": 0.03634698487490673,
+      "elasticEnergy": 3.651662797143124e-7,
+      "strain": 2.7825075576970448e-11,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017896397823378034,
+      "inside": 0,
+      "force": 0.020818984389186085,
+      "elasticEnergy": 9.629494025374212e-8,
+      "strain": 9.486633700817038e-12,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.017973744653869774,
+      "inside": 0,
+      "force": 0.004127491536756295,
+      "elasticEnergy": 5.116345668684131e-10,
+      "strain": 5.466738173254271e-12,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 1.1599028818903426e-7,
+      "strain": 2.1396218130576017e-12,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0.009940492821926161,
+      "elasticEnergy": 5.252835181280568e-8,
+      "strain": 2.951194844058591e-12,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 9.010060284258459e-9,
+      "strain": 7.369660437461789e-13,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 3.676414599697285e-9,
+      "strain": 4.933831121434196e-13,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0.0010902521906320595,
+      "elasticEnergy": 9.319161705542637e-10,
+      "strain": 2.851052727237402e-13,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0.000641577492366604,
+      "elasticEnergy": 5.270641075567708e-10,
+      "strain": 1.949551631241775e-13,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 3.531415896074769e-10,
+      "strain": 2.0450308113595383e-13,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 3.188028143467482e-10,
+      "strain": 3.086420008457935e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0.0000762287733539,
+      "elasticEnergy": 3.036342664372268e-10,
+      "strain": 6.59472476627343e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0.00004042901250693327,
+      "elasticEnergy": 2.9676917396603136e-10,
+      "strain": 1.687538997430238e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.914846303057654e-10,
+      "strain": 9.547918011776346e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.867424693274254e-10,
+      "strain": 1.7985612998927536e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0.000005300807946657156,
+      "elasticEnergy": 2.821889095727441e-10,
+      "strain": 2.0650148258027912e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0.000002534913185904949,
+      "elasticEnergy": 2.7773599889803933e-10,
+      "strain": 1.84297022087776e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.733637657059312e-10,
+      "strain": 9.769962616701378e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.6906285356046234e-10,
+      "strain": 1.2878587085651816e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 3.66927613340245e-7,
+      "elasticEnergy": 2.648305212100228e-10,
+      "strain": 1.1324274851176597e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.582076103336868e-7,
+      "elasticEnergy": 2.606644174196245e-10,
+      "strain": 1.176836406102666e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.5656315322110403e-10,
+      "strain": 9.547918011776346e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.525257924376352e-10,
+      "strain": 1.0658141036401503e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 2.543330189950838e-8,
+      "elasticEnergy": 2.485516368995119e-10,
+      "strain": 8.659739592076221e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 9.962040651026909e-9,
+      "elasticEnergy": 2.4463993822398805e-10,
+      "strain": 1.2434497875801753e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.407898343212373e-10,
+      "strain": 1.1324274851176597e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.37000373726448e-10,
+      "strain": 7.993605777301127e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.896703323295021e-9,
+      "elasticEnergy": 2.332705690555935e-10,
+      "strain": 8.215650382226158e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 7.637173942829035e-10,
+      "elasticEnergy": 2.2959944322420638e-10,
+      "strain": 8.43769498715119e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "elasticEnergy": 2.2598605224726185e-10,
+      "strain": 7.549516567451064e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 8.864166973877679e-12,
+      "elasticEnergy": 2.2242949107088353e-10,
+      "strain": 7.771561172376096e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 2.7218995712707507e-10,
+      "elasticEnergy": 2.1892888089019152e-10,
+      "strain": 1.0658141036401503e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.8840170297119845e-10,
+      "elasticEnergy": 2.1548335945282746e-10,
+      "strain": 8.43769498715119e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.1910633029183222e-10,
+      "elasticEnergy": 2.120920695693189e-10,
+      "strain": 8.43769498715119e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.3779348737202551e-10,
+      "elasticEnergy": 2.0875416238230935e-10,
+      "strain": 8.215650382226158e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.5247171398188695e-10,
+      "elasticEnergy": 2.0546879592585773e-10,
+      "strain": 7.549516567451064e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.44622020684476e-10,
+      "elasticEnergy": 2.022351396283207e-10,
+      "strain": 1.0880185641326534e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.3829976719532444e-10,
+      "elasticEnergy": 1.9905237776614357e-10,
+      "strain": 8.215650382226158e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.3761005490413208e-10,
+      "elasticEnergy": 1.9591970681433445e-10,
+      "strain": 7.993605777301127e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.3587453461920607e-10,
+      "elasticEnergy": 1.9283633894386746e-10,
+      "strain": 9.547918011776346e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.336697197728744e-10,
+      "elasticEnergy": 1.898014979231115e-10,
+      "strain": 7.993605777301127e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.3155292602804088e-10,
+      "elasticEnergy": 1.8681442073833357e-10,
+      "strain": 8.215650382226158e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.2958215932722256e-10,
+      "elasticEnergy": 1.8387435535734905e-10,
+      "strain": 8.881784197001252e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.273537160204771e-10,
+      "elasticEnergy": 1.8098056122241743e-10,
+      "strain": 1.176836406102666e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.247781455028414e-10,
+      "elasticEnergy": 1.781323103937419e-10,
+      "strain": 9.103828801926284e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.2262401240698765e-10,
+      "elasticEnergy": 1.75328885477128e-10,
+      "strain": 7.327471962526033e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.2080487554530242e-10,
+      "elasticEnergy": 1.7256958040191144e-10,
+      "strain": 9.325873406851315e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.1852001571858409e-10,
+      "elasticEnergy": 1.6985370112876415e-10,
+      "strain": 8.881784197001252e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.1743437990085428e-10,
+      "elasticEnergy": 1.6718056406686905e-10,
+      "strain": 9.769962616701378e-15,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.1510067164076324e-10,
+      "elasticEnergy": 1.6454949641104537e-10,
+      "strain": 1.3322676295501878e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.1406404992257751e-10,
+      "elasticEnergy": 1.6195983627450636e-10,
+      "strain": 1.1546319456101628e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.1203549102236828e-10,
+      "elasticEnergy": 1.594109319884164e-10,
+      "strain": 1.1102230246251565e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.1004073968624352e-10,
+      "elasticEnergy": 1.56902142132424e-10,
+      "strain": 1.1102230246251565e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.08204822714885e-10,
+      "elasticEnergy": 1.5443283484119041e-10,
+      "strain": 1.1546319456101628e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.0698311074453532e-10,
+      "elasticEnergy": 1.5200238930169182e-10,
+      "strain": 1.1546319456101628e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.0506896445624638e-10,
+      "elasticEnergy": 1.4961019379946827e-10,
+      "strain": 1.1324274851176597e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.0324534107422715e-10,
+      "elasticEnergy": 1.4725564654887484e-10,
+      "strain": 1.1102230246251565e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.022880846066228e-10,
+      "elasticEnergy": 1.449381545092962e-10,
+      "strain": 1.0436096431476471e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 1.0175520865721727e-10,
+      "elasticEnergy": 1.4265713526611e-10,
+      "strain": 1.1546319456101628e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 9.820525622360968e-11,
+      "elasticEnergy": 1.4041201419314556e-10,
+      "strain": 1.1102230246251565e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 9.685295492016566e-11,
+      "elasticEnergy": 1.3820222650669156e-10,
+      "strain": 1.1102230246251565e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 9.505003781594268e-11,
+      "elasticEnergy": 1.360272162002253e-10,
+      "strain": 1.0436096431476471e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 9.455427067747669e-11,
+      "elasticEnergy": 1.3388643593377225e-10,
+      "strain": 1.0658141036401503e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    },
+    {
+      "advance": -0.018,
+      "inside": 0,
+      "force": 9.254048712480837e-11,
+      "elasticEnergy": 1.31779347212935e-10,
+      "strain": 1.1324274851176597e-14,
+      "residual": 0,
+      "limit": null,
+      "blocked": false
+    }
+  ]
+}

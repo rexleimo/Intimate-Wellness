@@ -1,0 +1,27 @@
+(node:6188) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"family":"original","size":"M","done":1,"ms":303.96049999999997}
+{"family":"original","size":"M","done":21,"ms":555.8214}
+{"family":"original","size":"M","done":41,"ms":751.0973999999999}
+{"family":"original","size":"M","done":61,"ms":24555.2144}
+{"family":"original","size":"M","done":81,"ms":142667.6202}
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Debugger listening on ws://127.0.0.1:9229/7b102d05-48fa-444c-b903-a4c5f4cb231a
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/7b102d05-48fa-444c-b903-a4c5f4cb231a
+For help, see: https://nodejs.org/learn/getting-started/debugging
+{"family":"original","size":"M","done":101,"ms":633333.5185}
+{"family":"original","size":"M","done":121,"ms":633335.4534}
+{"family":"original","size":"M","done":141,"ms":633336.653}
+{"family":"original","size":"M","done":161,"ms":633337.76}
+{"family":"original","size":"M","done":181,"ms":633339.7773000001}
+{"family":"original","size":"M","done":201,"ms":1162325.23}
+{"family":"original","size":"M","done":221,"ms":1377028.8653}
+{"family":"original","size":"M","done":241,"ms":1428220.2103}
+{"family":"original","size":"M","done":261,"ms":1430324.1807}
+{"family":"original","size":"M","done":281,"ms":1431789.3007999999}
+{"family":"original","size":"M","done":301,"ms":1432000.1353}
+Debugger listening on ws://127.0.0.1:9229/371a9748-d76f-4f41-912e-3a1db5e7c06b
+For help, see: https://nodejs.org/learn/getting-started/debugging
+{"variant":"travel-resolved","family":"original","size":"M","ms":1450714.8641,"finishes":0,"elapsed":6.2708333333334005,"maxAdvance":0.16585374854227408,"peakFrame":98,"inside":0,"wallMoved":false,"solverFrames":[191,192,193,197]}

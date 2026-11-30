@@ -1,0 +1,3 @@
+(node:16160) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"variant":"energy-guard","sourceState":"C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-v16-stationary-peak.json","milliseconds":436053.0923,"requested":0.16563606570400002,"initial":0.16585374854227408,"advance":0.16585374854227408,"limit":"solver","elapsed":0.020833333333333925,"residual":0.00004733739325417895,"strain":1.1999999999996387,"gaps":{"vagina":-0.000047314278677174776,"cervix":0.0002678905432106256,"uterus":0.0037977060371176714},"preparation":[],"previousDifference":0}

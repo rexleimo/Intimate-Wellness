@@ -1,0 +1,981 @@
+{
+  "complete": false,
+  "visualAcceptance": "PENDING_IMAGE_REVIEW",
+  "cycleReports": [
+    "docs/evidence/pelvic-coupled-repair/clear-M-300-1795887649628.json"
+  ],
+  "cases": [
+    {
+      "spec": "clear-M",
+      "captures": [
+        {
+          "image": "clear-M-advancing-en.png",
+          "frame": 62,
+          "phase": "Advancing",
+          "depth": "16.8 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-start-en.png",
+          "frame": 0,
+          "phase": "Approaching",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-contact-en.png",
+          "frame": 73,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-hold-en.png",
+          "frame": 180,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-withdrawing-en.png",
+          "frame": 215,
+          "phase": "Withdrawing",
+          "depth": "7.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-rebound-en.png",
+          "frame": 280,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-cutaway-en.png",
+          "frame": 73,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-full-prop-en.png",
+          "frame": 73,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-abdomen-1x-en.png",
+          "frame": 73,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-abdomen-5x-en.png",
+          "frame": 73,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-peak-mobile-en.png",
+          "frame": 73,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "image": "clear-M-peak-mobile-zh-CN.png",
+          "frame": 73,
+          "phase": "达到模型骨性间隙限制",
+          "depth": "32.1 mm",
+          "language": "zh-CN",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        }
+      ],
+      "playback": [
+        {
+          "image": "clear-M-playback-000.png",
+          "frame": 7,
+          "phase": "Approaching",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-030.png",
+          "frame": 37,
+          "phase": "Advancing",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-060.png",
+          "frame": 72,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-090.png",
+          "frame": 98,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-120.png",
+          "frame": 131,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-150.png",
+          "frame": 164,
+          "phase": "At modeled bone clearance limit",
+          "depth": "32.1 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-180.png",
+          "frame": 196,
+          "phase": "Withdrawing",
+          "depth": "27.8 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-210.png",
+          "frame": 223,
+          "phase": "Withdrawing",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-240.png",
+          "frame": 252,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-270.png",
+          "frame": 275,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "image": "clear-M-playback-300.png",
+          "frame": 300,
+          "phase": "Rebound",
+          "depth": "0.0 mm",
+          "language": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        }
+      ],
+      "playbackTrace": [
+        {
+          "frame": 0,
+          "milliseconds": 12884.5,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 3,
+          "milliseconds": 13129.200000047684,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 7,
+          "milliseconds": 13305.5,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 10,
+          "milliseconds": 13490.100000143051,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 13,
+          "milliseconds": 13545.5,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 17,
+          "milliseconds": 13711.300000190735,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 20,
+          "milliseconds": 13842.300000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 24,
+          "milliseconds": 14008.100000143051,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 27,
+          "milliseconds": 14127.700000047684,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 30,
+          "milliseconds": 14254.600000143051,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 33,
+          "milliseconds": 14405.100000143051,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 37,
+          "milliseconds": 14532.800000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 40,
+          "milliseconds": 14659.900000095367,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 43,
+          "milliseconds": 14799.300000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 46,
+          "milliseconds": 14925.800000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 50,
+          "milliseconds": 15074.5,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 53,
+          "milliseconds": 15229.300000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 56,
+          "milliseconds": 15333.700000047684,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 59,
+          "milliseconds": 15462.5,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 62,
+          "milliseconds": 15594.900000095367,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 66,
+          "milliseconds": 15742.200000047684,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 69,
+          "milliseconds": 15881.600000143051,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 72,
+          "milliseconds": 16053.800000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 75,
+          "milliseconds": 16170.200000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 79,
+          "milliseconds": 16301.100000143051,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 82,
+          "milliseconds": 16424.5,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 86,
+          "milliseconds": 16584.300000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 89,
+          "milliseconds": 16720,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 92,
+          "milliseconds": 16825.200000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 95,
+          "milliseconds": 16961.10000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 98,
+          "milliseconds": 17104.300000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 102,
+          "milliseconds": 17259.900000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 105,
+          "milliseconds": 17373,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 108,
+          "milliseconds": 17510.10000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 111,
+          "milliseconds": 17638.5,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 115,
+          "milliseconds": 17790,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 118,
+          "milliseconds": 17923.10000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 121,
+          "milliseconds": 18033.60000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 124,
+          "milliseconds": 18177,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 128,
+          "milliseconds": 18342.400000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 131,
+          "milliseconds": 18453.5,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 135,
+          "milliseconds": 18603.800000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 138,
+          "milliseconds": 18764.60000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 141,
+          "milliseconds": 18864.800000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 144,
+          "milliseconds": 19018.400000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 148,
+          "milliseconds": 19154.60000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 151,
+          "milliseconds": 19303.300000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 154,
+          "milliseconds": 19407.300000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 157,
+          "milliseconds": 19544.200000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 160,
+          "milliseconds": 19676.200000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 164,
+          "milliseconds": 19816.60000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 167,
+          "milliseconds": 19964.200000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 170,
+          "milliseconds": 20088.300000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 173,
+          "milliseconds": 20208.400000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 176,
+          "milliseconds": 20343.5,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 179,
+          "milliseconds": 20477.400000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 183,
+          "milliseconds": 20607.400000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 186,
+          "milliseconds": 20769.5,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 189,
+          "milliseconds": 20880.300000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 192,
+          "milliseconds": 21018.60000014305,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 196,
+          "milliseconds": 21196.400000095367,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 199,
+          "milliseconds": 21333.10000014305,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 203,
+          "milliseconds": 21453.900000095367,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 207,
+          "milliseconds": 21660.400000095367,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 210,
+          "milliseconds": 21788.700000047684,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 213,
+          "milliseconds": 21905.800000190735,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 216,
+          "milliseconds": 22022.300000190735,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 220,
+          "milliseconds": 22178.10000014305,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 223,
+          "milliseconds": 22315.200000047684,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 226,
+          "milliseconds": 22436.10000014305,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 230,
+          "milliseconds": 22606.300000190735,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 233,
+          "milliseconds": 22704.800000190735,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 236,
+          "milliseconds": 22826.5,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 239,
+          "milliseconds": 22958.60000014305,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 242,
+          "milliseconds": 23091.400000095367,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 245,
+          "milliseconds": 23221.700000047684,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 248,
+          "milliseconds": 23359,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 252,
+          "milliseconds": 23514.10000014305,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 255,
+          "milliseconds": 23625.400000095367,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 258,
+          "milliseconds": 23761.700000047684,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 261,
+          "milliseconds": 23883.800000190735,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 265,
+          "milliseconds": 24025.60000014305,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 268,
+          "milliseconds": 24157.10000014305,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 271,
+          "milliseconds": 24304.900000095367,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 275,
+          "milliseconds": 24469.60000014305,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 278,
+          "milliseconds": 24581.800000190735,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 281,
+          "milliseconds": 24702.200000047684,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 284,
+          "milliseconds": 24856.200000047684,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 287,
+          "milliseconds": 24960.700000047684,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 290,
+          "milliseconds": 25097.900000095367,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 294,
+          "milliseconds": 25246.200000047684,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 297,
+          "milliseconds": 25366.5,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 300,
+          "milliseconds": 25493.60000014305,
+          "phase": "Rebound"
+        }
+      ],
+      "defaultSpeedTrace": [
+        {
+          "frame": 0,
+          "milliseconds": 25824.300000190735,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 6,
+          "milliseconds": 26064.700000047684,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 13,
+          "milliseconds": 26196.400000095367,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 19,
+          "milliseconds": 26347.800000190735,
+          "phase": "Approaching"
+        },
+        {
+          "frame": 26,
+          "milliseconds": 26480.800000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 32,
+          "milliseconds": 26599.60000014305,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 38,
+          "milliseconds": 26744.60000014305,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 45,
+          "milliseconds": 26886.800000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 51,
+          "milliseconds": 27014.900000095367,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 58,
+          "milliseconds": 27169.300000190735,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 65,
+          "milliseconds": 27312.5,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 72,
+          "milliseconds": 27469.5,
+          "phase": "Advancing"
+        },
+        {
+          "frame": 79,
+          "milliseconds": 27578.900000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 85,
+          "milliseconds": 27719.10000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 91,
+          "milliseconds": 27878,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 98,
+          "milliseconds": 27993.400000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 106,
+          "milliseconds": 28183.200000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 112,
+          "milliseconds": 28305.60000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 119,
+          "milliseconds": 28461.300000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 125,
+          "milliseconds": 28597,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 132,
+          "milliseconds": 28711.800000190735,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 139,
+          "milliseconds": 28908,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 146,
+          "milliseconds": 29000.700000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 152,
+          "milliseconds": 29121.900000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 159,
+          "milliseconds": 29256.900000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 167,
+          "milliseconds": 29415.900000095367,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 173,
+          "milliseconds": 29617,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 180,
+          "milliseconds": 29738.60000014305,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 187,
+          "milliseconds": 29828.700000047684,
+          "phase": "At modeled bone clearance limit"
+        },
+        {
+          "frame": 194,
+          "milliseconds": 29996.700000047684,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 200,
+          "milliseconds": 30122.700000047684,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 207,
+          "milliseconds": 30266.300000190735,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 214,
+          "milliseconds": 30419.200000047684,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 221,
+          "milliseconds": 30550.700000047684,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 227,
+          "milliseconds": 30677.10000014305,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 235,
+          "milliseconds": 30850.900000095367,
+          "phase": "Withdrawing"
+        },
+        {
+          "frame": 241,
+          "milliseconds": 30958.200000047684,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 249,
+          "milliseconds": 31118,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 255,
+          "milliseconds": 31240.800000190735,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 262,
+          "milliseconds": 31397,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 270,
+          "milliseconds": 31561.400000095367,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 276,
+          "milliseconds": 31694.800000190735,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 284,
+          "milliseconds": 31856.900000095367,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 290,
+          "milliseconds": 31988,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 296,
+          "milliseconds": 32122.400000095367,
+          "phase": "Rebound"
+        },
+        {
+          "frame": 300,
+          "milliseconds": 32223.200000047684,
+          "phase": "Rebound"
+        }
+      ],
+      "defaultSpeedFinal": {
+        "image": "clear-M-default-speed-final-en.png",
+        "frame": 300,
+        "phase": "Rebound",
+        "depth": "0.0 mm",
+        "language": "en",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "video": "video\\432226e2ba3723d2c5914ec31d49571b.webm"
+}

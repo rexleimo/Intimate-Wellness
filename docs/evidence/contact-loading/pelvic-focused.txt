@@ -1,0 +1,46 @@
+(node:26232) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic elastic distance constraints conserve center of mass and recover material length (2.8837ms)
+✔ pelvic elastic constraint forces agree with the implicit spring reaction at both time steps (0.3533ms)
+✔ pelvic acceptance reports numerical failure when a candidate also exceeds material bounds (0.207ms)
+✔ pelvic unilateral contact has equal and opposite mass-weighted correction and no attraction after release (0.9853ms)
+✔ pelvic volume elasticity resists compression without creating net linear momentum (0.6393ms)
+✔ pelvic embedded support transfers equal and opposite corrections to surrounding tissue (0.2784ms)
+✔ pelvic regional bulk transmits wall loading to the atlas abdomen and stays at rest without loading (106.7202ms)
+✔ pelvic fornices surround the cervical collar and share identical rest geometry with the solver (4.6749ms)
+✔ pelvic finite cervical face blocks crossing while its edge permits lateral forniceal contact (0.9957ms)
+✔ pelvic wall thickness stays outside the prop at the recorded forniceal bend (89.2135ms)
+✔ pelvic wall contact gradients include the deformed thickness and constrained entrance (6.2497ms)
+✔ pelvic wall outer contact preserves force and bending moment on its supporting sheet (2.6498ms)
+✔ pelvic apical body carries cervical loading to a deformable uterine surface without prescribing translation (356.4433ms)
+✔ pelvic inertia rescales displacement when integration steps change (0.839ms)
+✔ pelvic apical surface and anatomical reference embedding preserves a rigid rotation of its solid cage (223.0276ms)
+✔ pelvic anatomical references preserve atlas rest coordinates and survive frame transfer (301.169ms)
+✔ pelvic embedded organ contact loads its displayed surface and reciprocal solid bindings (2.3783ms)
+✔ pelvic embedded extrapolation retains signed contact weights and conservative motion bounds (0.6713ms)
+✔ pelvic embedded queries reuse geometry while honoring in-place profile changes (0.473ms)
+✔ pelvic folded membrane has no unloaded expansion and recruits tension after its material length is used (0.2613ms)
+✔ pelvic material admissibility boundary preserves its limit and mass center without attraction after release (0.2686ms)
+✔ pelvic material contact transfers a blocked tissue correction to the mobile prop (1.2647ms)
+✔ pelvic material contact releases an active material multiplier and permits contraction (0.4114ms)
+✔ pelvic material contact propagates through adjacent limits and retains their internal force balance (0.3622ms)
+✔ pelvic material contact preserves its active bound through the rod projector (0.5715ms)
+✔ pelvic global rod projection transmits a tip displacement through the chain without material extension (1.3511ms)
+✔ pelvic rod contact transmits axial tip load through a held chain without spending it on tip compression (0.3394ms)
+✔ pelvic rod contact preserves transverse mobility and balanced transverse momentum (0.1744ms)
+✔ pelvic rod contact respects every first-order length constraint in a curved held chain (0.3178ms)
+✔ pelvic rod mass integrates the whole profile and assigns finite mass to a tapered tip (0.4216ms)
+✔ pelvic rod contact relinearizes after an earlier contact changes the chain pose (0.3239ms)
+✔ pelvic accelerated rod query agrees with exhaustive search after particle motion (53.9501ms)
+✔ pelvic accelerated radius query agrees with exhaustive capsules after particle and profile changes (23.6509ms)
+✔ pelvic open entrance preserves a planar rim without triangles covering its center (1.1534ms)
+✔ pelvic open entrance polygon has the geometric inradius implied by its material perimeter (0.4191ms)
+✔ pelvic open entrance rejects proven rigid material incompatibility without losing frame time (421.8993ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2678.9617

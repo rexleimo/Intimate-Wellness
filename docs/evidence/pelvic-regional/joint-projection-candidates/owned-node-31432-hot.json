@@ -1,0 +1,206 @@
+{
+  "pid": 31432,
+  "samples": 6803,
+  "hot": [
+    {
+      "percent": 14,
+      "functionName": "solve",
+      "scriptId": "149",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-contact.ts",
+      "lineNumber": 44,
+      "columnNumber": 9
+    },
+    {
+      "percent": 11.3,
+      "functionName": "visit",
+      "scriptId": "148",
+      "url": "file:///E:/coding/nswt/app/pelvic-embedded-contact.ts",
+      "lineNumber": 145,
+      "columnNumber": 22
+    },
+    {
+      "percent": 7.5,
+      "functionName": "near",
+      "scriptId": "144",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-query.ts",
+      "lineNumber": 78,
+      "columnNumber": 110
+    },
+    {
+      "percent": 7.1,
+      "functionName": "closest",
+      "scriptId": "144",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-query.ts",
+      "lineNumber": 121,
+      "columnNumber": 11
+    },
+    {
+      "percent": 6.3,
+      "functionName": "refreshMany",
+      "scriptId": "144",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-query.ts",
+      "lineNumber": 61,
+      "columnNumber": 15
+    },
+    {
+      "percent": 5.9,
+      "functionName": "prepare",
+      "scriptId": "149",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-contact.ts",
+      "lineNumber": 23,
+      "columnNumber": 98
+    },
+    {
+      "percent": 5.7,
+      "functionName": "point",
+      "scriptId": "143",
+      "url": "file:///E:/coding/nswt/app/pelvic-wall-contact.ts",
+      "lineNumber": 54,
+      "columnNumber": 9
+    },
+    {
+      "percent": 4.8,
+      "functionName": "closest",
+      "scriptId": "144",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-query.ts",
+      "lineNumber": 121,
+      "columnNumber": 11
+    },
+    {
+      "percent": 4.6,
+      "functionName": "",
+      "scriptId": "139",
+      "url": "file:///C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-solver-v10-joint-transfer.ts",
+      "lineNumber": 208,
+      "columnNumber": 65
+    },
+    {
+      "percent": 3.3,
+      "functionName": "",
+      "scriptId": "139",
+      "url": "file:///C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-solver-v10-joint-transfer.ts",
+      "lineNumber": 266,
+      "columnNumber": 27
+    },
+    {
+      "percent": 3.1,
+      "functionName": "projectGradient",
+      "scriptId": "143",
+      "url": "file:///E:/coding/nswt/app/pelvic-wall-contact.ts",
+      "lineNumber": 75,
+      "columnNumber": 129
+    },
+    {
+      "percent": 2.7,
+      "functionName": "contacts",
+      "scriptId": "139",
+      "url": "file:///C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-solver-v10-joint-transfer.ts",
+      "lineNumber": 198,
+      "columnNumber": 21
+    },
+    {
+      "percent": 2.1,
+      "functionName": "(garbage collector)",
+      "scriptId": "0",
+      "url": "",
+      "lineNumber": -1,
+      "columnNumber": -1
+    },
+    {
+      "percent": 1.8,
+      "functionName": "refreshRod",
+      "scriptId": "139",
+      "url": "file:///C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-solver-v10-joint-transfer.ts",
+      "lineNumber": 186,
+      "columnNumber": 23
+    },
+    {
+      "percent": 1.8,
+      "functionName": "add",
+      "scriptId": "134",
+      "url": "file:///E:/coding/nswt/app/contact-math.ts",
+      "lineNumber": 0,
+      "columnNumber": 19
+    },
+    {
+      "percent": 1.5,
+      "functionName": "solveLengths",
+      "scriptId": "140",
+      "url": "file:///E:/coding/nswt/app/pelvic-elastic-system.ts",
+      "lineNumber": 266,
+      "columnNumber": 16
+    },
+    {
+      "percent": 1.4,
+      "functionName": "solve",
+      "scriptId": "149",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-contact.ts",
+      "lineNumber": 44,
+      "columnNumber": 9
+    },
+    {
+      "percent": 1.4,
+      "functionName": "inspect",
+      "scriptId": "144",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-query.ts",
+      "lineNumber": 123,
+      "columnNumber": 24
+    },
+    {
+      "percent": 1.3,
+      "functionName": "profileRadius",
+      "scriptId": "135",
+      "url": "file:///E:/coding/nswt/app/contact-profile.ts",
+      "lineNumber": 1,
+      "columnNumber": 29
+    },
+    {
+      "percent": 1.2,
+      "functionName": "solve",
+      "scriptId": "140",
+      "url": "file:///E:/coding/nswt/app/pelvic-elastic-system.ts",
+      "lineNumber": 184,
+      "columnNumber": 9
+    },
+    {
+      "percent": 1.2,
+      "functionName": "inspect",
+      "scriptId": "144",
+      "url": "file:///E:/coding/nswt/app/pelvic-rod-query.ts",
+      "lineNumber": 123,
+      "columnNumber": 24
+    },
+    {
+      "percent": 1.1,
+      "functionName": "length",
+      "scriptId": "134",
+      "url": "file:///E:/coding/nswt/app/contact-math.ts",
+      "lineNumber": 16,
+      "columnNumber": 22
+    },
+    {
+      "percent": 0.8,
+      "functionName": "solveLengthLimits",
+      "scriptId": "140",
+      "url": "file:///E:/coding/nswt/app/pelvic-elastic-system.ts",
+      "lineNumber": 51,
+      "columnNumber": 122
+    },
+    {
+      "percent": 0.8,
+      "functionName": "length",
+      "scriptId": "134",
+      "url": "file:///E:/coding/nswt/app/contact-math.ts",
+      "lineNumber": 16,
+      "columnNumber": 22
+    },
+    {
+      "percent": 0.7,
+      "functionName": "",
+      "scriptId": "146",
+      "url": "file:///E:/coding/nswt/app/pelvic-cap-contact.ts",
+      "lineNumber": 31,
+      "columnNumber": 11
+    }
+  ]
+}

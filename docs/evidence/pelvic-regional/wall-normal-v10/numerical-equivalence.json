@@ -1,0 +1,203 @@
+{
+  "status": "PASS",
+  "cases": 24,
+  "queries": 240,
+  "samples": 36395,
+  "comparison": "Exact numeric equality of every particle coordinate, contact multiplier, rod reaction multiplier and query result.",
+  "baselineMs": 1544.3877000000007,
+  "optimizedMs": 650.6885000000004,
+  "rows": [
+    {
+      "index": 0,
+      "depth": 0.02,
+      "perturbation": 0,
+      "frozenRod": true,
+      "baselineMs": 0.7275999999999385,
+      "optimizedMs": 0.7897000000000389
+    },
+    {
+      "index": 1,
+      "depth": 0.024,
+      "perturbation": 0.002,
+      "frozenRod": true,
+      "baselineMs": 0.5140999999998712,
+      "optimizedMs": 1.4333999999998923
+    },
+    {
+      "index": 2,
+      "depth": 0.028,
+      "perturbation": 0.006,
+      "frozenRod": true,
+      "baselineMs": 30.411699999999882,
+      "optimizedMs": 3.2178999999998723
+    },
+    {
+      "index": 3,
+      "depth": 0.032,
+      "perturbation": 0,
+      "frozenRod": true,
+      "baselineMs": 8.222400000000107,
+      "optimizedMs": 0.9325000000001182
+    },
+    {
+      "index": 4,
+      "depth": 0.036000000000000004,
+      "perturbation": 0.002,
+      "frozenRod": true,
+      "baselineMs": 42.36779999999999,
+      "optimizedMs": 0.6977999999999156
+    },
+    {
+      "index": 5,
+      "depth": 0.04,
+      "perturbation": 0.006,
+      "frozenRod": true,
+      "baselineMs": 32.75610000000006,
+      "optimizedMs": 0.7354000000000269
+    },
+    {
+      "index": 6,
+      "depth": 0.044,
+      "perturbation": 0,
+      "frozenRod": false,
+      "baselineMs": 23.389499999999998,
+      "optimizedMs": 0.7741000000000895
+    },
+    {
+      "index": 7,
+      "depth": 0.048,
+      "perturbation": 0.002,
+      "frozenRod": false,
+      "baselineMs": 45.00260000000003,
+      "optimizedMs": 16.930499999999938
+    },
+    {
+      "index": 8,
+      "depth": 0.052000000000000005,
+      "perturbation": 0.006,
+      "frozenRod": false,
+      "baselineMs": 43.44790000000012,
+      "optimizedMs": 3.4465000000000146
+    },
+    {
+      "index": 9,
+      "depth": 0.05600000000000001,
+      "perturbation": 0,
+      "frozenRod": false,
+      "baselineMs": 54.14539999999988,
+      "optimizedMs": 15.975200000000086
+    },
+    {
+      "index": 10,
+      "depth": 0.06,
+      "perturbation": 0.002,
+      "frozenRod": false,
+      "baselineMs": 53.14269999999988,
+      "optimizedMs": 15.79930000000013
+    },
+    {
+      "index": 11,
+      "depth": 0.064,
+      "perturbation": 0.006,
+      "frozenRod": false,
+      "baselineMs": 73.42790000000014,
+      "optimizedMs": 38.41430000000014
+    },
+    {
+      "index": 12,
+      "depth": 0.068,
+      "perturbation": 0,
+      "frozenRod": false,
+      "baselineMs": 68.83560000000011,
+      "optimizedMs": 31.509199999999964
+    },
+    {
+      "index": 13,
+      "depth": 0.07200000000000001,
+      "perturbation": 0.002,
+      "frozenRod": false,
+      "baselineMs": 74.26389999999992,
+      "optimizedMs": 36.54359999999997
+    },
+    {
+      "index": 14,
+      "depth": 0.076,
+      "perturbation": 0.006,
+      "frozenRod": false,
+      "baselineMs": 92.53070000000002,
+      "optimizedMs": 31.43170000000009
+    },
+    {
+      "index": 15,
+      "depth": 0.08,
+      "perturbation": 0,
+      "frozenRod": false,
+      "baselineMs": 79.97130000000016,
+      "optimizedMs": 38.01220000000012
+    },
+    {
+      "index": 16,
+      "depth": 0.084,
+      "perturbation": 0.002,
+      "frozenRod": false,
+      "baselineMs": 98.70160000000033,
+      "optimizedMs": 40.37950000000001
+    },
+    {
+      "index": 17,
+      "depth": 0.08800000000000001,
+      "perturbation": 0.006,
+      "frozenRod": false,
+      "baselineMs": 75.41980000000012,
+      "optimizedMs": 58.08190000000013
+    },
+    {
+      "index": 18,
+      "depth": 0.09200000000000001,
+      "perturbation": 0,
+      "frozenRod": false,
+      "baselineMs": 88.27550000000019,
+      "optimizedMs": 40.83460000000014
+    },
+    {
+      "index": 19,
+      "depth": 0.096,
+      "perturbation": 0.002,
+      "frozenRod": false,
+      "baselineMs": 94.52610000000004,
+      "optimizedMs": 61.78359999999975
+    },
+    {
+      "index": 20,
+      "depth": 0.1,
+      "perturbation": 0.006,
+      "frozenRod": false,
+      "baselineMs": 110.38419999999996,
+      "optimizedMs": 60.02559999999994
+    },
+    {
+      "index": 21,
+      "depth": 0.10400000000000001,
+      "perturbation": 0,
+      "frozenRod": false,
+      "baselineMs": 116.29179999999997,
+      "optimizedMs": 52.75669999999991
+    },
+    {
+      "index": 22,
+      "depth": 0.108,
+      "perturbation": 0.002,
+      "frozenRod": false,
+      "baselineMs": 112.28819999999996,
+      "optimizedMs": 49.654199999999946
+    },
+    {
+      "index": 23,
+      "depth": 0.112,
+      "perturbation": 0.006,
+      "frozenRod": false,
+      "baselineMs": 125.3433,
+      "optimizedMs": 50.5291000000002
+    }
+  ]
+}

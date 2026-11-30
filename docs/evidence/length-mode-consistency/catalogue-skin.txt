@@ -1,0 +1,12 @@
+(node:12416) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ full-length catalogue retains all 24 original profiles (301.785ms)
+✔ the skin surface bulges locally, lags the tool, and relaxes after withdrawal (1573.7186ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5296.8405

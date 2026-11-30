@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "blocked tissue transfers correction to mobile prop",
+      "result": {
+        "applied": true,
+        "sweeps": 32,
+        "fraction": 1,
+        "initialResidual": 0.1,
+        "linearResidual": 2.3283056038714278e-11,
+        "converged": true
+      }
+    },
+    {
+      "name": "active material multiplier releases during contraction",
+      "result": {
+        "applied": true,
+        "sweeps": 8,
+        "fraction": 1,
+        "initialResidual": 0.5,
+        "linearResidual": 5.551115123125783e-17,
+        "converged": true
+      }
+    },
+    {
+      "name": "shared-node Jacobians combine before mobility",
+      "result": {
+        "applied": true,
+        "sweeps": 8,
+        "fraction": 1,
+        "initialResidual": 0.1,
+        "linearResidual": 0,
+        "converged": true
+      }
+    },
+    {
+      "name": "opposed contacts retain rod-length equality and internal momentum",
+      "result": {
+        "applied": true,
+        "sweeps": 120,
+        "fraction": 1,
+        "initialResidual": 0.1,
+        "linearResidual": 2.4432900147530745e-11,
+        "converged": true
+      }
+    },
+    {
+      "name": "immobile incompatibility remains a failed projection",
+      "result": {
+        "applied": true,
+        "sweeps": 4096,
+        "fraction": 1,
+        "initialResidual": 0.1,
+        "linearResidual": 0.1,
+        "converged": false
+      }
+    }
+  ]
+}

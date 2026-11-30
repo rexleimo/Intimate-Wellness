@@ -1,0 +1,15 @@
+(node:44984) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all study groups resolve to real meshes and each part has one owner per module (6.1975ms)
+✔ missing anatomy cannot silently produce an empty organ study (0.4819ms)
+✔ uterine loading holds, releases and increases cervical response with contact size (2.5212ms)
+✔ breathing and heartbeat cycles are bounded, phase-correct and close at the seam (2.0263ms)
+✔ module titles, phase labels and all organ descriptions have English translations (0.5617ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 237.6455

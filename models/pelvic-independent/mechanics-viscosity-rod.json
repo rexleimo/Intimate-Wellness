@@ -1,0 +1,7 @@
+{
+  "support": {"totalTranslationalStiffness": 50, "weighting": "rest-volume", "massDamping": 22.2222,
+              "stiffnessDamping": 0.01, "dampingLaw": "green-strain-rate"},
+  "contact": {"friction": 0.18, "alarmDistance": 0.0005, "contactDistance": 0.000001, "filterIntersection": true, "bvhDepth": 18},
+  "materialLaw": "NeoHookean",
+  "status": "Experimental objective viscosity with native local-minimum contact filtering for full-resolution rod surfaces; continuous exact-surface rejection remains mandatory; not accepted"
+}

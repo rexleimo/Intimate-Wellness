@@ -1,0 +1,157 @@
+import { length, mul, sub } from 'file:///E:/coding/nswt/app/contact-math.ts';
+import { profileRadius } from 'file:///E:/coding/nswt/app/contact-profile.ts';
+import type { ContactPart, ContactProfile, V3 } from 'file:///E:/coding/nswt/app/contact-types.ts';
+import type { PelvicElasticSystem } from 'file:///E:/coding/nswt/app/pelvic-elastic-system.ts';
+import type { PelvicRodContact } from 'file:///E:/coding/nswt/app/pelvic-rod-contact.ts';
+import type { PelvicRodQuery } from 'file:///E:/coding/nswt/app/pelvic-rod-query.ts';
+
+export type PelvicEmbedding = { nodes: number[]; weights: number[] };
+type Sample = PelvicEmbedding & { rest: V3; constraintNodes: number[]; gradients: V3[] };
+type Region = { start: number; end: number; bounds: number[]; nodes: number[]; outsideWeight: number };
+type ContactQuery = {
+  system: PelvicElasticSystem; rod: number[]; points: V3[]; profile: ContactProfile; query: PelvicRodQuery; contact: PelvicRodContact;
+  solve: boolean; refresh: boolean; penetrationsOnly: boolean; dt: number; updateRod: () => void;
+};
+
+/** Contact on the displayed embedded solid, with reciprocal corrections on its cage nodes. */
+export class PelvicEmbeddedContact {
+  private samples: Sample[] = [];
+  private active: number[] = [];
+  private regions: Region[] = [];
+  lambda: Float64Array;
+
+  constructor(parts: { part: ContactPart; vertices: PelvicEmbedding[] }[]) {
+    for (const { part, vertices } of parts) {
+      const start = this.samples.length, bounds = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
+      for (const point of part.points) for (let axis = 0; axis < 3; axis++) {
+        bounds[axis] = Math.min(bounds[axis], point[axis]); bounds[axis + 3] = Math.max(bounds[axis + 3], point[axis]);
+      }
+      const sample = (indices: number[], barycentric: number[]) => {
+        const coefficients = new Map<number, number>(), rest: V3 = [0, 0, 0];
+        indices.forEach((vertex, at) => {
+          const weight = barycentric[at];
+          for (let axis = 0; axis < 3; axis++) rest[axis] += part.points[vertex][axis] * weight;
+          vertices[vertex].nodes.forEach((node, index) => coefficients.set(node,
+            (coefficients.get(node) ?? 0) + weight * vertices[vertex].weights[index]));
+        });
+        const entries = [...coefficients].filter(([, weight]) => Math.abs(weight) > 1e-14);
+        const nodes = entries.map(([node]) => node), weights = entries.map(([, weight]) => weight);
+        const constraintNodes = [...nodes, 0, 0], gradients: V3[] = constraintNodes.map(() => [0, 0, 0]);
+        this.samples.push({ rest, nodes, weights, constraintNodes, gradients });
+      };
+      part.points.forEach((_point, index) => sample([index], [1]));
+      const edges = new Set<string>();
+      for (const face of part.faces) {
+        let longest = 0;
+        for (let side = 0; side < 3; side++) {
+          const a = Math.min(face[side], face[(side + 1) % 3]), b = Math.max(face[side], face[(side + 1) % 3]);
+          const distance = length(sub(part.points[a], part.points[b])); longest = Math.max(longest, distance);
+          const key = `${a}/${b}`;
+          if (edges.has(key)) continue;
+          edges.add(key);
+          // Include the midpoint and sample the complete original edge at no more than 2 mm.
+          const divisions = Math.max(2, Math.ceil(distance / 0.002));
+          for (const t of new Set([0.5, ...Array.from({ length: divisions - 1 }, (_value, at) => (at + 1) / divisions)])) sample([a, b], [1 - t, t]);
+        }
+        sample(face, [1 / 3, 1 / 3, 1 / 3]);
+        const divisions = Math.max(3, Math.ceil(longest / 0.002));
+        for (let a = 1; a < divisions - 1; a++) for (let b = 1; b < divisions - a; b++) {
+          const c = divisions - a - b;
+          if (a === b && b === c) continue;
+          sample(face, [a / divisions, b / divisions, c / divisions]);
+        }
+      }
+      const outsideWeight = Math.max(0, ...vertices.map(vertex => vertex.weights.reduce((sum, weight) => sum + Math.max(0, -weight), 0)));
+      this.regions.push({ start, end: this.samples.length, bounds, nodes: [...new Set(vertices.flatMap(vertex => vertex.nodes))], outsideWeight });
+    }
+    this.active = this.samples.map((_sample, index) => index);
+    this.lambda = new Float64Array(this.samples.length);
+  }
+
+  query({ system, rod, points, profile, query, contact, solve, refresh, penetrationsOnly, dt, updateRod }: ContactQuery) {
+    const bounds = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
+    const radius = Math.max(...profile.rings.map(ring => ring.radius)) + 0.002;
+    const spacing = profile.length / (points.length - 1), radii = new Float64Array(points.length - 1);
+    for (let index = 0; index < radii.length; index++) radii[index] = Math.max(profileRadius(profile, index * spacing), profileRadius(profile, (index + 1) * spacing));
+    for (const ring of profile.rings) {
+      const index = Math.min(radii.length - 1, Math.max(0, Math.floor(ring.height / spacing)));
+      radii[index] = Math.max(radii[index], ring.radius);
+    }
+    query.setRadii(radii);
+    for (const point of points) for (let axis = 0; axis < 3; axis++) {
+      bounds[axis] = Math.min(bounds[axis], point[axis] - radius); bounds[axis + 3] = Math.max(bounds[axis + 3], point[axis] + radius);
+    }
+    const candidates: number[] = [], root: V3 = [0, 0, 0], point: V3 = [0, 0, 0];
+    const positions = system.positions, rest = system.rest;
+    let residual = 0, normalForce = 0;
+    const visit = (index: number, offsets?: number[]) => {
+      const sample = this.samples[index], origin = sample.rest;
+      if (offsets && (origin[0] + offsets[3] < bounds[0] || origin[0] + offsets[0] > bounds[3] ||
+        origin[1] + offsets[4] < bounds[1] || origin[1] + offsets[1] > bounds[4] ||
+        origin[2] + offsets[5] < bounds[2] || origin[2] + offsets[2] > bounds[5])) {
+        if (solve) this.lambda[index] = 0; return;
+      }
+      let x = origin[0], y = origin[1], z = origin[2];
+      for (let at = 0; at < sample.nodes.length; at++) {
+        const node = sample.nodes[at] * 3, weight = sample.weights[at];
+        x += weight * (positions[node] - rest[node]); y += weight * (positions[node + 1] - rest[node + 1]); z += weight * (positions[node + 2] - rest[node + 2]);
+      }
+      if (x < bounds[0] || x > bounds[3] || y < bounds[1] || y > bounds[4] || z < bounds[2] || z > bounds[5]) { if (solve) this.lambda[index] = 0; return; }
+      point[0] = x; point[1] = y; point[2] = z;
+      // A zero-multiplier candidate must lie within the global profile radius plus the candidate window.
+      // Loaded samples retain the unlimited nearest query so their release correction is unchanged.
+      const hit = query.closest(point, this.lambda[index] === 0 ? radius + 1e-12 : Infinity);
+      if (!hit) { if (solve) this.lambda[index] = 0; return; }
+      const offset = sub(point, hit.point), distance = length(offset), gap = distance - profileRadius(profile, hit.height);
+      if (gap < 0.002 || this.lambda[index] > 0) candidates.push(index);
+      if (gap >= 0 && (this.lambda[index] === 0 || solve && penetrationsOnly)) return;
+      const outward: V3 = distance > 1e-12 ? mul(offset, 1 / distance) : [1, 0, 0];
+      const low = Math.max(0, hit.height - 0.0001), high = Math.min(profile.length, hit.height + 0.0001);
+      const slope = (profileRadius(profile, high) - profileRadius(profile, low)) / Math.max(1e-9, high - low);
+      const gradient = sub(outward, mul(hit.tangent, slope)), count = sample.nodes.length;
+      const r0 = rod[hit.segment], r1 = rod[hit.segment + 1];
+      if (solve) {
+        for (let at = 0; at < sample.nodes.length; at++) for (let axis = 0; axis < 3; axis++) sample.gradients[at][axis] = gradient[axis] * sample.weights[at];
+        sample.constraintNodes[count] = r0; sample.constraintNodes[count + 1] = r1;
+        for (let axis = 0; axis < 3; axis++) {
+          sample.gradients[count][axis] = gradient[axis] * (hit.weight - 1);
+          sample.gradients[count + 1][axis] = -gradient[axis] * hit.weight;
+        }
+        this.lambda[index] = contact.solve(sample.constraintNodes, sample.gradients, gap, this.lambda[index], 0.65, 0.0005);
+        if (system.inverseMass[r0] || system.inverseMass[r1]) updateRod();
+      } else {
+        residual = Math.max(residual, -gap);
+        const force = this.lambda[index] / (dt * dt); normalForce += force * length(gradient);
+        for (let axis = 0; axis < 3; axis++) {
+          if (!system.inverseMass[r0]) root[axis] += force * gradient[axis] * (hit.weight - 1);
+          if (!system.inverseMass[r1]) root[axis] -= force * gradient[axis] * hit.weight;
+        }
+      }
+    };
+    if (solve && !refresh) for (const index of this.active) visit(index);
+    else for (const region of this.regions) {
+      // Affine coordinates may extrapolate beyond the cage; negative-weight mass widens the conservative bound.
+      const offsets = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
+      for (const node of region.nodes) for (let axis = 0; axis < 3; axis++) {
+        const shift = system.positions[node * 3 + axis] - system.rest[node * 3 + axis];
+        offsets[axis] = Math.min(offsets[axis], shift - 1e-12); offsets[axis + 3] = Math.max(offsets[axis + 3], shift + 1e-12);
+      }
+      for (let axis = 0; axis < 3; axis++) {
+        const spread = (offsets[axis + 3] - offsets[axis]) * region.outsideWeight;
+        offsets[axis] -= spread; offsets[axis + 3] += spread;
+      }
+      if ([0, 1, 2].some(axis => region.bounds[axis + 3] + offsets[axis + 3] < bounds[axis] || region.bounds[axis] + offsets[axis] > bounds[axis + 3])) {
+        if (solve) this.lambda.fill(0, region.start, region.end); continue;
+      }
+      const box = region.bounds.map((value, index) => value + offsets[index]);
+      if (!query.overlapsBounds(box, 0.002 + 1e-12)) {
+        let loaded = false;
+        for (let index = region.start; index < region.end; index++) if (this.lambda[index] !== 0) { loaded = true; break; }
+        if (!loaded) continue;
+      }
+      for (let index = region.start; index < region.end; index++) visit(index, offsets);
+    }
+    if (solve && refresh) this.active = candidates;
+    return { residual, normalForce, root };
+  }
+}

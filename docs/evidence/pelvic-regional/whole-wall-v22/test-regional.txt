@@ -1,0 +1,29 @@
+(node:11912) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic volume elasticity resists compression without creating net linear momentum (4.2104ms)
+✔ pelvic embedded support transfers equal and opposite corrections to surrounding tissue (1.1389ms)
+✔ pelvic regional bulk transmits wall loading to the atlas abdomen and stays at rest without loading (125.876ms)
+✔ pelvic fornices surround the cervical collar and share identical rest geometry with the solver (5.9297ms)
+✔ pelvic finite cervical face blocks crossing while its edge permits lateral forniceal contact (1.0226ms)
+✔ pelvic wall thickness stays outside the prop at the recorded forniceal bend (88.1703ms)
+✔ pelvic wall contact gradients include the deformed thickness and constrained entrance (5.6527ms)
+✔ pelvic wall outer contact preserves force and bending moment on its supporting sheet (8.8912ms)
+✔ pelvic apical body carries cervical loading to a deformable uterine surface without prescribing translation (348.338ms)
+✔ pelvic apical surface and anatomical reference embedding preserves a rigid rotation of its solid cage (271.2118ms)
+✔ pelvic anatomical references preserve atlas rest coordinates and survive frame transfer (391.3805ms)
+✔ pelvic embedded organ contact loads its displayed surface and reciprocal solid bindings (2.6258ms)
+✔ pelvic embedded extrapolation retains signed contact weights and conservative motion bounds (0.4969ms)
+✔ pelvic embedded queries reuse geometry while honoring in-place profile changes (0.4563ms)
+✔ pelvic embedded spatial tree preserves exhaustive sample order, coordinates and multipliers (2.652ms)
+✔ pelvic open entrance preserves a planar rim without triangles covering its center (1.5314ms)
+✔ pelvic open entrance polygon has the geometric inradius implied by its material perimeter (0.3827ms)
+✔ pelvic open entrance rejects proven rigid material incompatibility without losing frame time (409.5553ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2843.946
+PROCESS_EXIT_CODE=0

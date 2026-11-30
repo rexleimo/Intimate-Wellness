@@ -1,0 +1,19 @@
+
+> human-atlas@0.1.0 test:organs
+> node --experimental-transform-types --test tests/organ-study.test.mjs
+
+(node:48024) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all study groups resolve to real meshes and each part has one owner per module (8.2853ms)
+✔ missing anatomy cannot silently produce an empty organ study (0.6395ms)
+✔ uterine loading holds, releases and increases cervical response with contact size (1.7899ms)
+✔ breathing and heartbeat cycles are bounded, phase-correct and close at the seam (1.5946ms)
+✔ module titles, phase labels and all organ descriptions have English translations (0.4141ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 225.0937

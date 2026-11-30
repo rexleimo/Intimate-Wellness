@@ -1,0 +1,84 @@
+{
+  "backend": "typescript",
+  "statePath": "C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-probe-M-85-v14-debug-0.00125-state.json",
+  "reports": [
+    {
+      "name": "hold",
+      "scope": "Current equations replayed from saved original-M frame-85 state; not a complete cycle or exact live-browser frame.",
+      "requestedDelta": 0,
+      "wallMilliseconds": 5006.2687,
+      "error": "Diagnostic time budget exceeded",
+      "actual": {
+        "contacts": {
+          "residual": 0.011891813446303889,
+          "normalForce": 10.014223412007771,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.011891813446303889,
+          "capResidual": 0,
+          "embeddedResidual": 0.000014479363435355996,
+          "worstWall": 2262,
+          "worstRod": -1
+        },
+        "rodResidual": 1.6209256159527285e-14,
+        "strainRatio": 1.8781010302455745,
+        "volume": 0.9821638550704813
+      },
+      "stats": {
+        "iterations": 399,
+        "lastIteration": 78,
+        "advances": 3,
+        "holds": 0,
+        "contactPasses": 500,
+        "wallVisits": 855777,
+        "embeddedVisits": 4841584,
+        "stabilizationSweeps": 56,
+        "rejections": 0,
+        "elasticMilliseconds": 150.0070000000012,
+        "embeddedMilliseconds": 1365.0373000000025
+      }
+    },
+    {
+      "name": "withdrawal",
+      "scope": "Current equations replayed from saved original-M frame-85 state; not a complete cycle or exact live-browser frame.",
+      "requestedDelta": -0.001,
+      "wallMilliseconds": 5014.459000000001,
+      "error": "Diagnostic time budget exceeded",
+      "actual": {
+        "contacts": {
+          "residual": 0.009267764530944689,
+          "normalForce": 4.4298908295529325,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.009267764530944689,
+          "capResidual": 0,
+          "embeddedResidual": 0.000035791970390419356,
+          "worstWall": 942,
+          "worstRod": -1
+        },
+        "rodResidual": 1.3433698597964394e-14,
+        "strainRatio": 1.6011552083164082,
+        "volume": 0.9742277019816806
+      },
+      "stats": {
+        "iterations": 338,
+        "lastIteration": 17,
+        "advances": 3,
+        "holds": 0,
+        "contactPasses": 434,
+        "wallVisits": 747341,
+        "embeddedVisits": 4341594,
+        "stabilizationSweeps": 52,
+        "rejections": 0,
+        "elasticMilliseconds": 90.39490000000023,
+        "embeddedMilliseconds": 1458.7230999999992
+      }
+    }
+  ]
+}

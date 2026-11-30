@@ -1,0 +1,77 @@
+[
+  {
+    "path": "app/pelvic-contact-solver.ts",
+    "lines": 329,
+    "sha256": "c7532e274cdc74201e97396bcecb5001c125d8a2a208af2a566175d65dedd5e1"
+  },
+  {
+    "path": "app/pelvic-elastic-system.ts",
+    "lines": 161,
+    "sha256": "0fc5b49ede8e835c3f50df2d64f257b837449017d40e3d2d1f36e6c6ab23e462"
+  },
+  {
+    "path": "app/pelvic-wall-geometry.ts",
+    "lines": 75,
+    "sha256": "5ee701fe69cceb7a1e434c21bcb164458acc8f2655a72b1e7286d24c18208312"
+  },
+  {
+    "path": "app/pelvic-rod-query.ts",
+    "lines": 86,
+    "sha256": "50ebd209df76c9d6da0a506bc3b2504dd61de40e3c870357af1a2424dc6a06c0"
+  },
+  {
+    "path": "app/pelvic-contact-surface.ts",
+    "lines": 67,
+    "sha256": "e31543187bb1ee50801f5b39d09f4f9a8443c62076a5a2d8bfdbdca79315f2b6"
+  },
+  {
+    "path": "app/uterine-contact-anatomy.ts",
+    "lines": 70,
+    "sha256": "d2afdb154442948b4f43001ec33be924b8c771778b4d219812d283eeb572e6c3"
+  },
+  {
+    "path": "app/contact-profile.ts",
+    "lines": 80,
+    "sha256": "9574bce1bcc31e993b4eb7b8f315003dd4b91d1da31c6fe870924b7bb0ee15a1"
+  },
+  {
+    "path": "app/contact-mechanics.ts",
+    "lines": 191,
+    "sha256": "eeaf1c614be71ad66949a0bbc512adb8e40375cc71c5b9f0f86a0ed2d9795eb3"
+  },
+  {
+    "path": "app/contact-types.ts",
+    "lines": 26,
+    "sha256": "212228d1ff9feaf79dbf3681735ed725bf8b816427ffcaa573fd257cd4012b99"
+  },
+  {
+    "path": "app/contact-viewport.ts",
+    "lines": 265,
+    "sha256": "50f5f5ec7fffff4682fecfb6da4b918fb5993034b9ce4d3fb28e0129360a6563"
+  },
+  {
+    "path": "app/contact-study.tsx",
+    "lines": 298,
+    "sha256": "4957660cbe521c3b87ebf3e368c3e4d95bcdd7a6a11a737298ffb9e5e7ada0f4"
+  },
+  {
+    "path": "app/contact-i18n.ts",
+    "lines": 90,
+    "sha256": "92cbd6fa37c7541bd4a73da90a7c107d9d37a597afb8df73cd17525833d3c450"
+  },
+  {
+    "path": "app/use-contact-simulation.ts",
+    "lines": 80,
+    "sha256": "b9f14197dcea8a370f599f091a360e6c98a609d28c6b2732937cf5aa837f8aea"
+  },
+  {
+    "path": "tests/pelvic-contact.test.mjs",
+    "lines": 230,
+    "sha256": "da727b7e567f52dc005acf04cee4d3006eb3693d12a20160283db8044e682e49"
+  },
+  {
+    "path": "tests/helpers/pelvic-surface-gap.mjs",
+    "lines": 29,
+    "sha256": "bb04cf1f127c708cdb2318d44940df8ef93b6669e58ac5e21f9454045f6f26d8"
+  }
+]

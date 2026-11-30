@@ -1,0 +1,16 @@
+(node:14108) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic volume elasticity resists compression without creating net linear momentum (3.5614ms)
+✔ pelvic embedded support transfers equal and opposite corrections to surrounding tissue (0.4238ms)
+✔ pelvic regional bulk transmits wall loading to the atlas abdomen and stays at rest without loading (116.8495ms)
+✔ pelvic fornices surround the cervical collar and share identical rest geometry with the solver (5.6053ms)
+✔ pelvic finite cervical face blocks crossing while its edge permits lateral forniceal contact (1.0592ms)
+✔ pelvic apical body carries cervical loading to a deformable uterine surface without prescribing translation (36.7883ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1307.071

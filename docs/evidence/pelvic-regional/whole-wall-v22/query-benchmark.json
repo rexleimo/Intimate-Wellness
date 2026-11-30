@@ -1,0 +1,9 @@
+{
+  "samples": 36395,
+  "calls": 120,
+  "exhaustiveMs": 3.0489000000000033,
+  "optimizedMs": 0.88900000000001,
+  "speedup": 3.429583802024712,
+  "same": true,
+  "note": "Local read-only query microbenchmark. Exact result equality is required; timing is not a complete-cycle measurement."
+}

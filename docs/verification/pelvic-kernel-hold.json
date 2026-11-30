@@ -1,0 +1,40 @@
+{
+  "backend": "custom-rust-wasm-experimental",
+  "family": "original",
+  "size": "M",
+  "resumedFrom": "C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-kernel-M-98.json",
+  "result": "RESUMED_SEGMENT_COMPLETED",
+  "completed": 1,
+  "milliseconds": 2047.2379,
+  "kernelMilliseconds": 2018.1413000000002,
+  "maximumGap": 0.000015964015870015627,
+  "peak": 0.16696779008746357,
+  "last": {
+    "index": 99,
+    "requested": 0.16696779008746357,
+    "advance": 0.16696779008746357,
+    "limit": 1,
+    "residual": 0.00004284314170879128,
+    "rodResidual": 7.265299473147024e-12,
+    "strainRatio": 0.9999999900181561,
+    "volume": 0.9463560395364219,
+    "elapsed": 2.083333333333331,
+    "iterations": 38960,
+    "visits": 68480219,
+    "acceptedFraction": 0,
+    "displayedResidual": 0.000015964015870015627,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        -0.02100613573566079,
+        0.8993224700291951,
+        -0.07597914586464564
+      ],
+      "height": 0.2801821609603513,
+      "segment": 225
+    },
+    "referenceStrainRatio": 0.9999999816981194,
+    "referenceRodResidual": 7.2659656069617995e-12,
+    "referenceVolume": 0.9463560395364219
+  }
+}

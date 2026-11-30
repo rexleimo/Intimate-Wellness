@@ -1,0 +1,8 @@
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.aios/
+.code-review-graph/
+assets/blender/*.blend
+public/models/*.glb
+docs/evidence/*.png

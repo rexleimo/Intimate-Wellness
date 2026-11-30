@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "default": {
+    "angle": "0.1\u00b0",
+    "inside": "4.0",
+    "vaultShift": "0.0 mm",
+    "changes": {
+      "uterus": {
+        "maximum": 2.297506961945052e-06,
+        "minY": 0,
+        "maxY": 2.205371856689453e-06
+      },
+      "cervix": {
+        "maximum": 6.858690450334069e-06,
+        "minY": 1.1920928955078125e-07,
+        "maxY": 6.616115570068359e-06
+      },
+      "vagina": {
+        "maximum": 0.003214868836728485,
+        "minY": -0.0001366138458251953,
+        "maxY": 0.00014841556549072266
+      },
+      "ovaries": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "tubes": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      },
+      "bladder": {
+        "maximum": 1.0438633055397961e-05,
+        "minY": 0,
+        "maxY": 1.0192394256591797e-05
+      },
+      "rectum": {
+        "maximum": 5.783245225390153e-07,
+        "minY": 0,
+        "maxY": 2.980232238769531e-07
+      },
+      "sacrum": {
+        "maximum": 0,
+        "minY": 0,
+        "maxY": 0
+      }
+    }
+  },
+  "manualLiftRemoved": true,
+  "errors": []
+}

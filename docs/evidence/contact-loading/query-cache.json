@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "Embedded query only; 80 calls per round, seven alternating rounds. No complete-cycle speed claim.",
+  "comparisons": 32,
+  "exactMechanicalEquality": true,
+  "medianMilliseconds": {
+    "baseline": 1190.9443,
+    "cached": 906.1748000000002
+  },
+  "improvementPercent": 23.91123581514264,
+  "timings": {
+    "baseline": [
+      1159.9701000000002,
+      1190.9443,
+      1287.8345,
+      1313.982,
+      823.4721000000009,
+      1306.6765999999989,
+      1148.807499999999
+    ],
+    "cached": [
+      906.1748000000002,
+      880.8081999999995,
+      813.4722000000002,
+      907.7742999999991,
+      977.7600000000002,
+      1037.0575000000008,
+      667.4475999999995
+    ]
+  }
+}

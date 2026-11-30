@@ -1,0 +1,39 @@
+import type { PelvicElasticSystem } from 'file:///E:/coding/nswt/app/pelvic-elastic-system.ts';
+import type { PelvicWallContactSample } from 'file:///E:/coding/nswt/app/pelvic-wall-contact.ts';
+import type { V3 } from 'file:///E:/coding/nswt/app/contact-types.ts';
+import type { createBoneQuery } from './nswt-bone-query-candidate.ts';
+
+type BoneQuery = Awaited<ReturnType<typeof createBoneQuery>>;
+type Constraint = { nodes: number[]; gradients: V3[]; gap: number; lambda: number; relaxation: number; maximumCorrection: number; commit: (lambda: number) => void };
+
+/** Sampled wall/bone contact; the fixed bone absorbs the opposite force and moment. */
+export class PelvicBoneContact {
+  lambda: Float64Array;
+  private active: number[];
+  constructor(private readonly geometry: BoneQuery, private readonly samples: PelvicWallContactSample[]) {
+    this.lambda = new Float64Array(geometry.bones.length * samples.length);
+    this.active = Array.from({ length: this.lambda.length }, (_, index) => index);
+  }
+  query(system: PelvicElasticSystem, project?: (constraint: Constraint) => number, refresh = false) {
+    const indices = project && !refresh ? this.active : Array.from({ length: this.lambda.length }, (_, index) => index);
+    const active: number[] = [], reactions = this.geometry.bones.map(bone => ({ bone: bone.id, multiplier: [0, 0, 0] as V3 }));
+    let residual = 0, worst = -1;
+    for (const index of indices) {
+      const bone = Math.floor(index / this.samples.length), sample = this.samples[index % this.samples.length];
+      const point = sample.point(system.positions), hit = this.geometry.query(point, this.lambda[index] > 0 ? Infinity : .002 + 1e-12, this.geometry.bones[bone].id)[0];
+      if (!hit) { if (project) this.lambda[index] = 0; continue; }
+      if (hit.gap < .002 || this.lambda[index] > 0) active.push(index);
+      if (project) {
+        if (hit.gap >= 0 && this.lambda[index] === 0) continue;
+        sample.projectGradient(hit.normal);
+        this.lambda[index] = project({ nodes: sample.tissueNodes, gradients: sample.gradients.slice(0, sample.tissueNodes.length), gap: hit.gap,
+          lambda: this.lambda[index], relaxation: .65, maximumCorrection: .0005, commit:value=>this.lambda[index]=value });
+      } else {
+        if (-hit.gap > residual) { residual = -hit.gap; worst = index; }
+        for (let axis = 0; axis < 3; axis++) reactions[bone].multiplier[axis] -= hit.normal[axis] * this.lambda[index];
+      }
+    }
+    if (project && refresh) this.active = active;
+    return { residual, worst, reactions };
+  }
+}

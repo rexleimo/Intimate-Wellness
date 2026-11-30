@@ -1,0 +1,10 @@
+{"index":0,"maxAdvance":-0.018,"peakFrame":0,"limit":null,"seconds":0.10437819999999988}
+{"index":10,"maxAdvance":-0.018,"peakFrame":0,"limit":null,"seconds":0.10557600000000002}
+{"index":20,"maxAdvance":-0.018,"peakFrame":0,"limit":null,"seconds":0.10568539999999985}
+{"index":30,"maxAdvance":-0.01643126402885362,"peakFrame":30,"limit":null,"seconds":0.5041954999999998}
+{"index":40,"maxAdvance":-0.012038803309643749,"peakFrame":40,"limit":null,"seconds":0.8448378}
+{"index":50,"maxAdvance":-0.005293238633714307,"peakFrame":50,"limit":null,"seconds":1.1827663999999998}
+{"index":60,"maxAdvance":0.003334809207590793,"peakFrame":60,"limit":null,"seconds":4.0284239}
+{"index":70,"maxAdvance":0.013374719422927634,"peakFrame":70,"limit":null,"seconds":24.9034601}
+{"index":80,"maxAdvance":0.024355871220952303,"peakFrame":80,"limit":null,"seconds":59.214986399999994}
+{"index":90,"maxAdvance":0.031583952936006854,"peakFrame":87,"limit":"solver","seconds":185.4763413}

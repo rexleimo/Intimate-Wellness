@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "uterineProfiles": [
+    {
+      "family": "original",
+      "insideMM": 58.4,
+      "force": "10.00 N",
+      "state": "Drive / resistance balance"
+    },
+    {
+      "family": "silver",
+      "insideMM": 81.6,
+      "force": "10.00 N",
+      "state": "Drive / resistance balance"
+    },
+    {
+      "family": "clear",
+      "insideMM": 13.1,
+      "force": "5.67 N",
+      "state": "At model strain bound"
+    },
+    {
+      "family": "beads",
+      "insideMM": 7.5,
+      "force": "5.40 N",
+      "state": "At model strain bound"
+    }
+  ],
+  "twoModulesOnly": true,
+  "originalFullLengthRetained": true,
+  "languagePauseAndMobile": true,
+  "rendererGeometries": [
+    0,
+    0,
+    0,
+    23
+  ],
+  "pageErrors": []
+}

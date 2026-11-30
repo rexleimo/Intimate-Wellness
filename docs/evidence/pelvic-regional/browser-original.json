@@ -1,0 +1,9 @@
+{
+  "family": "original",
+  "status": "FAIL",
+  "errors": [],
+  "checks": {},
+  "frames": [],
+  "failure": "Locator expected to be enabled\nActual value: disabled \nCall log:\n  - LocatorAssertions.to_be_enabled with timeout 900000ms\n  - waiting for get_by_role(\"button\", name=\"Peak contact\", exact=True)\n    885 × locator resolved to <button disabled type=\"button\">Peak contact</button>\n        - unexpected value \"disabled\"\n",
+  "seconds": 904.155999999959
+}

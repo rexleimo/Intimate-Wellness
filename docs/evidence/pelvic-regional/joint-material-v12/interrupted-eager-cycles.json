@@ -1,0 +1,26 @@
+[
+  {
+    "pid": 53840,
+    "family": "original",
+    "size": "M",
+    "status": "INTERRUPTED",
+    "secondsSinceStart": 1200,
+    "reason": "Superseded after three 88-call exact comparisons (64 active joint corrections and 24 fallbacks each) validated lazy Gram coefficients. Partial cycles are not counted as full passes."
+  },
+  {
+    "pid": 33688,
+    "family": "original",
+    "size": "L",
+    "status": "INTERRUPTED",
+    "secondsSinceStart": 1201,
+    "reason": "Superseded after three 88-call exact comparisons (64 active joint corrections and 24 fallbacks each) validated lazy Gram coefficients. Partial cycles are not counted as full passes."
+  },
+  {
+    "pid": 37080,
+    "family": "clear",
+    "size": "M",
+    "status": "INTERRUPTED",
+    "secondsSinceStart": 1202,
+    "reason": "Superseded after three 88-call exact comparisons (64 active joint corrections and 24 fallbacks each) validated lazy Gram coefficients. Partial cycles are not counted as full passes."
+  }
+]

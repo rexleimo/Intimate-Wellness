@@ -1,0 +1,181 @@
+{
+  "family": "clear",
+  "elapsed": 3297.6599,
+  "max": 0.00218590306122449,
+  "frames": [
+    {
+      "index": 0,
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 0,
+      "pathLength": 0.08054986396762517,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": []
+    },
+    {
+      "index": 60,
+      "advance": 0.00218590306122449,
+      "inside": 0.002185903061224491,
+      "force": 0.30066541153650206,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "strain",
+      "strain": 1.1536771755135704,
+      "pathLength": 0.08053953983706169,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 100,
+      "advance": 0.00218590306122449,
+      "inside": 0.002185903061224491,
+      "force": 0.30066552482230835,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "strain",
+      "strain": 1.1536772820498573,
+      "pathLength": 0.08053955484338002,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 160,
+      "advance": 0.00218590306122449,
+      "inside": 0.002185903061224491,
+      "force": 0.30066552482230835,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "strain",
+      "strain": 1.1536772820498573,
+      "pathLength": 0.08053955484338002,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 190,
+      "advance": 0.00218590306122449,
+      "inside": 0.002185903061224491,
+      "force": 0.30066552482230835,
+      "residual": 0,
+      "tip": "vagina",
+      "blocked": true,
+      "limit": "strain",
+      "strain": 1.1536772820498573,
+      "pathLength": 0.08053955484338002,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "uterus",
+        "cervix",
+        "vagina",
+        "bladder",
+        "rectum"
+      ]
+    },
+    {
+      "index": 220,
+      "advance": -0.01089456212244898,
+      "inside": 0,
+      "force": 0,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 4.938639053264637e-9,
+      "pathLength": 0.08054986396611381,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "vagina"
+      ]
+    },
+    {
+      "index": 260,
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 4.938639053264637e-9,
+      "pathLength": 0.08054986396611381,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "vagina"
+      ]
+    },
+    {
+      "index": 300,
+      "advance": -0.018,
+      "inside": 0,
+      "force": 0,
+      "residual": 0,
+      "tip": "outside",
+      "blocked": false,
+      "limit": null,
+      "strain": 4.938639053264637e-9,
+      "pathLength": 0.08054986396611381,
+      "shape": {
+        "turnDegrees": 0,
+        "minimumRadius": null,
+        "sectionFold": false
+      },
+      "movedParts": [
+        "vagina"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/clear-M-300-1795883260264.json",
+  "variant": "bone-limit",
+  "index": 73,
+  "seconds": 4.7611587,
+  "frame": {
+    "advance": 0.03213436734693878,
+    "inside": 0.032134367346938766,
+    "residual": 4.465852722346231e-10,
+    "rodResidual": 1.3211653993039363e-14,
+    "strain": 0.7802293769893935,
+    "boneClearance": 6.466068581945586e-11,
+    "limit": "boundary"
+  },
+  "equilibrium": {
+    "converged": true,
+    "iterations": 3,
+    "maximum": 0.000003859174908466048,
+    "stationarity": 8.187925875201067e-7,
+    "residual": 4.465852722346231e-10,
+    "trace": [
+      {
+        "iteration": 0,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 9.41888375699349e-7,
+        "merit": 9.417421764960796e-7,
+        "violation": 3.676535811902859e-11
+      },
+      {
+        "iteration": 1,
+        "maximum": 0.00003425271216140782,
+        "rows": 1661,
+        "primal": 9.433843457059465e-10,
+        "dual": 8.758003272373502e-14,
+        "stationarity": 0.00007482139764053837,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 5,
+        "bandwidth": 966,
+        "nonzeros": 73083,
+        "innerIterations": 7,
+        "energy": 9.4174247658381e-7
+      },
+      {
+        "iteration": 1,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 9.417421760546587e-7,
+        "merit": 9.417383002718739e-7,
+        "violation": 4.465852722346231e-10
+      },
+      {
+        "iteration": 2,
+        "maximum": 0.000003859174908466048,
+        "rows": 1660,
+        "primal": 9.820562509861968e-10,
+        "dual": 8.118139424657509e-14,
+        "stationarity": 8.187925875201067e-7,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 2,
+        "bandwidth": 966,
+        "nonzeros": 73083,
+        "innerIterations": 4,
+        "energy": 9.417383836968188e-7
+      }
+    ]
+  },
+  "rejected": [],
+  "elapsed": 0.02083333333333326,
+  "expectedElapsed": 0.020833333333333332
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "path": "app/contact-mechanics.ts",
+    "lines": 193,
+    "sha256": "8f08d806ff5562f1ff26b52bfd5373d5f764ef878e3e2a012f77439c9d37c278"
+  },
+  {
+    "path": "app/contact-simulation.worker.ts",
+    "lines": 29,
+    "sha256": "28235566c51433b5d94d24cad5be20b9271adb582b400ca682fca847380d228c"
+  },
+  {
+    "path": "app/use-contact-simulation.ts",
+    "lines": 88,
+    "sha256": "189c00acd04553fd0e8c9989bdcc1423a580818379f0cd96c2e06e4c81abd181"
+  },
+  {
+    "path": "app/contact-study.tsx",
+    "lines": 306,
+    "sha256": "e733e21df204c2483510ebfe299ce6c1ac467de140f2e249fd3d3869cd0e1230"
+  },
+  {
+    "path": "app/contact-study.css",
+    "lines": 51,
+    "sha256": "f54b07b5062e303c33e892f7ed7ece7320e474b0cee2ab53d156536831dc88e3"
+  },
+  {
+    "path": "app/contact-i18n.ts",
+    "lines": 111,
+    "sha256": "5e4005a34eb6d211f9d170246f347d0e11eda9187da6fb659d9f836cbe2c503e"
+  },
+  {
+    "path": "app/pelvic-embedded-contact.ts",
+    "lines": 171,
+    "sha256": "2855c63e05cbe76e577cdc6c3697fd73426f5f48e92d872f1217ffea28d0b855"
+  },
+  {
+    "path": "tests/contact-streaming.test.mjs",
+    "lines": 82,
+    "sha256": "1dce8ff4065fa612857b5cf3242718b6ff5b27944bd11a4558161278deddb3fe"
+  },
+  {
+    "path": "tests/helpers/contact-worker.mjs",
+    "lines": 7,
+    "sha256": "2d7018d55b0b31498032b6f40a71038de52c370e49be14c3cf3d66037eaa0c95"
+  },
+  {
+    "path": "tests/pelvic-contact.test.mjs",
+    "lines": 699,
+    "sha256": "789b3dad3163bc2f05a6322fd6d68f66e5dd81d66906268ccfb0ef02f9318d0e"
+  },
+  {
+    "path": "scripts/verify-contact-loading.py",
+    "lines": 106,
+    "sha256": "507979c5dc7f46355f44c34ee1ac3991a56514e0fceb4bd65f5f3c95fae96fb0"
+  },
+  {
+    "path": "scripts/benchmark-pelvic-query-cache.mjs",
+    "lines": 82,
+    "sha256": "0aaffe6fcd7235e7c92b5709281d5b14906963b1d6991b1c79e0ad7b7c96fdf4"
+  },
+  {
+    "path": "package.json",
+    "lines": 66,
+    "sha256": "5a7bda53e7057eb1242ab5983d14d99b2c89039da50056f5b26bddd3580cc41e"
+  }
+]

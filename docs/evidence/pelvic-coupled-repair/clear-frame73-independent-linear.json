@@ -1,0 +1,25 @@
+[
+  {
+    "radius_mm": null,
+    "status": "Optimal",
+    "seconds": 39.50590739981271,
+    "maximum_mm": 375679.4257036922
+  },
+  {
+    "radius_mm": 1,
+    "status": "Infeasible",
+    "seconds": 27.13009659992531,
+    "maximum_mm": 8196316009.679881
+  },
+  {
+    "radius_mm": 0.2,
+    "status": "Infeasible",
+    "seconds": 0.22024470008909702,
+    "maximum_mm": 0.0
+  },
+  {
+    "qp_status": "Time limit reached",
+    "seconds": 120.06816070014611,
+    "maximum_mm": 3872.4818330203957
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "observationOnly": true,
+  "simulatedFrames": 0,
+  "referenceLengthMM": 80.61528762064178,
+  "specifications220MM": [
+    {
+      "family": "original",
+      "size": "S",
+      "lengthMM": 220
+    }
+  ],
+  "profiles": [
+    {
+      "family": "original",
+      "size": "S",
+      "lengthMM": 220,
+      "solverDriveEndMM": 88.61528762064178,
+      "commandedLengthBeyondEndMM": 131.38471237935823
+    },
+    {
+      "family": "original",
+      "size": "M",
+      "lengthMM": 290,
+      "solverDriveEndMM": 88.61528762064178,
+      "commandedLengthBeyondEndMM": 201.3847123793582
+    }
+  ],
+  "savedEvidence": {
+    "file": "docs/evidence/pelvic-coupled-repair/original-M-300-1795891227532.json",
+    "source": "earlier source, not current acceptance",
+    "peak": {
+      "index": 75,
+      "requestedMM": 89.99161807580175,
+      "advanceMM": 88.61528762064178,
+      "insideMM": 88.58759767105943,
+      "limit": null
+    },
+    "failureIndex": 202
+  }
+}

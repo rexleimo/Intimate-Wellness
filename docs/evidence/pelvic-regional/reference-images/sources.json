@@ -1,0 +1,23 @@
+[
+  {
+    "file": "appelbaum-2018-fig1.jpg",
+    "source": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b17f/6211784/62cab4571ccf/smj-111-691-g001.jpg",
+    "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211784/",
+    "sha256": "eea8ac0a0899af6f8289583bc1c03b4ec9a8a25064df6c5af70da2c4b12e38bf",
+    "bytes": 89404
+  },
+  {
+    "file": "appelbaum-2018-fig2.jpg",
+    "source": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b17f/6211784/a174ef2b4ffe/smj-111-691-g002.jpg",
+    "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211784/",
+    "sha256": "3a4e5b26af5d99cd9be7b5af62d29a14f7507e8afad529b97ec6d7519da3f1b4",
+    "bytes": 72076
+  },
+  {
+    "file": "appelbaum-2018-fig3.jpg",
+    "source": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b17f/6211784/b79c50f66988/smj-111-691-g004.jpg",
+    "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211784/",
+    "sha256": "6353647806763e5e4374aa658427672910c8d1e858b38fc33eb79cb13d746f96",
+    "bytes": 54853
+  }
+]

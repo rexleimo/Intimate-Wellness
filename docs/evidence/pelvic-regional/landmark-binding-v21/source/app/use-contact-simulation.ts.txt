@@ -1,0 +1,81 @@
+import { useEffect, useRef, useState } from 'react';
+import type { Mold } from './pelvic-mold.ts';
+import type { ContactAnatomy, ContactLoading, ContactSettings, ContactTimeline } from './contact-types.ts';
+import type { ContactReply, ContactRequest } from './contact-simulation.worker.ts';
+type Job = { mold: Mold; settings: ContactSettings; loading: ContactLoading };
+type Progress = { job: Job; value: number };
+const CACHE_BYTES = 128 * 1024 * 1024;
+const jobKey = ({ mold, settings, loading }: Job) => JSON.stringify([mold.geometry.uuid, loading,
+  settings.drive, settings.friction, settings.stiffness, settings.angle, settings.rodYoung]);
+
+function timelineBytes(timeline: ContactTimeline) {
+  const buffers = new Set<ArrayBufferLike>();
+  for (const frame of timeline.frames) {
+    for (const values of [frame.pose, frame.field, frame.abdomen, frame.channelCenters, frame.contactOutline, frame.abdomenPoints,
+      frame.pelvicLandmarks, frame.cervicalReference]) if (values) buffers.add(values.buffer);
+    for (const values of frame.surfacePoints?.values() ?? []) buffers.add(values.buffer);
+  }
+  return [...buffers].reduce((total, buffer) => total + buffer.byteLength, 0);
+}
+
+export function useContactSimulation(anatomy: ContactAnatomy, job: Job) {
+  const send = useRef<((job: Job) => void) | null>(null);
+  const [result, setResult] = useState<{ job: Job; anatomy: ContactAnatomy; timeline: ContactTimeline }>();
+  const [progress, setProgress] = useState<Progress>();
+  const [error, setError] = useState(false), [attempt, setAttempt] = useState(0);
+  const cache = useRef({ anatomy, entries: new Map<string, { timeline: ContactTimeline; bytes: number }>() });
+  useEffect(() => {
+    if (cache.current.anatomy !== anatomy) cache.current = { anatomy, entries: new Map() };
+    let worker: Worker | undefined, active: { job: Job; id: number; key: string } | undefined, serial = 0;
+    const fail = (cause: unknown) => { console.warn('Contact simulation unavailable', cause); setError(true); active = undefined; worker?.terminate(); worker = undefined; };
+    function connect() {
+      const instance = new Worker(new URL('./contact-simulation.worker.ts', import.meta.url), { type: 'module' });
+      worker = instance;
+      instance.onmessage = ({ data }: MessageEvent<ContactReply>) => {
+        if (worker !== instance || !active || active.id !== data.id) return;
+        if ('error' in data) { fail(data.error); return; }
+        if ('completed' in data) { setProgress({ job: active.job, value: data.completed / data.total }); return; }
+        const { key, job: finished } = active, entries = cache.current.entries;
+        const bytes = timelineBytes(data.timeline);
+        if (bytes <= CACHE_BYTES) {
+          entries.delete(key); entries.set(key, { timeline: data.timeline, bytes });
+          let used = [...entries.values()].reduce((sum, entry) => sum + entry.bytes, 0);
+          while (entries.size > 2 || used > CACHE_BYTES) {
+            const oldest = entries.keys().next().value!; used -= entries.get(oldest)!.bytes; entries.delete(oldest);
+          }
+        }
+        setResult({ job: finished, anatomy, timeline: data.timeline }); active = undefined;
+      };
+      instance.onerror = event => { if (worker === instance) fail(event.message); };
+      instance.onmessageerror = event => { if (worker === instance) fail(event); };
+      const { module, stations, length, illustrationFrom, abdomen, pelvic, parts } = anatomy;
+      instance.postMessage({ anatomy: { module, stations, length, illustrationFrom, abdomen, pelvic, ...(pelvic ? { parts } : {}) } } satisfies ContactRequest);
+    }
+    function start(next: Job) {
+      try {
+        setError(false);
+        // A superseded solve cannot receive cancellation while its worker is busy.
+        if (active) { worker?.terminate(); worker = undefined; active = undefined; }
+        const key = jobKey(next), entries = cache.current.entries, cached = entries.get(key);
+        if (cached) {
+          entries.delete(key); entries.set(key, cached);
+          setResult({ job: next, anatomy, timeline: cached.timeline }); return;
+        }
+        if (!worker) connect();
+        const id = ++serial; active = { job: next, id, key };
+        setProgress({ job: next, value: 0 });
+        const { length, rings, rigid } = next.mold;
+        worker!.postMessage({ id, profile: { length, rigid, rings: rings.map(({ height, radius }) => ({ height, radius })) }, settings: next.settings, loading: next.loading } satisfies ContactRequest);
+      } catch (cause) { fail(cause); }
+    }
+    send.current = start;
+    return () => { send.current = null; worker?.terminate(); };
+  }, [anatomy, attempt]);
+  useEffect(() => {
+    const timer = window.setTimeout(() => send.current?.(job), 120);
+    return () => window.clearTimeout(timer);
+  }, [anatomy, job, attempt]);
+  return { result, pending: result?.job !== job || result?.anatomy !== anatomy,
+    progress: progress?.job === job ? progress.value : 0, error,
+    retry: () => { setError(false); setAttempt(value => value + 1); } };
+}

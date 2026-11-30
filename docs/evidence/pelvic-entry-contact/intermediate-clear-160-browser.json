@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "clearTotalMM": 135,
+  "clearBendDegrees": 0,
+  "clearInsideMM": 33.8,
+  "released": {
+    "uterus": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "cervix": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "vagina": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "ovaries": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "tubes": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "bladder": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "rectum": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    },
+    "sacrum": {
+      "maximum": 0,
+      "minY": 0,
+      "maxY": 0
+    }
+  },
+  "oldRendererMemory": [
+    {
+      "geometries": 0,
+      "textures": 0
+    },
+    {
+      "geometries": 26,
+      "textures": 1
+    }
+  ],
+  "errors": []
+}

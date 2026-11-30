@@ -1,0 +1,9 @@
+{
+  "family": "original",
+  "status": "FAIL",
+  "errors": [],
+  "checks": {},
+  "frames": [],
+  "failure": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#mold-family\") to be visible\n",
+  "seconds": 31.625
+}

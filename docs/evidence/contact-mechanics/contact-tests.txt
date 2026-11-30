@@ -1,0 +1,28 @@
+
+> human-atlas@0.1.0 test:contact
+> node --experimental-transform-types --test tests/contact-mechanics.test.mjs
+
+(node:42496) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ uterine channel crosses actual vaginal, external-os and internal-os landmarks and ends inside the fundus (0.9074ms)
+✔ membrane reaction is the derivative of elastic potential energy in SI units (0.2072ms)
+✔ contact projection prevents penetration and damped free response returns tissue to rest (0.2957ms)
+✔ all 24 original profiles use bounded uterine contact without shrinking or crossing the fundal boundary (3521.1392ms)
+✔ drive force, friction, stiffness and entry angle change the computed state (72.0104ms)
+✔ rigid clear geometry uses a single orthonormal transform at every ring (0.4696ms)
+✔ an unobstructed thin validation profile reaches the closed fundal boundary and cannot cross it (20.0159ms)
+✔ uncontacted uterine tissue stays at rest while a loaded vaginal wall displaces the nearby bladder (185.4415ms)
+✔ bowel shares the same solver, while neighboring tissue and fixed bone use distinct coupling (190.0432ms)
+✔ all 24 bowel profiles keep contact constraints, finite energy and complete withdrawal (6051.5117ms)
+✔ stored tissue energy follows the rendered wall during unloading and resistance components reconstruct reaction (12.3318ms)
+✔ a rigid shaft tests its actual axis against curved sections beyond the flexible arc cutoff (0.379ms)
+✔ energy gradient uses the actual one-sided interval at the closed route endpoint (3.5962ms)
+✔ entry angle changes bending energy even for a thin non-contacting validation profile (13.0351ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10716.7539

@@ -1,0 +1,14 @@
+(node:13096) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic visible luminal vertices are the solved contact vertices and the entrance has an open rim (22240.7563ms)
+✔ pelvic closed vault M stops the drive at actual cap contact and allows reversal (0.1589ms)
+✔ pelvic closed vault L stops the drive at actual cap contact and allows reversal (26922.0643ms)
+✔ pelvic rendered surface original opens under contact and stays outside the displayed original-size prop (321.8504ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 50026.6632

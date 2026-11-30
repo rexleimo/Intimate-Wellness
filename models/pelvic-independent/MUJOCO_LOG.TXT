@@ -1,0 +1,104 @@
+WARNING Sun Nov 29 13:09:44 2026: Flex stiffness is too ill-conditioned for the effective-metric block preconditioner: the M+K solve ran out of iterations at a relative residual of 4.47e-02 and qacc_smooth is under-converged. Reported as a singular inertia below, because M+K is the effective inertia.
+
+WARNING Sun Nov 29 13:09:44 2026: Inertia matrix is too close to singular, or the effective-metric solve failed to converge, at DOF 3776. Check model. Time = 0.0200.
+
+WARNING Sun Nov 29 13:16:01 2026: Flex stiffness is too ill-conditioned for the effective-metric block preconditioner: the M+K solve ran out of iterations at a relative residual of 4.76e-03 and qacc_smooth is under-converged. Reported as a singular inertia below, because M+K is the effective inertia.
+
+WARNING Sun Nov 29 13:16:01 2026: Inertia matrix is too close to singular, or the effective-metric solve failed to converge, at DOF 3905. Check model. Time = 0.0200.
+
+WARNING Sun Nov 29 13:17:08 2026: Flex stiffness is too ill-conditioned for the effective-metric block preconditioner: the M+K solve ran out of iterations at a relative residual of 3.56e-04 and qacc_smooth is under-converged. Reported as a singular inertia below, because M+K is the effective inertia.
+
+WARNING Sun Nov 29 13:17:08 2026: Inertia matrix is too close to singular, or the effective-metric solve failed to converge, at DOF 3812. Check model. Time = 0.0200.
+
+WARNING Sun Nov 29 13:18:25 2026: Flex stiffness is too ill-conditioned for the effective-metric block preconditioner: the M+K solve ran out of iterations at a relative residual of 4.61e-03 and qacc_smooth is under-converged. Reported as a singular inertia below, because M+K is the effective inertia.
+
+WARNING Sun Nov 29 13:18:25 2026: Inertia matrix is too close to singular, or the effective-metric solve failed to converge, at DOF 3905. Check model. Time = 0.0200.
+
+WARNING Sun Nov 29 13:23:29 2026: Flex stiffness is too ill-conditioned for the effective-metric block preconditioner: the M+K solve ran out of iterations at a relative residual of 4.76e-03 and qacc_smooth is under-converged. Reported as a singular inertia below, because M+K is the effective inertia.
+
+WARNING Sun Nov 29 13:23:29 2026: Inertia matrix is too close to singular, or the effective-metric solve failed to converge, at DOF 3905. Check model. Time = 0.0000.
+
+WARNING Sun Nov 29 13:39:23 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:40:37 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:42:26 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:44:06 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:44:08 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:45:36 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:48:17 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:48:25 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:48:45 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:54:59 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:57:02 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:57:02 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 13:59:44 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10932
+
+WARNING Sun Nov 29 14:00:05 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:01:20 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:02:35 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:03:46 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:03:48 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:04:44 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:06:22 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:11:20 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:11:53 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:13:38 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:15:06 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:16:15 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:18:10 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:23:07 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+
+WARNING Sun Nov 29 14:24:31 2026: flex 'prop_surface' is not rigid and has no equality constraints or passive forces
+Element name 'prop_surface', id 3, line 10934
+

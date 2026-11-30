@@ -1,0 +1,263 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/original-M-frame66-merit-audit-1795888333389.json",
+  "rows": 1472,
+  "analytic": -8.941799392000092e-8,
+  "numerical": -8.941798599955377e-8,
+  "maximumCapDerivativeError": 8.547581555650775e-12,
+  "worst": [
+    {
+      "index": 15,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": 0.00007952420673776243,
+      "numerical": 0.0000795241947827382,
+      "error": 1.1955024223722112e-11
+    },
+    {
+      "index": 1193,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00006957145110227573,
+      "numerical": 0.0000695714398634209,
+      "error": 1.1238854831052518e-11
+    },
+    {
+      "index": 1177,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00012888275538283425,
+      "numerical": 0.0001288827660155152,
+      "error": 1.0632680960730514e-11
+    },
+    {
+      "index": 1188,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00008035412148165988,
+      "numerical": 0.00008035411113620564,
+      "error": 1.0345454243168399e-11
+    },
+    {
+      "index": 1160,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00015789478515995946,
+      "numerical": 0.0001578947953504231,
+      "error": 1.0190463653036302e-11
+    },
+    {
+      "index": 1099,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00005297908268439521,
+      "numerical": 0.00005297907262630935,
+      "error": 1.0058085861039921e-11
+    },
+    {
+      "index": 1216,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00005181567911756239,
+      "numerical": 0.000051815688194387515,
+      "error": 9.076825127293537e-12
+    },
+    {
+      "index": 1191,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00009310567831728206,
+      "numerical": 0.00009310566926809537,
+      "error": 9.049186692946382e-12
+    },
+    {
+      "index": 1190,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00006596445194263679,
+      "numerical": 0.00006596444302245374,
+      "error": 8.920183046530993e-12
+    },
+    {
+      "index": 1430,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": -0.00003660668217715728,
+      "numerical": -0.00003660667347591198,
+      "error": 8.701245297470118e-12
+    }
+  ],
+  "curve": [
+    {
+      "fraction": 0,
+      "rows": 1472,
+      "merit": 2.0750000060294698e-7,
+      "constraint": 0.0000795242067444501,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.919737093050308e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -9.005666101957244e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.509642106446038e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.0476520358917659e-10,
+        "undefined": 1.7527551234569627e-11
+      }
+    },
+    {
+      "fraction": 1e-8,
+      "rows": 1472,
+      "merit": 2.0749999970856955e-7,
+      "constraint": 0.00007952420594876461,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.919737003755658e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -9.005666026951674e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.5096420950903777e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.047652023740712e-10,
+        "undefined": 1.7527550884234908e-11
+      }
+    },
+    {
+      "fraction": 1e-7,
+      "rows": 1472,
+      "merit": 2.0749999166103877e-7,
+      "constraint": 0.00007952419879175708,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.919736200292071e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -9.005665365483742e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.509641991858125e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.047651914433645e-10,
+        "undefined": 1.7527547728603404e-11
+      }
+    },
+    {
+      "fraction": 0.000001,
+      "rows": 1472,
+      "merit": 2.0749991118500467e-7,
+      "constraint": 0.00007952412722010159,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.91972816558098e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -9.005658729334999e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.509640961589277e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.0476508213213605e-10,
+        "undefined": 1.752751617982512e-11
+      }
+    },
+    {
+      "fraction": 0.00001,
+      "rows": 1472,
+      "merit": 2.0749910642907043e-7,
+      "constraint": 0.00007952341150202072,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.9196478189072156e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -9.005592347668995e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.509630660217827e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.047639890267956e-10,
+        "undefined": 1.7527200685531047e-11
+      }
+    },
+    {
+      "fraction": 0.0001,
+      "rows": 1472,
+      "merit": 2.0749105941156496e-7,
+      "constraint": 0.0000795162542894654,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.918844406269882e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -9.004928641180926e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.509527641062125e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.047530581215203e-10,
+        "undefined": 1.7524045908338327e-11
+      }
+    },
+    {
+      "fraction": 0.001,
+      "rows": 1472,
+      "merit": 2.074106434244348e-7,
+      "constraint": 0.00007944467913802356,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.910815689711334e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -8.99829699934941e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.5084970495541783e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.0464376392559198e-10,
+        "undefined": 1.7492514515840925e-11
+      }
+    },
+    {
+      "fraction": 0.01,
+      "rows": 1473,
+      "merit": 0.00014080449220744225,
+      "constraint": 0.007502528208915668,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.8310696565866396e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": 0.00014059787973386373,
+        "(value)=>this.lambda[index] = value": -8.932526010272531e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.498151099154291e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.0355230819557037e-10,
+        "undefined": 1.7178837802838477e-11
+      }
+    },
+    {
+      "fraction": 0.1,
+      "rows": 1471,
+      "merit": 0.00014093895541114043,
+      "constraint": 0.007506313696167936,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.086943519760706e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": 0.0001407397960960637,
+        "(value)=>this.lambda[index] = value": -8.330153315097193e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.3909261302249283e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 9.278637112776998e-11,
+        "undefined": 1.4205030638940594e-11
+      }
+    },
+    {
+      "fraction": 0.25,
+      "rows": 1458,
+      "merit": 0.00014116527557658305,
+      "constraint": 0.007512622677077764,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 2.0525652888210597e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": 0.00014097647627550828,
+        "(value)=>this.lambda[index] = value": -7.557367093372813e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.199322206553641e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 7.544359016540148e-11,
+        "undefined": 9.899469859885095e-12
+      }
+    },
+    {
+      "fraction": 0.5,
+      "rows": 1445,
+      "merit": 0.00014154914309709942,
+      "constraint": 0.007523137184789691,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 9.518830130356954e-9,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": 0.00014137136781029768,
+        "(value)=>this.lambda[index] = value": -6.94843909051085e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -1.8471912835915847e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 4.820665558712515e-11,
+        "undefined": 4.489819938204258e-12
+      }
+    },
+    {
+      "fraction": 1,
+      "rows": 1489,
+      "merit": 0.0001425260104373237,
+      "constraint": 0.007544164449392414,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 1.9501023422614096e-7,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": 0.00014216274184464752,
+        "(value)=>this.lambda[index] = value": -8.463868030336404e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -8.917734973219924e-14,
+        "(value)=>{\n                    edge.lambda = value;\n                }": -1.4776570324089215e-14,
+        "undefined": 1.2833692986890443e-14
+      }
+    },
+    {
+      "fraction": 0,
+      "rows": 1472,
+      "merit": 2.0750000060294698e-7,
+      "constraint": 0.0000795242067444501,
+      "categories": {
+        "(value)=>{\n                        wallLambda[index] = value;\n                    }": 3.919737093050308e-8,
+        "(value)=>{\n                            capLambda[index] = value;\n                        }": -5.697276326404183e-13,
+        "(value)=>this.lambda[index] = value": -9.005666101957244e-12,
+        "(value)=>{\n                            lambda[index] = value;\n                        }": -2.509642106446038e-13,
+        "(value)=>{\n                    edge.lambda = value;\n                }": 1.0476520358917659e-10,
+        "undefined": 1.7527551234569627e-11
+      }
+    }
+  ]
+}

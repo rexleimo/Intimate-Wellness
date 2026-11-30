@@ -1,0 +1,596 @@
+{
+  "size": "M",
+  "index": 85,
+  "variant": "v14-debug",
+  "delta": 0.00125,
+  "ms": 30000.4647,
+  "finishes": 0,
+  "iterations": [
+    {
+      "stage": "elastic",
+      "iteration": 159,
+      "depth": 0.0947352429543246,
+      "errors": {
+        "residual": 0.00984871001071215,
+        "normalForce": 12.528934977799532,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.00984871001071215,
+        "capResidual": 0,
+        "embeddedResidual": 0.00002997021569491401,
+        "worstWall": 942,
+        "worstRod": -1
+      },
+      "rod": 1.2212453270876722e-14,
+      "strain": 1.6019204810009822,
+      "volume": 0.9797708330972279
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 0,
+      "errors": {
+        "residual": 0.00984871001071215,
+        "normalForce": 12.528934977799532,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.00984871001071215,
+        "capResidual": 0,
+        "embeddedResidual": 0.00002997021569491401,
+        "worstWall": 942,
+        "worstRod": -1
+      },
+      "rod": 1.2212453270876722e-14,
+      "strain": 1.6019204810009822,
+      "volume": 0.9797708330972279
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 8,
+      "errors": {
+        "residual": 0.002718896890913608,
+        "normalForce": 13.236611784113983,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.002718896890913608,
+        "capResidual": 0,
+        "embeddedResidual": 0.000001895106690300713,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 7.882583474838611e-15,
+      "strain": 1.0001221559186502,
+      "volume": 0.9724304727805312
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 16,
+      "errors": {
+        "residual": 0.00023457964885240188,
+        "normalForce": 13.50272629182154,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.00023457964885240188,
+        "capResidual": 0,
+        "embeddedResidual": 4.3702276597903933e-7,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 2.042810365310288e-14,
+      "strain": 1.0000050074467204,
+      "volume": 0.9714016088936726
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 24,
+      "errors": {
+        "residual": 0.000047225689617569344,
+        "normalForce": 13.523141786279478,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.000047225689617569344,
+        "capResidual": 0,
+        "embeddedResidual": 1.4012341087270286e-7,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.3322676295501878e-14,
+      "strain": 1.0000000000112674,
+      "volume": 0.9712553906237448
+    },
+    {
+      "stage": "elastic",
+      "iteration": 159,
+      "depth": 0.09515190962099127,
+      "errors": {
+        "residual": 0.010219797574111041,
+        "normalForce": 12.708309169258465,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.010219797574111041,
+        "capResidual": 0,
+        "embeddedResidual": 0.0000097374266130653,
+        "worstWall": 942,
+        "worstRod": -1
+      },
+      "rod": 1.7208456881689926e-14,
+      "strain": 1.6084156936249454,
+      "volume": 0.9784586098824328
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 0,
+      "errors": {
+        "residual": 0.010219797574111041,
+        "normalForce": 12.708309169258465,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.010219797574111041,
+        "capResidual": 0,
+        "embeddedResidual": 0.0000097374266130653,
+        "worstWall": 942,
+        "worstRod": -1
+      },
+      "rod": 1.7208456881689926e-14,
+      "strain": 1.6084156936249454,
+      "volume": 0.9784586098824328
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 8,
+      "errors": {
+        "residual": 0.0039271660150254056,
+        "normalForce": 13.302053857715382,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.0039271660150254056,
+        "capResidual": 0,
+        "embeddedResidual": 7.984658473240286e-7,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.0000651807144956,
+      "volume": 0.9742469851192781
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 16,
+      "errors": {
+        "residual": 0.0003220911043504745,
+        "normalForce": 13.6770047040924,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.0003220911043504745,
+        "capResidual": 0,
+        "embeddedResidual": 0,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.3988810110276972e-14,
+      "strain": 1.0000151881138524,
+      "volume": 0.9735002294195216
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 24,
+      "errors": {
+        "residual": 0.00004682637130380522,
+        "normalForce": 13.699279573628306,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.00004682637130380522,
+        "capResidual": 0,
+        "embeddedResidual": 0,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.0000000001397384,
+      "volume": 0.9735002294193561
+    },
+    {
+      "stage": "elastic",
+      "iteration": 159,
+      "depth": 0.09556857628765794,
+      "errors": {
+        "residual": 0.012736710998740582,
+        "normalForce": 13.066218670191608,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.012736710998740582,
+        "capResidual": 0,
+        "embeddedResidual": 0.000029682516158993644,
+        "worstWall": 2262,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.8666862773957442,
+      "volume": 0.9831761005812303
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 0,
+      "errors": {
+        "residual": 0.012736710998740582,
+        "normalForce": 13.066218670191608,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.012736710998740582,
+        "capResidual": 0,
+        "embeddedResidual": 0.000029682516158993644,
+        "worstWall": 2262,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.8666862773957442,
+      "volume": 0.9831761005812303
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 8,
+      "errors": {
+        "residual": 0.011468985591360115,
+        "normalForce": 13.586674512063903,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.011468985591360115,
+        "capResidual": 0,
+        "embeddedResidual": 0,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.00004336033007,
+      "volume": 0.9758308627993397
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 16,
+      "errors": {
+        "residual": 0.01214267794934034,
+        "normalForce": 14.120604797894634,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.01214267794934034,
+        "capResidual": 0,
+        "embeddedResidual": 0,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.0002107458480103,
+      "volume": 0.9759863840695969
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 24,
+      "errors": {
+        "residual": 0.011618013904701558,
+        "normalForce": 14.632441267752423,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.011618013904701558,
+        "capResidual": 0,
+        "embeddedResidual": 0,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.000350382281234,
+      "volume": 0.9767227033888006
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 32,
+      "errors": {
+        "residual": 0.010093110425431212,
+        "normalForce": 15.195400821763517,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.010093110425431212,
+        "capResidual": 0,
+        "embeddedResidual": 0.0000063040206684308875,
+        "worstWall": 1088,
+        "worstRod": -1
+      },
+      "rod": 1.3655743202889425e-14,
+      "strain": 1.0035498199018698,
+      "volume": 0.9709430702436757
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 40,
+      "errors": {
+        "residual": 0.010617846479099023,
+        "normalForce": 15.912173030109884,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.010617846479099023,
+        "capResidual": 0,
+        "embeddedResidual": 0,
+        "worstWall": 2408,
+        "worstRod": -1
+      },
+      "rod": 1.687538997430238e-14,
+      "strain": 1.0011159396553515,
+      "volume": 0.96644238800916
+    },
+    {
+      "stage": "elastic",
+      "iteration": 2559,
+      "depth": 0.09556857628765794,
+      "errors": {
+        "residual": 0.013531093188377944,
+        "normalForce": 51.86762563725881,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.013531093188377944,
+        "capResidual": 0,
+        "embeddedResidual": 0.0000011894882079258734,
+        "worstWall": 2262,
+        "worstRod": -1
+      },
+      "rod": 2.1760371282653068e-14,
+      "strain": 1.5513455163114698,
+      "volume": 0.9709099420270164
+    },
+    {
+      "stage": "elastic",
+      "iteration": 159,
+      "depth": 0.09515190962099127,
+      "errors": {
+        "residual": 0.010216756085097187,
+        "normalForce": 12.635543048418834,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.010216756085097187,
+        "capResidual": 0,
+        "embeddedResidual": 0.000008410917783110289,
+        "worstWall": 942,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.6099638380474355,
+      "volume": 0.978883126026056
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 0,
+      "errors": {
+        "residual": 0.010216756085097187,
+        "normalForce": 12.635543048418834,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.010216756085097187,
+        "capResidual": 0,
+        "embeddedResidual": 0.000008410917783110289,
+        "worstWall": 942,
+        "worstRod": -1
+      },
+      "rod": 1.2656542480726785e-14,
+      "strain": 1.6099638380474355,
+      "volume": 0.978883126026056
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 8,
+      "errors": {
+        "residual": 0.003947200870374284,
+        "normalForce": 13.23315561645819,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.003947200870374284,
+        "capResidual": 0,
+        "embeddedResidual": 0.000001364144750751542,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.3211653993039363e-14,
+      "strain": 1.0000656757384612,
+      "volume": 0.9744518419359863
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 16,
+      "errors": {
+        "residual": 0.0003180424192835733,
+        "normalForce": 13.607485641555824,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.0003180424192835733,
+        "capResidual": 0,
+        "embeddedResidual": 4.586229318814805e-7,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.3988810110276972e-14,
+      "strain": 1.0000157962592726,
+      "volume": 0.9735780106488042
+    },
+    {
+      "stage": "stabilization",
+      "sweep": 24,
+      "errors": {
+        "residual": 0.00004629533432701921,
+        "normalForce": 13.621686820952394,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.00004629533432701921,
+        "capResidual": 0,
+        "embeddedResidual": 1.063417297466479e-7,
+        "worstWall": 1018,
+        "worstRod": -1
+      },
+      "rod": 1.509903313490213e-14,
+      "strain": 1.0000000002527503,
+      "volume": 0.9734839131266871
+    }
+  ],
+  "projections": [],
+  "elapsed": 0.02083333333333326,
+  "advance": 0.09515190962099127,
+  "inside": 0.0951514327936544,
+  "limit": "solver",
+  "residual": 0.000046295334156235685,
+  "strain": 1.1999999999988087,
+  "gaps": {
+    "vagina": -0.000046259515596598286,
+    "cervix": 0.000013432057317727675,
+    "uterus": -1.3255481933621693e-7
+  },
+  "trials": [
+    {
+      "outcome": null,
+      "residual": 0.0000472256896185139,
+      "rod": 1.3322676295501878e-14,
+      "strain": 0.9999999999991338,
+      "volume": 0.9712553906237609,
+      "errors": {
+        "residual": 0.0000472256896185139,
+        "normalForce": 13.523141786272072,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.0000472256896185139,
+        "capResidual": 0,
+        "embeddedResidual": 1.4012341077555834e-7,
+        "worstWall": 1018,
+        "worstRod": -1
+      }
+    },
+    {
+      "outcome": null,
+      "residual": 0.00004682637126046142,
+      "rod": 1.3211653993039363e-14,
+      "strain": 0.9999999999984718,
+      "volume": 0.9735002294192939,
+      "errors": {
+        "residual": 0.00004682637126046142,
+        "normalForce": 13.699279573618742,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.00004682637126046142,
+        "capResidual": 0,
+        "embeddedResidual": 0,
+        "worstWall": 1018,
+        "worstRod": -1
+      }
+    },
+    {
+      "outcome": "solver",
+      "residual": 0.013531093188377944,
+      "rod": 2.1760371282653068e-14,
+      "strain": 1.5513455163114698,
+      "volume": 0.9709099420270164,
+      "errors": {
+        "residual": 0.013531093188377944,
+        "normalForce": 51.86762563725881,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.013531093188377944,
+        "capResidual": 0,
+        "embeddedResidual": 0.0000011894882079258734,
+        "worstWall": 2262,
+        "worstRod": -1
+      }
+    },
+    {
+      "outcome": null,
+      "residual": 0.000046295334156235685,
+      "rod": 1.2656542480726785e-14,
+      "strain": 0.9999999999990072,
+      "volume": 0.9734839131266871,
+      "errors": {
+        "residual": 0.000046295334156235685,
+        "normalForce": 13.621686820936398,
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "wallResidual": 0.000046295334156235685,
+        "capResidual": 0,
+        "embeddedResidual": 1.0634172973623957e-7,
+        "worstWall": 1018,
+        "worstRod": -1
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+(node:42164) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic acceptance reports numerical failure when a candidate also exceeds material bounds (3.0506ms)
+✔ pelvic folded membrane has no unloaded expansion and recruits tension after its material length is used (2.75ms)
+✔ pelvic global rod projection transmits a tip displacement through the chain without material extension (0.859ms)
+✔ pelvic rod contact transmits axial tip load through a held chain without spending it on tip compression (1.4038ms)
+✔ pelvic rod contact preserves transverse mobility and balanced transverse momentum (0.348ms)
+✔ pelvic rod contact respects every first-order length constraint in a curved held chain (0.9611ms)
+✔ pelvic rod mass integrates the whole profile and assigns finite mass to a tapered tip (1.1736ms)
+✔ pelvic accelerated rod query agrees with exhaustive search after particle motion (58.1291ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1534.1136
+PROCESS_EXIT_CODE=0

@@ -1,0 +1,11 @@
+{
+  "size": "L",
+  "status": "PASS",
+  "calls": 240,
+  "jointCalls": 0,
+  "baselineMs": 6.148599999999988,
+  "optimizedMs": 5.66120000000069,
+  "advance": 0.08975549999999997,
+  "limit": null,
+  "comparison": "Exact equality of every particle coordinate, material multiplier and returned contact multiplier during sequential live contact calls."
+}

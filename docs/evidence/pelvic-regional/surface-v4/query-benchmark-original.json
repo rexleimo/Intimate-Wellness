@@ -1,0 +1,36 @@
+{
+  "family": "original",
+  "samples": 36395,
+  "regions": [
+    30142,
+    6253
+  ],
+  "unloadedMs": 0.05276800000000094,
+  "results": [
+    {
+      "advance": 0.02,
+      "msPerQuery": 0.0321550000000002,
+      "residual": 0
+    },
+    {
+      "advance": 0.04,
+      "msPerQuery": 11.767724999999995,
+      "residual": 0
+    },
+    {
+      "advance": 0.06,
+      "msPerQuery": 20.056010000000004,
+      "residual": 0
+    },
+    {
+      "advance": 0.08,
+      "msPerQuery": 28.377644999999983,
+      "residual": 0.010587548344381414
+    },
+    {
+      "advance": 0.1,
+      "msPerQuery": 32.53425500000001,
+      "residual": 0.014973893110934024
+    }
+  ]
+}

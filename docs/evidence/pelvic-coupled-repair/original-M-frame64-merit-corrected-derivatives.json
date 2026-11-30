@@ -1,0 +1,79 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/original-M-frame64-merit-audit.json",
+  "rows": 850,
+  "analytic": -2.6193147045399423e-11,
+  "numerical": -2.619238160542702e-11,
+  "maximumCapDerivativeError": 1.3277751589050235e-11,
+  "worst": [
+    {
+      "index": 689,
+      "source": "(value)=>this.lambda[index] = value",
+      "analytic": 0.00033753947758858173,
+      "numerical": 0.0003375394939681558,
+      "error": 1.6379574075114228e-11
+    },
+    {
+      "index": 655,
+      "source": "(value)=>{\n                            capLambda[index] = value;\n                        }",
+      "analytic": -0.000030508736090224337,
+      "numerical": -0.000030508749367975926,
+      "error": 1.3277751589050235e-11
+    },
+    {
+      "index": 653,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": -0.000004158240149614546,
+      "numerical": -0.0000041582509693036986,
+      "error": 1.0819689152323335e-11
+    },
+    {
+      "index": 644,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": 0.000030931420823844514,
+      "numerical": 0.00003093141165630962,
+      "error": 9.167534895278273e-12
+    },
+    {
+      "index": 262,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": -6.152577410665545e-7,
+      "numerical": -6.15266636704232e-7,
+      "error": 8.89563767750458e-12
+    },
+    {
+      "index": 606,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": -0.00001128421330519202,
+      "numerical": -0.000011284204753295286,
+      "error": 8.551896734507376e-12
+    },
+    {
+      "index": 253,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": -6.329461745907406e-7,
+      "numerical": -6.329376800895159e-7,
+      "error": 8.494501224653745e-12
+    },
+    {
+      "index": 601,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": 0.000006396499625801163,
+      "numerical": 0.000006396491462421259,
+      "error": 8.163379903665163e-12
+    },
+    {
+      "index": 590,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": 7.917516907497517e-9,
+      "numerical": 7.910017812381814e-9,
+      "error": 7.49909511570357e-12
+    },
+    {
+      "index": 480,
+      "source": "(value)=>{\n                        wallLambda[index] = value;\n                    }",
+      "analytic": 0.000007780496817315793,
+      "numerical": 0.000007780503921515366,
+      "error": 7.104199573179561e-12
+    }
+  ]
+}

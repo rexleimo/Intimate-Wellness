@@ -1,0 +1,12 @@
+{
+  "variant": "energy-capped",
+  "milliseconds": 56.53349999999989,
+  "particles": 398,
+  "elasticRows": 3323,
+  "hardRows": 172,
+  "iterations": 5,
+  "cg": 100,
+  "primal": 0.00009904036646294755,
+  "dual": 0.008530425699274811,
+  "maximumMovement": 0.018948551176502203
+}

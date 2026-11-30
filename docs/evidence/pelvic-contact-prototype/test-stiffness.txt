@@ -1,0 +1,29 @@
+(node:46084) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ pelvic flexible shape responds to bending stiffness instead of tracing the reference curve (49844.016ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 50587.4812
+
+✖ failing tests:
+
+test at tests\pelvic-contact.test.mjs:114:1
+✖ pelvic flexible shape responds to bending stiffness instead of tracing the reference curve (49844.016ms)
+  AssertionError [ERR_ASSERTION]: compare the same imposed root position
+      at TestContext.<anonymous> (file:///E:/coding/nswt/tests/pelvic-contact.test.mjs:117:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

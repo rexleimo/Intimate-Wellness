@@ -1,0 +1,18 @@
+(node:35064) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic folded membrane has no unloaded expansion and recruits tension after its material length is used (3.6486ms)
+✔ pelvic global rod projection transmits a tip displacement through the chain without material extension (0.8742ms)
+✔ pelvic rod contact transmits axial tip load through a held chain without spending it on tip compression (1.4794ms)
+✔ pelvic rod contact preserves transverse mobility and balanced transverse momentum (0.3268ms)
+✔ pelvic rod contact respects every first-order length constraint in a curved held chain (0.6474ms)
+✔ pelvic rod mass integrates the whole profile and assigns finite mass to a tapered tip (0.6558ms)
+✔ pelvic accelerated rod query agrees with exhaustive search after particle motion (74.7705ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1218.408
+PROCESS_EXIT_CODE=0

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "normalSelectionAutoplays": true,
+  "pauseDuringCameraMove": true,
+  "resetDefaultsAndFrame": true,
+  "materialTableMobile": true,
+  "workerOnlyReceivesRoute": true,
+  "pageErrors": []
+}

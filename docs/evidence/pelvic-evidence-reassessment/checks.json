@@ -1,0 +1,17 @@
+[
+  {
+    "command": "npm run check",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "command": "npm run lint",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "command": "npm run build",
+    "status": "PASS",
+    "exitCode": 0
+  }
+]

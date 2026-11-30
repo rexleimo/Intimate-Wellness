@@ -1,0 +1,16 @@
+(node:17988) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic fornices surround the cervical collar and share identical rest geometry with the solver (5.3903ms)
+✔ pelvic wall thickness stays outside the prop at the recorded forniceal bend (46.5118ms)
+✔ pelvic accelerated rod query agrees with exhaustive search after particle motion (29.6937ms)
+✔ pelvic accelerated radius query agrees with exhaustive capsules after particle and profile changes (16.0767ms)
+✔ pelvic open entrance preserves a planar rim without triangles covering its center (1.0994ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 895.852
+PROCESS_EXIT_CODE=0

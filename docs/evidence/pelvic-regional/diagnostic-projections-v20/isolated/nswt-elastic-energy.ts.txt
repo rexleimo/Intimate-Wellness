@@ -1,0 +1,112 @@
+import {cross,dot,length,mul,sub} from 'file:///E:/coding/nswt/app/contact-math.ts';
+import type {PelvicElasticSystem} from 'file:///E:/coding/nswt/app/pelvic-elastic-system.ts';
+import type {V3} from 'file:///E:/coding/nswt/app/contact-types.ts';
+import type {ProjectionRow} from './nswt-coupled-projection.ts';
+
+type SparseRow={indices:number[];gradient:number[];value:number;weight:number;commit?:(lambda:number)=>void};
+const sparse=(nodes:number[],gradients:V3[],value:number,weight:number,system:PelvicElasticSystem,commit?:(lambda:number)=>void):SparseRow=>{
+  const combined=new Map<number,number>();
+  nodes.forEach((node,at)=>{if(system.inverseMass[node]===0)return;for(let axis=0;axis<3;axis++)if(gradients[at][axis]!==0){const i=node*3+axis;combined.set(i,(combined.get(i)||0)+gradients[at][axis]);}});
+  const entries=[...combined].filter(([,value])=>value!==0);
+  return {indices:entries.map(([i])=>i),gradient:entries.map(([,value])=>value),value,weight,commit};
+};
+const rowDot=(row:SparseRow,vector:Float64Array)=>row.indices.reduce((sum,index,at)=>sum+row.gradient[at]*vector[index],0);
+const addRow=(target:Float64Array,row:SparseRow,amount:number)=>row.indices.forEach((index,at)=>target[index]+=row.gradient[at]*amount);
+const inner=(a:Float64Array,b:Float64Array)=>a.reduce((sum,value,index)=>sum+value*b[index],0);
+
+/** The existing spring/bend/coupling/volume energy and its positive Gauss-Newton metric. */
+export function elasticEnergy(system:PelvicElasticSystem,predicted:number[],dt:number){
+  const count=system.positions.length,rows:SparseRow[]=[],mass=new Float64Array(count),gradient=new Float64Array(count),diagonal=new Float64Array(count);
+  let energy=0;
+  system.inverseMass.forEach((inverse,node)=>{for(let axis=0;axis<3;axis++){
+    const at=node*3+axis;mass[at]=inverse>0?1/inverse:0;const offset=system.positions[at]-predicted[at];
+    gradient[at]=mass[at]*offset;diagonal[at]=mass[at];energy+=.5*mass[at]*offset*offset;
+  }});
+  const add=(nodes:number[],gradients:V3[],value:number,compliance:number,commit?:(lambda:number)=>void)=>{
+    if(!(compliance>0)||!Number.isFinite(compliance))return;
+    const row=sparse(nodes,gradients,value,dt*dt/compliance,system,commit);rows.push(row);
+    energy+=.5*row.weight*value*value;addRow(gradient,row,row.weight*value);
+    row.indices.forEach((index,at)=>diagonal[index]+=row.weight*row.gradient[at]*row.gradient[at]);
+  };
+  for(const item of system.anchors)for(let axis=0;axis<3;axis++){
+    const normal:V3=[0,0,0];normal[axis]=1;
+    add([item.node],[normal],system.positions[item.node*3+axis]-system.rest[item.node*3+axis],item.compliance,value=>item.lambda[axis]=value);
+  }
+  for(const item of system.bends)for(let axis=0;axis<3;axis++){
+    const normals:V3[]=[[0,0,0],[0,0,0],[0,0,0]];[1,-2,1].forEach((factor,at)=>normals[at][axis]=factor);
+    add([item.a,item.b,item.c],normals,system.positions[item.a*3+axis]-2*system.positions[item.b*3+axis]+system.positions[item.c*3+axis]-item.rest[axis],item.compliance,value=>item.lambda[axis]=value);
+  }
+  for(const item of system.edges){
+    if(item.compliance===0)continue;
+    const offset=sub(system.point(item.b),system.point(item.a)),distance=length(offset),value=distance-item.rest;
+    if(item.tensionOnly&&value<=0){item.lambda=0;continue;}
+    const normal=mul(offset,1/Math.max(1e-12,distance));
+    add([item.a,item.b],[mul(normal,-1),normal],value,item.compliance,value=>item.lambda=value);
+  }
+  for(const item of system.volumes){
+    const [a,b,c,d]=item.nodes.map(node=>system.point(node)),ab=sub(b,a),ac=sub(c,a),ad=sub(d,a),scale=1/item.rest;
+    const gb=mul(cross(ac,ad),scale),gc=mul(cross(ad,ab),scale),gd=mul(cross(ab,ac),scale),ga=mul([gb[0]+gc[0]+gd[0],gb[1]+gc[1]+gd[1],gb[2]+gc[2]+gd[2]],-1);
+    add(item.nodes,[ga,gb,gc,gd],dot(ab,cross(ac,ad))*scale-1,item.compliance,value=>item.lambda=value);
+  }
+  for(const item of system.couplings)for(let axis=0;axis<3;axis++){
+    const nodes=[item.node,...item.supports],normals:V3[]=nodes.map(()=>[0,0,0]);normals[0][axis]=1;
+    let value=system.positions[item.node*3+axis]-item.rest[axis];
+    item.supports.forEach((node,at)=>{normals[at+1][axis]=-item.weights[at];value-=item.weights[at]*system.positions[node*3+axis];});
+    add(nodes,normals,value,item.compliance[axis],value=>item.lambda[axis]=value);
+  }
+  return {rows,mass,gradient,diagonal,energy,commit(){for(const row of rows)row.commit?.(-row.weight*row.value);}};
+}
+
+/** Constrained quadratic Newton step; unilateral contact and bilateral kinematics share one solve. */
+export function solveElasticContactStep(system:PelvicElasticSystem,predicted:number[],dt:number,constraints:ProjectionRow[],options={iterations:100,cgIterations:100,tolerance:1e-7}){
+  const model=elasticEnergy(system,predicted,dt),count=system.positions.length;
+  const hard=constraints.map(row=>({...sparse(row.nodes,row.gradients,row.gap,0,system,row.commit),unilateral:row.unilateral,lambda:row.lambda}));
+  const rho=Float64Array.from(hard,row=>{
+    const mobility=row.indices.reduce((sum,index,at)=>sum+row.gradient[at]*row.gradient[at]/Math.max(1e-30,model.diagonal[index]),0);
+    return mobility>1e-20?20/mobility:0;
+  });
+  const slack=Float64Array.from(hard,row=>row.unilateral?Math.max(0,row.value):0),dual=Float64Array.from(hard,(row,index)=>rho[index]>0?-row.lambda/rho[index]:0);
+  const movement=new Float64Array(count),diagonal=new Float64Array(count),rhs=new Float64Array(count);
+  const r=new Float64Array(count),z=new Float64Array(count),direction=new Float64Array(count),product=new Float64Array(count);
+  const multiply=(vector:Float64Array,out:Float64Array)=>{
+    for(let at=0;at<count;at++)out[at]=model.mass[at]*vector[at];
+    for(const row of model.rows)addRow(out,row,row.weight*rowDot(row,vector));
+    hard.forEach((row,index)=>{if(rho[index]>0)addRow(out,row,rho[index]*rowDot(row,vector));});
+  };
+  const updateDiagonal=()=>{
+    diagonal.set(model.diagonal);hard.forEach((row,index)=>row.indices.forEach((at,k)=>diagonal[at]+=rho[index]*row.gradient[k]*row.gradient[k]));
+    for(let at=0;at<count;at++)diagonal[at]=Math.max(1e-30,diagonal[at]);
+  };
+  updateDiagonal();let cgTotal=0,iterations=0,primal=Infinity,dualMovement=Infinity;
+  for(;iterations<options.iterations;iterations++){
+    for(let at=0;at<count;at++)rhs[at]=-model.gradient[at];
+    hard.forEach((row,index)=>addRow(rhs,row,-rho[index]*(row.value-slack[index]+dual[index])));
+    multiply(movement,product);
+    for(let at=0;at<count;at++){r[at]=rhs[at]-product[at];z[at]=r[at]/diagonal[at];direction[at]=z[at];}
+    let rz=inner(r,z);const reference=Math.max(1e-30,rhs.reduce((sum,value,index)=>sum+value*value/diagonal[index],0));
+    for(let cg=0;cg<options.cgIterations&&rz>reference*1e-14;cg++){
+      multiply(direction,product);const denominator=inner(direction,product);
+      if(!(denominator>1e-40))break;
+      const alpha=rz/denominator;
+      for(let at=0;at<count;at++){movement[at]+=alpha*direction[at];r[at]-=alpha*product[at];z[at]=r[at]/diagonal[at];}
+      const next=inner(r,z),beta=next/Math.max(1e-40,rz);
+      for(let at=0;at<count;at++)direction[at]=z[at]+beta*direction[at];
+      rz=next;cgTotal++;
+    }
+    primal=0;dualMovement=0;
+    hard.forEach((row,index)=>{
+      const value=row.value+rowDot(row,movement),before=slack[index];
+      slack[index]=row.unilateral?Math.max(0,value+dual[index]):0;dual[index]+=value-slack[index];
+      primal=Math.max(primal,Math.abs(value-slack[index]));
+      const mobility=row.indices.reduce((sum,at,k)=>sum+row.gradient[k]*row.gradient[k]/Math.max(1e-30,model.diagonal[at]),0);
+      dualMovement=Math.max(dualMovement,rho[index]*Math.abs(slack[index]-before)*mobility);
+    });
+    if(primal<=options.tolerance&&dualMovement<=options.tolerance){iterations++;break;}
+    if(iterations%10===9){
+      const factor=primal>10*dualMovement?2:dualMovement>10*primal?.5:1;
+      if(factor!==1){for(let index=0;index<hard.length;index++){rho[index]*=factor;dual[index]/=factor;}updateDiagonal();}
+    }
+  }
+  const lambda=Float64Array.from(hard,(row,index)=>row.unilateral?Math.max(0,-rho[index]*dual[index]):-rho[index]*dual[index]);
+  return {movement,lambda,model,iterations,cgTotal,primal,dualMovement,converged:primal<=options.tolerance&&dualMovement<=options.tolerance};
+}

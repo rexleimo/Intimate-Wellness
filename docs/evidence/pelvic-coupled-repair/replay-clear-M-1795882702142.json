@@ -1,0 +1,35 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/clear-M-300-1795882428709.json",
+  "index": 72,
+  "seconds": 60.010643,
+  "failure": "ContactComputationError: Contact computation failed (step-timeout) at frame 72 after 60010.3 ms",
+  "equilibrium": {
+    "trace": [
+      {
+        "iteration": 0,
+        "maximum": 0.0007067134760001433,
+        "rows": 6353,
+        "primal": 9.144140400657672e-10,
+        "dual": 1.6797993604188882e-15,
+        "stationarity": 0.00020414202349316858,
+        "linearConverged": true,
+        "cg": 962,
+        "factorizations": 12,
+        "bandwidth": 960,
+        "nonzeros": 76747,
+        "innerIterations": 86,
+        "energy": 5.145338663448412e-7
+      },
+      {
+        "iteration": 0,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 0.00009593020361775292,
+        "merit": 5.304686308496785e-7,
+        "violation": 1.7051731554529326e-11
+      }
+    ]
+  },
+  "elapsed": 0.020833333333333037,
+  "expectedElapsed": 0.020833333333333332
+}

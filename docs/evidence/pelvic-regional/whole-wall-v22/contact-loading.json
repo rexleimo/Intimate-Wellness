@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": {
+    "usableBeforeFullCycle": true,
+    "initialOverlayGone": true,
+    "unknownPeakUnavailable": true,
+    "seekClampsToReadyFrames": true,
+    "bufferingAutomaticallyResumes": true,
+    "mobileNoOverflow": true,
+    "supersededWorkerTerminated": true,
+    "noEnglishTranslationGaps": true,
+    "bowelCompletesNormally": true,
+    "completedStatusGone": true,
+    "fullTimelineSeek": true,
+    "completedPlaybackStopsAtEnd": true,
+    "completedPlaybackLoops": true,
+    "completedCacheAvoidsRecalculation": true,
+    "noPageErrors": true
+  },
+  "errors": [],
+  "timings": {
+    "originalMPagePlayableSeconds": 3.672000000020489,
+    "clearMChangePlayableSeconds": 1.297000000020489,
+    "cachedBowelMReadySeconds": 0.2970000000204891
+  },
+  "initialReadyFrames": 42
+}

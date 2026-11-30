@@ -1,0 +1,1071 @@
+{
+  "family": "clear",
+  "size": "M",
+  "length": 0.135,
+  "sourceHashes": {
+    "contact-mechanics.ts": "ce3e74c72a76618fd8f48859d73f85ae6dc1460da1be30d76b7b954a2f742028",
+    "pelvic-abdomen-view.ts": "dca7a6f2de37640c3577de85dea0b24f07c820e1d02bf3f0861104b0f1190900",
+    "pelvic-abdomen.ts": "121b2b275ff06acbd102575fe84bea3a4bc861a9594dd5859a368b9de08f7ba0",
+    "pelvic-abdominal-geometry.ts": "d035103240c9ef4e2a62bbc976754928774fd4fc0ef4d34ba696fb6776794f8d",
+    "pelvic-anal-canal-view.ts": "d3c39757b4ba139eeed2f4f20bb96d1eabd3fafa8956d079887885fd217c99ab",
+    "pelvic-apical-body.ts": "97fcdb8e3d9726371547f3abe56fe1634919b41c51a8da4fb7e204acd5864f23",
+    "pelvic-bead-mold.ts": "973f08cfccf851a5b9c4d5fd7d1610b9b8cddde3d7dd2611b4fe9268e8471ec3",
+    "pelvic-bone-contact.ts": "bb9aa94df4bdb3f17075a7da43a5c6dac4b3f6ee5995f40b8287db73bd001f33",
+    "pelvic-bone-query.ts": "1537323c4fa16d2e327d6b37424f33ec7be9512317deeb7fcbb8050b73c35f5a",
+    "pelvic-cap-contact.ts": "e122a2e8a9c993127f88b5b0aa1062d4417e0a139f7302703d5f024e5eada55c",
+    "pelvic-constraint-system.ts": "70874bcd2f04e6066c8636d0569d796caff41cdbe98927e08a783ea8ca58b07e",
+    "pelvic-contact-solver.ts": "f11ebfad9ae0ce3859535714be1a833ceecccb61d8c8beb520279437b6139075",
+    "pelvic-contact-surface.ts": "02baa62eee37906b8f7ffd21ed6e972bb4264800adc8fde45c889808146b0b7a",
+    "pelvic-coupled-solve.ts": "91bbf9e13e8cd4ca69a7087a56d385326b935ae872312997fe75ad76cb0681ff",
+    "pelvic-display-adjust.ts": "4859c09c45fcf74366e59e365d67d086ec5ac0a398556a90b5c57f20da69ec78",
+    "pelvic-display-contact.ts": "d61d2a69be28a1cc1ed45f158716815478f019b2795224c42b842c18f41e940f",
+    "pelvic-display-surface.ts": "bfa97a5fcfc629d94487c520da61cfd4f0ada59e29eb87b730cf1eee384d2e24",
+    "pelvic-distance-route.ts": "9ac0d8e54b37051a4a1151ed639d2c9ba3b8e335baf64e2bf0272d825327a72e",
+    "pelvic-elastic-energy.ts": "3f9142f020c28c24bdb45c9c284f72391ad5ae758e300a8b8587cb1593e86533",
+    "pelvic-elastic-system.ts": "cea7a4c7142509562c5eb7b8b3da2639c72d27da0a4c0d98c491915cb71962f0",
+    "pelvic-embedded-contact.ts": "21fdef5873536bfda82e936367e0469c8de480029e28dae03088c71984cd99d1",
+    "pelvic-entry-plane.ts": "865e13f8c81bdafa591015d174aa87cfa075b9b98c6748a25ee4736e9f70c8a6",
+    "pelvic-extended-molds.ts": "d8ed7f6e7e55c32a8fa02f7de9df2b03348c22e8375aa762747ed7f8c43b9ae1",
+    "pelvic-gradient-mold.ts": "2bf153271ff068a627d11b1ca265d4ab2aa5f579b8d7fa4d8af57246b566a4ab",
+    "pelvic-i18n.ts": "8e1845c11b6adae4d3cc0c2a90b695459b00882ca29dd8f73d23b37a938ceb85",
+    "pelvic-insertion.ts": "c1f916ae5245977667cef5b2103843d7c680a10a7c457a5727421d10d67d7c7f",
+    "pelvic-kinematic-constraints.ts": "932c638e013de45e42adc0935e97b453ef8221b27cc4af697deaa4e8f39b7c50",
+    "pelvic-length-animation.ts": "008b9b457d11d1e9d5805ce0810773e901ad303be6888606722c61205cf7d33c",
+    "pelvic-material-contact.ts": "dce3a32d9fa8c913f023edbb1eabc30b680317254fd130397ccac863462c429c",
+    "pelvic-mesh-normals.ts": "04161cc8d766df8031729e5b94b81859120f2cef890d45726ad9b40ea80cd1f1",
+    "pelvic-mold-catalog.ts": "d1924f0180f7bd7e5b49e90d0f7d6cc99aa2c47a6ab2cac4d0b8ad9b7a7c18df",
+    "pelvic-mold-mesh.ts": "66be8ebc1e62ab051c8583633cb917c16abc26e606e1b4139e999745aec65fc5",
+    "pelvic-mold.ts": "332e1c2f0dd1174d0102385e962bcd0dfa34a4cca7b2ae44695223a687a64b1e",
+    "pelvic-organ-body.ts": "665ad9853cc90b8abf1d2618caabe80d72e5c04e9c40f4f0525a3e65ed2ff5bb",
+    "pelvic-organ-motion.ts": "abeec04ddad961a5c251261b8f531f7847eeba01da2c01fedf06d9fe13ad815c",
+    "pelvic-playback.ts": "af2c62abae699c60a6bb4ba5c048a81761077eaf69a322711ca5ff46b27ee104",
+    "pelvic-quadratic-solve.ts": "434a9776f36026606d7b010613b72c53727a30e458a868253154529268d85b17",
+    "pelvic-reciprocation.ts": "95eac0461968aab96595f5e98672fdc0ba1b4dfedf46381949a57cdcdc737695",
+    "pelvic-reference.ts": "3a432f8708c783ed00335ce916a00b2a015308b8df34f8d55452827971d11628",
+    "pelvic-regional-support.ts": "32b0a8037e0e468551c00a4db54a93f8703f7d49806b6261b976a01c577982f8",
+    "pelvic-rigid-mold.ts": "e0209c36b169020b900d66c756f3474cd36fe05f96705f4f468af874503e95ea",
+    "pelvic-rod-contact.ts": "1f38a47236c8c3bc7710b35d61001f8214cfbab60d16cca2ca138f2457c45749",
+    "pelvic-rod-query.ts": "d77a1eccc60609df595f6c8d74c00a3fcfbc9cf31827571bd743989e1503797f",
+    "pelvic-route.ts": "a6978b78e3a61dea388a229a321548734282b0d48b959728a7dd4385d45836aa",
+    "pelvic-simulation.ts": "e79c4c92928a77677b30549787ac030296d3c9a19a00b964d37e785989dacdb5",
+    "pelvic-simulation.worker.ts": "852f8263f6ae77ce9d1a31e4a1a6f86ee5ca5474c6c19747cdaf261e27b04311",
+    "pelvic-solver.ts": "4cbc6e1a4787147a10b5b9f8c18fc45f4ebd3f0487475cd4fe98e487b6f58e1a",
+    "pelvic-stationary-buffers.ts": "4725461a824e6539183f4e6099bef8bcb0697dd44b7663a81e98ab11e460b065",
+    "pelvic-textured-mold.ts": "a5c35fdd72076e6b32295a01ad1c290e1f477e9fa2aa27998de7857a3117888d",
+    "pelvic-timeline-file.ts": "0823aad255aa3404b1dd1c231caeb35169f0a06b340db88206f030b435dfd1da",
+    "pelvic-tissue-response.ts": "4f06a32e6e90902ba6aa724accc9d70084d273771c255a438b0fe2ea138b373b",
+    "pelvic-view-posture.ts": "339f3c484541ba89506d31162c98232e2e3724eb11ca614d3901f7b0889b8b5f",
+    "pelvic-viewport.ts": "2408459c5efcc8d37932bdf153e91d6a7efe9e9d846f9c558158503163c0ce2d",
+    "pelvic-wall-contact.ts": "fb0a19b4c6e0e927bca0e9d4b60198ed9cb2dea36666d36bd10c47b8e2d97330",
+    "pelvic-wall-geometry.ts": "d2efcf0ba73e93a240f2f105f3c61b455451080a964d595097986eb3f8c112c9",
+    "pelvic-wall-response.ts": "8e1033f1f23ed0fc95fcf24b168aebc3d42a5a6ad5314234281a493492fbf992",
+    "pelvic-wasm-experiment.ts": "c3939d92def8049e185f1e62ff78d351dc59d0c265c83072c2152629a1af3af8",
+    "pelvic-wasm-rod.ts": "84e8a6af346fc21fceb27fffd3e83877f71b1a4f65013506527fe46728316511",
+    "pelvic-wasm-runtime.ts": "ca40d1796f067da80c8f7ab4a5a7f7af02d25afc1cae9cc6f4626ca43f683b86",
+    "pelvic-wasm-surface-query.ts": "6dd1a3bbf05b53d7a8da7d943820f3fe785233fcc8440216fb764be0e5fac57b",
+    "pelvic-wasm-tissue.ts": "a0f83e25fd2bce57aac615ed669d1f16e2097bea0fb6f8ab1eb32db2b4bc4dab",
+    "pelvic-xray-material.ts": "08a4fb02cd7f5777ca1258eb5a4d06b93c137827d5e002ae542bcff4cfadf094",
+    "uterine-contact-anatomy.ts": "a871d9a04e42cd023b789cbb8ccaec73e6dad2f0bcda1644639cf0e7dc5cdeb8"
+  },
+  "frames": [
+    {
+      "index": 0,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 56.824499999999944,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 1,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 34.27350000000001,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 2,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 31.802599999999984,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 3,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 30.56139999999982,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 4,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 22.266200000000026,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 5,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 16.678600000000188,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 6,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 23.297900000000027,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 7,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 23.317099999999982,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 8,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 23.62740000000008,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 9,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 18.54230000000007,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 10,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 17.69640000000004,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 11,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 18.616400000000112,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 12,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 20.653099999999995,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 13,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 26.619000000000142,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 14,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 20.578700000000026,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 15,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 19.2186999999999,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 16,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 20.662900000000036,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 17,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 16.693899999999985,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 18,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 26.47810000000004,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 19,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 22.52710000000002,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 20,
+      "requested": -0.018,
+      "advance": -0.018,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 28.383799999999837,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 21,
+      "requested": -0.017975474489795917,
+      "advance": -0.017975474489795917,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 18.82249999999999,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 22,
+      "requested": -0.017902367346938775,
+      "advance": -0.017902367346938775,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 18.007299999999987,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 23,
+      "requested": -0.01778138265306122,
+      "advance": -0.01778138265306122,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 23.917899999999918,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 24,
+      "requested": -0.017613224489795916,
+      "advance": -0.017613224489795916,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 23.631599999999935,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 25,
+      "requested": -0.017398596938775508,
+      "advance": -0.017398596938775508,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 22.933099999999968,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 26,
+      "requested": -0.017138204081632653,
+      "advance": -0.017138204081632653,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 17.917799999999943,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 27,
+      "requested": -0.016832749999999997,
+      "advance": -0.016832749999999997,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 18.7646000000002,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 28,
+      "requested": -0.016482938775510204,
+      "advance": -0.016482938775510204,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 17.494899999999916,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 29,
+      "requested": -0.01608947448979592,
+      "advance": -0.01608947448979592,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 16.892000000000053,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 30,
+      "requested": -0.015653061224489794,
+      "advance": -0.015653061224489794,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 17.087099999999964,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 31,
+      "requested": -0.015174403061224489,
+      "advance": -0.015174403061224489,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 17.713500000000067,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 32,
+      "requested": -0.01465420408163265,
+      "advance": -0.01465420408163265,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 23.724699999999984,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 33,
+      "requested": -0.014093168367346937,
+      "advance": -0.014093168367346937,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 25.080299999999852,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 34,
+      "requested": -0.013491999999999997,
+      "advance": -0.013491999999999997,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 24.454799999999977,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 35,
+      "requested": -0.012851403061224488,
+      "advance": -0.012851403061224488,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 28.80100000000016,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 36,
+      "requested": -0.01217208163265306,
+      "advance": -0.01217208163265306,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 24.414999999999964,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 37,
+      "requested": -0.011454739795918364,
+      "advance": -0.011454739795918364,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 20.172300000000178,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 38,
+      "requested": -0.01070008163265306,
+      "advance": -0.01070008163265306,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 21.848600000000033,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 39,
+      "requested": -0.009908811224489795,
+      "advance": -0.009908811224489795,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 25.26369999999997,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 40,
+      "requested": -0.009081632653061224,
+      "advance": -0.009081632653061224,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 15.415900000000192,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 41,
+      "requested": -0.008219249999999999,
+      "advance": -0.008219249999999999,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 24.45679999999993,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 42,
+      "requested": -0.007322367346938774,
+      "advance": -0.007322367346938774,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 16.621000000000095,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 43,
+      "requested": -0.0063916887755102025,
+      "advance": -0.0063916887755102025,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 15.925600000000031,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 44,
+      "requested": -0.005427918367346938,
+      "advance": -0.005427918367346938,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 15.349099999999908,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 45,
+      "requested": -0.004431760204081632,
+      "advance": -0.004431760204081632,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 17.631199999999808,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 46,
+      "requested": -0.0034039183673469364,
+      "advance": -0.0034039183673469364,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 17.697700000000168,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 47,
+      "requested": -0.0023450969387755066,
+      "advance": -0.0023450969387755066,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 18.990499999999884,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 48,
+      "requested": -0.0012559999999999932,
+      "advance": -0.0012559999999999932,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 0,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 29.67560000000003,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 49,
+      "requested": -0.0001373316326530559,
+      "advance": -0.0001373316326530559,
+      "inside": 0,
+      "residual": 0,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0,
+      "boneClearance": 0.002928526345901973,
+      "limit": null,
+      "milliseconds": 26.58770000000004,
+      "volume": 1,
+      "equilibrium": {
+        "trace": []
+      }
+    },
+    {
+      "index": 50,
+      "requested": 0.0010102040816326562,
+      "advance": 0.0010102040816326562,
+      "inside": 0.0010102040816327008,
+      "residual": 3.922324791350018e-11,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0.00014682860318471214,
+      "boneClearance": 0.0029284300966980364,
+      "limit": null,
+      "milliseconds": 1563.6515000000004,
+      "volume": 0.9999998465066394,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 4,
+        "maximum": 3.3773209975246303e-7,
+        "residual": 3.72190257753131e-10,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 0.0012161817852714503,
+            "rows": 138,
+            "primal": 6.831998056481756e-10,
+            "dual": 3.289287169934337e-11,
+            "linearConverged": true,
+            "cg": 488,
+            "innerIterations": 17,
+            "energy": 1.5436790634732969e-30
+          },
+          {
+            "iteration": 1,
+            "maximum": 0.0002119940720598411,
+            "rows": 136,
+            "primal": 7.21803921483171e-10,
+            "dual": 4.8818434739835094e-12,
+            "linearConverged": true,
+            "cg": 868,
+            "innerIterations": 16,
+            "energy": 9.604743122625047e-11
+          },
+          {
+            "iteration": 2,
+            "maximum": 0.000004731947906511724,
+            "rows": 132,
+            "primal": 6.388857633983597e-10,
+            "dual": 1.3268998759364199e-14,
+            "linearConverged": true,
+            "cg": 1583,
+            "innerIterations": 16,
+            "energy": 1.4109911788772807e-10
+          },
+          {
+            "iteration": 3,
+            "maximum": 3.3773209975246303e-7,
+            "rows": 132,
+            "primal": 6.444787722804724e-10,
+            "dual": 6.02413979700884e-16,
+            "linearConverged": true,
+            "cg": 1796,
+            "innerIterations": 16,
+            "energy": 1.4105594489137705e-10
+          }
+        ]
+      }
+    },
+    {
+      "index": 51,
+      "requested": 0.00218590306122449,
+      "advance": 0.00218590306122449,
+      "inside": 0.002185903061224491,
+      "residual": 7.072885411033014e-10,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0.01876816704564499,
+      "boneClearance": 0.002930481045242153,
+      "limit": null,
+      "milliseconds": 5176.5088000000005,
+      "volume": 0.9999837686637789,
+      "equilibrium": {
+        "converged": true,
+        "iterations": 5,
+        "maximum": 2.779418170461979e-7,
+        "residual": 7.072885411033014e-10,
+        "trace": [
+          {
+            "iteration": 1,
+            "maximum": 0.000049030840966695034,
+            "rows": 136,
+            "primal": 7.261707359027116e-10,
+            "dual": 1.175588883054095e-12,
+            "linearConverged": true,
+            "cg": 1228,
+            "innerIterations": 19,
+            "energy": 2.4754599720607655e-9
+          },
+          {
+            "iteration": 2,
+            "maximum": 0.000004229558239782115,
+            "rows": 136,
+            "primal": 9.863810626967422e-10,
+            "dual": 1.1424622614905578e-14,
+            "linearConverged": true,
+            "cg": 1522,
+            "innerIterations": 18,
+            "energy": 2.4706677043468083e-9
+          },
+          {
+            "iteration": 3,
+            "maximum": 0.0000010681326286320767,
+            "rows": 136,
+            "primal": 7.085503029095682e-10,
+            "dual": 3.306163257383671e-15,
+            "linearConverged": true,
+            "cg": 1692,
+            "innerIterations": 19,
+            "energy": 2.4706529623120665e-9
+          },
+          {
+            "iteration": 4,
+            "maximum": 2.779418170461979e-7,
+            "rows": 136,
+            "primal": 6.585969742551665e-10,
+            "dual": 7.926094586218886e-16,
+            "linearConverged": true,
+            "cg": 1786,
+            "innerIterations": 19,
+            "energy": 2.470652483157011e-9
+          }
+        ]
+      }
+    },
+    {
+      "index": 52,
+      "requested": 0.003389061224489797,
+      "advance": 0.00218590306122449,
+      "inside": 0.002185903061224491,
+      "residual": 8.641484619889561e-10,
+      "rodResidual": 1.3211653993039363e-14,
+      "strain": 0.01551308957469777,
+      "boneClearance": 0.002943974985945136,
+      "limit": "solver",
+      "milliseconds": 48942.453,
+      "volume": 0.9999532500360999,
+      "rejected": {
+        "depth": 0.002586955782312926,
+        "result": {
+          "converged": false,
+          "iterations": 80,
+          "maximum": 2.6723067139757205e-10,
+          "residual": 6.254849121284378e-10
+        },
+        "residual": 6.254849121284378e-10,
+        "strain": 0.025653062439912982,
+        "bone": 0.0029348196493912304
+      },
+      "equilibrium": {
+        "converged": true,
+        "iterations": 3,
+        "maximum": 4.846320465616566e-7,
+        "residual": 8.641484619889561e-10,
+        "trace": [
+          {
+            "iteration": 0,
+            "maximum": 0.00003219872978497153,
+            "rows": 136,
+            "primal": 6.221033634257001e-10,
+            "dual": 2.669973015821241e-13,
+            "linearConverged": true,
+            "cg": 1982,
+            "innerIterations": 20,
+            "energy": 2.4640868273185498e-9
+          },
+          {
+            "iteration": 1,
+            "maximum": 0.0000029636961268448457,
+            "rows": 136,
+            "primal": 8.656215702156095e-10,
+            "dual": 7.977040330695862e-14,
+            "linearConverged": true,
+            "cg": 1440,
+            "innerIterations": 18,
+            "energy": 2.4632854028772934e-9
+          },
+          {
+            "iteration": 2,
+            "maximum": 4.846320465616566e-7,
+            "rows": 136,
+            "primal": 9.59900199000097e-10,
+            "dual": 2.7904342494480485e-15,
+            "linearConverged": true,
+            "cg": 1717,
+            "innerIterations": 18,
+            "energy": 2.4632625150641075e-9
+          }
+        ]
+      }
+    }
+  ],
+  "elapsed": 1.1041666666666639,
+  "seconds": 57.2689381,
+  "complete": false
+}

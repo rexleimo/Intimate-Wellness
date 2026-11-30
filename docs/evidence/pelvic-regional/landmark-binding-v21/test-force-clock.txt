@@ -1,0 +1,12 @@
+(node:16908) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic elastic constraint forces agree with the implicit spring reaction at both time steps (1.6068ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 553.7222
+PROCESS_EXIT_CODE=0

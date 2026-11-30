@@ -1,0 +1,1665 @@
+{
+  "tag": "baseline",
+  "size": "M",
+  "ms": 518630.4006,
+  "inside": 0,
+  "wallMoved": false,
+  "log": [
+    {
+      "i": 0,
+      "advance": -0.018,
+      "inside": 0,
+      "limit": null,
+      "residual": 0,
+      "strain": 0,
+      "ms": 54.80880000000002,
+      "trial": {
+        "command": -0.018,
+        "next": -0.018,
+        "residual": 0,
+        "rodResidual": 0,
+        "strainRatio": 0,
+        "apicalStrainRatio": 0,
+        "volume": 1,
+        "parts": {
+          "residual": 0,
+          "normalForce": 0,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": -1,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209164946719858
+          },
+          {
+            "index": 123,
+            "a": 249,
+            "b": 250,
+            "excess": -0.00420916494671986
+          },
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209164946719868
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 20,
+      "advance": -0.018,
+      "inside": 0,
+      "limit": null,
+      "residual": 0,
+      "strain": 0,
+      "ms": 406.8437000000001,
+      "trial": {
+        "command": -0.018,
+        "next": -0.018,
+        "residual": 0,
+        "rodResidual": 0,
+        "strainRatio": 0,
+        "apicalStrainRatio": 0,
+        "volume": 1,
+        "parts": {
+          "residual": 0,
+          "normalForce": 0,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": -1,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209164946719858
+          },
+          {
+            "index": 123,
+            "a": 249,
+            "b": 250,
+            "excess": -0.00420916494671986
+          },
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209164946719868
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 40,
+      "advance": -0.0004956268221574349,
+      "inside": 0,
+      "limit": null,
+      "residual": 0,
+      "strain": 0,
+      "ms": 709.5109,
+      "trial": {
+        "command": -0.0010368036929057332,
+        "next": -0.0004956268221574349,
+        "residual": 0,
+        "rodResidual": 1.2656542480726785e-14,
+        "strainRatio": 0,
+        "apicalStrainRatio": 0,
+        "volume": 1,
+        "parts": {
+          "residual": 0,
+          "normalForce": 0,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": -1,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209164946719858
+          },
+          {
+            "index": 123,
+            "a": 249,
+            "b": 250,
+            "excess": -0.00420916494671986
+          },
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209164946719868
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 60,
+      "advance": 0.04464723032069971,
+      "inside": 0.04464722691721444,
+      "limit": null,
+      "residual": 0.000030258230291565352,
+      "strain": 0.46489492966426504,
+      "ms": 12397.973100000001,
+      "trial": {
+        "command": 0.043732933916423716,
+        "next": 0.04464723032069971,
+        "residual": 0.000030258230291565352,
+        "rodResidual": 1.4988010832439613e-14,
+        "strainRatio": 0.3874124413868876,
+        "apicalStrainRatio": 0.000021591056094486898,
+        "volume": 0.999677310016219,
+        "parts": {
+          "residual": 0.000030258230291565352,
+          "normalForce": 3.07102984382872,
+          "root": [
+            -0.00008829999591307967,
+            0.002514405764626936,
+            0.0007663113104661178
+          ],
+          "wallResidual": 0.000030258230291565352,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": 17,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209146998794126
+          },
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209157193819524
+          },
+          {
+            "index": 145,
+            "a": 243,
+            "b": 254,
+            "excess": -0.004209168572853668
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 73,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251601011044221,
+      "limit": "solver",
+      "residual": 0.00003480928317063734,
+      "strain": 1.1999999999978055,
+      "ms": 83743.8116,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08357442274052478,
+        "residual": 0.000675795152098591,
+        "rodResidual": 1.532107773982716e-14,
+        "strainRatio": 1.0075325229280945,
+        "apicalStrainRatio": 0.08146047773208709,
+        "volume": 0.9642879860113504,
+        "parts": {
+          "residual": 0.000675795152098591,
+          "normalForce": 19.29468223259611,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000675795152098591,
+          "capResidual": 0,
+          "embeddedResidual": 0.000005989085729738927,
+          "worstWall": 1018,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "solver",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.00004554195412270756
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 3.7990444123892075e-16
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": -3.2959746043559335e-17
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.08357442274052478,
+          "residual": 0.000675795152098591,
+          "rodResidual": 1.532107773982716e-14,
+          "strainRatio": 1.0075325229280945,
+          "apicalStrainRatio": 0.08146047773208709,
+          "volume": 0.9642879860113504,
+          "parts": {
+            "residual": 0.000675795152098591,
+            "normalForce": 19.29468223259611,
+            "root": [
+              0,
+              0,
+              0
+            ],
+            "wallResidual": 0.000675795152098591,
+            "capResidual": 0,
+            "embeddedResidual": 0.000005989085729738927,
+            "worstWall": 1018,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "solver",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.00004554195412270756
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": 3.7990444123892075e-16
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": -3.2959746043559335e-17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 74,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 130696.4545,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.00004095790926421806,
+        "rodResidual": 1.2656542480726785e-14,
+        "strainRatio": 1.0044623114668314,
+        "apicalStrainRatio": 0.0570224106318884,
+        "volume": 0.9668044336361402,
+        "parts": {
+          "residual": 0.00004095790926421806,
+          "normalForce": 15.5689054298846,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.00004095790926421806,
+          "capResidual": 0,
+          "embeddedResidual": 2.528977781357522e-8,
+          "worstWall": 1018,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.00002697932499876217
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": -1.5612511283791264e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": -0.00033806827409150683
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.08376640621963072,
+          "residual": 0.00004095790926421806,
+          "rodResidual": 1.2656542480726785e-14,
+          "strainRatio": 1.0044623114668314,
+          "apicalStrainRatio": 0.0570224106318884,
+          "volume": 0.9668044336361402,
+          "parts": {
+            "residual": 0.00004095790926421806,
+            "normalForce": 15.5689054298846,
+            "root": [
+              0,
+              0,
+              0
+            ],
+            "wallResidual": 0.00004095790926421806,
+            "capResidual": 0,
+            "embeddedResidual": 2.528977781357522e-8,
+            "worstWall": 1018,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "strain",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.00002697932499876217
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": -1.5612511283791264e-17
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": -0.00033806827409150683
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 75,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 182487.9485,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.000039550919084141434,
+        "rodResidual": 1.2989609388114332e-14,
+        "strainRatio": 1.003569606168204,
+        "apicalStrainRatio": 0.06715968884417722,
+        "volume": 0.9702585448771356,
+        "parts": {
+          "residual": 0.000039550919084141434,
+          "normalForce": 17.15293958049492,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000039550919084141434,
+          "capResidual": 0,
+          "embeddedResidual": 3.855215154197067e-7,
+          "worstWall": 939,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000021581990781078392
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 2.949029909160572e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 2.2551405187698492e-17
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.08376640621963072,
+          "residual": 0.000039550919084141434,
+          "rodResidual": 1.2989609388114332e-14,
+          "strainRatio": 1.003569606168204,
+          "apicalStrainRatio": 0.06715968884417722,
+          "volume": 0.9702585448771356,
+          "parts": {
+            "residual": 0.000039550919084141434,
+            "normalForce": 17.15293958049492,
+            "root": [
+              0,
+              0,
+              0
+            ],
+            "wallResidual": 0.000039550919084141434,
+            "capResidual": 0,
+            "embeddedResidual": 3.855215154197067e-7,
+            "worstWall": 939,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "strain",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.000021581990781078392
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": 2.949029909160572e-17
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": 2.2551405187698492e-17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 80,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 182564.25170000002,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.000039550919084141434,
+        "rodResidual": 1.2989609388114332e-14,
+        "strainRatio": 1.003569606168204,
+        "apicalStrainRatio": 0.06715968884417722,
+        "volume": 0.9702585448771356,
+        "parts": {
+          "residual": 0.000039550919084141434,
+          "normalForce": 17.15293958049492,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000039550919084141434,
+          "capResidual": 0,
+          "embeddedResidual": 3.855215154197067e-7,
+          "worstWall": 939,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000021581990781078392
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 2.949029909160572e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 2.2551405187698492e-17
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 100,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 182567.0557,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.000039550919084141434,
+        "rodResidual": 1.2989609388114332e-14,
+        "strainRatio": 1.003569606168204,
+        "apicalStrainRatio": 0.06715968884417722,
+        "volume": 0.9702585448771356,
+        "parts": {
+          "residual": 0.000039550919084141434,
+          "normalForce": 17.15293958049492,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000039550919084141434,
+          "capResidual": 0,
+          "embeddedResidual": 3.855215154197067e-7,
+          "worstWall": 939,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000021581990781078392
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 2.949029909160572e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 2.2551405187698492e-17
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 120,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 182569.63710000002,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.000039550919084141434,
+        "rodResidual": 1.2989609388114332e-14,
+        "strainRatio": 1.003569606168204,
+        "apicalStrainRatio": 0.06715968884417722,
+        "volume": 0.9702585448771356,
+        "parts": {
+          "residual": 0.000039550919084141434,
+          "normalForce": 17.15293958049492,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000039550919084141434,
+          "capResidual": 0,
+          "embeddedResidual": 3.855215154197067e-7,
+          "worstWall": 939,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000021581990781078392
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 2.949029909160572e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 2.2551405187698492e-17
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 140,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 182572.594,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.000039550919084141434,
+        "rodResidual": 1.2989609388114332e-14,
+        "strainRatio": 1.003569606168204,
+        "apicalStrainRatio": 0.06715968884417722,
+        "volume": 0.9702585448771356,
+        "parts": {
+          "residual": 0.000039550919084141434,
+          "normalForce": 17.15293958049492,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000039550919084141434,
+          "capResidual": 0,
+          "embeddedResidual": 3.855215154197067e-7,
+          "worstWall": 939,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000021581990781078392
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 2.949029909160572e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 2.2551405187698492e-17
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 160,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 182576.6552,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.000039550919084141434,
+        "rodResidual": 1.2989609388114332e-14,
+        "strainRatio": 1.003569606168204,
+        "apicalStrainRatio": 0.06715968884417722,
+        "volume": 0.9702585448771356,
+        "parts": {
+          "residual": 0.000039550919084141434,
+          "normalForce": 17.15293958049492,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000039550919084141434,
+          "capResidual": 0,
+          "embeddedResidual": 3.855215154197067e-7,
+          "worstWall": 939,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000021581990781078392
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 2.949029909160572e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 2.2551405187698492e-17
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 180,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 182580.45880000002,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08376640621963072,
+        "residual": 0.000039550919084141434,
+        "rodResidual": 1.2989609388114332e-14,
+        "strainRatio": 1.003569606168204,
+        "apicalStrainRatio": 0.06715968884417722,
+        "volume": 0.9702585448771356,
+        "parts": {
+          "residual": 0.000039550919084141434,
+          "normalForce": 17.15293958049492,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.000039550919084141434,
+          "capResidual": 0,
+          "embeddedResidual": 3.855215154197067e-7,
+          "worstWall": 939,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000021581990781078392
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 2.949029909160572e-17
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 2.2551405187698492e-17
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 191,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "solver",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 248379.18910000002,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.0824767357446427,
+        "residual": 0.000651025328227165,
+        "rodResidual": 1.2656542480726785e-14,
+        "strainRatio": 1.0096697821679879,
+        "apicalStrainRatio": 0.07123853635908137,
+        "volume": 0.9718887836920532,
+        "parts": {
+          "residual": 0.000651025328227165,
+          "normalForce": 18.07674609707179,
+          "root": [
+            0.004315214268328592,
+            0.0013454790134864376,
+            -0.004852606313944853
+          ],
+          "wallResidual": 0.000651025328227165,
+          "capResidual": 0,
+          "embeddedResidual": 3.9148263299322583e-7,
+          "worstWall": 1018,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "solver",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000058463914421670246
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 1.249000902703301e-16
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": -6.591949208711867e-17
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.0824767357446427,
+          "residual": 0.000651025328227165,
+          "rodResidual": 1.2656542480726785e-14,
+          "strainRatio": 1.0096697821679879,
+          "apicalStrainRatio": 0.07123853635908137,
+          "volume": 0.9718887836920532,
+          "parts": {
+            "residual": 0.000651025328227165,
+            "normalForce": 18.07674609707179,
+            "root": [
+              0.004315214268328592,
+              0.0013454790134864376,
+              -0.004852606313944853
+            ],
+            "wallResidual": 0.000651025328227165,
+            "capResidual": 0,
+            "embeddedResidual": 3.9148263299322583e-7,
+            "worstWall": 1018,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "solver",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.000058463914421670246
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": 1.249000902703301e-16
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": -6.591949208711867e-17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 192,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "solver",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 304246.62059999997,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08235986866967801,
+        "residual": 0.0007341744262287365,
+        "rodResidual": 1.3211653993039363e-14,
+        "strainRatio": 1.0071060393401032,
+        "apicalStrainRatio": 0.07148250344931976,
+        "volume": 0.9698538163594715,
+        "parts": {
+          "residual": 0.0007341744262287365,
+          "normalForce": 18.326027801258338,
+          "root": [
+            0.0018082901013316232,
+            0.0008587865339571955,
+            -0.004515473983561613
+          ],
+          "wallResidual": 0.0007341744262287365,
+          "capResidual": 0,
+          "embeddedResidual": 9.683561307659988e-7,
+          "worstWall": 1018,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "solver",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.00004296341620399491
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": -7.45931094670027e-17
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": -1.5265566588595902e-16
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.08235986866967801,
+          "residual": 0.0007341744262287365,
+          "rodResidual": 1.3211653993039363e-14,
+          "strainRatio": 1.0071060393401032,
+          "apicalStrainRatio": 0.07148250344931976,
+          "volume": 0.9698538163594715,
+          "parts": {
+            "residual": 0.0007341744262287365,
+            "normalForce": 18.326027801258338,
+            "root": [
+              0.0018082901013316232,
+              0.0008587865339571955,
+              -0.004515473983561613
+            ],
+            "wallResidual": 0.0007341744262287365,
+            "capResidual": 0,
+            "embeddedResidual": 9.683561307659988e-7,
+            "worstWall": 1018,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "solver",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.00004296341620399491
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": -7.45931094670027e-17
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": -1.5265566588595902e-16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 193,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "solver",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 360877.0131,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08216902151973568,
+        "residual": 0.000773802553188702,
+        "rodResidual": 1.5987211554602254e-14,
+        "strainRatio": 1.0072631348798164,
+        "apicalStrainRatio": 0.06932345999020077,
+        "volume": 0.9696061187274873,
+        "parts": {
+          "residual": 0.000773802553188702,
+          "normalForce": 18.066165279984595,
+          "root": [
+            0.004796667076099496,
+            0.0006850339818163891,
+            -0.0025696389404201085
+          ],
+          "wallResidual": 0.000773802553188702,
+          "capResidual": 0,
+          "embeddedResidual": 6.48071837409947e-8,
+          "worstWall": 1018,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "solver",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.00004391322252108795
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 1.5439038936193583e-16
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": -1.2836953722228372e-16
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.08216902151973568,
+          "residual": 0.000773802553188702,
+          "rodResidual": 1.5987211554602254e-14,
+          "strainRatio": 1.0072631348798164,
+          "apicalStrainRatio": 0.06932345999020077,
+          "volume": 0.9696061187274873,
+          "parts": {
+            "residual": 0.000773802553188702,
+            "normalForce": 18.066165279984595,
+            "root": [
+              0.004796667076099496,
+              0.0006850339818163891,
+              -0.0025696389404201085
+            ],
+            "wallResidual": 0.000773802553188702,
+            "capResidual": 0,
+            "embeddedResidual": 6.48071837409947e-8,
+            "worstWall": 1018,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "solver",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.00004391322252108795
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": 1.5439038936193583e-16
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": -1.2836953722228372e-16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 194,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 411918.7753,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08190741081981472,
+        "residual": 0.00003683590230642059,
+        "rodResidual": 1.2656542480726785e-14,
+        "strainRatio": 1.0016255542581753,
+        "apicalStrainRatio": 0.07683519195626302,
+        "volume": 0.9664300776336093,
+        "parts": {
+          "residual": 0.00003683590230642059,
+          "normalForce": 18.221332933328732,
+          "root": [
+            0.0041217266776610055,
+            0.0005377282134665115,
+            -0.0009400139950050863
+          ],
+          "wallResidual": 0.00003683590230642059,
+          "capResidual": 0,
+          "embeddedResidual": 2.3366866713780965e-7,
+          "worstWall": 1019,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000009828170218923946
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": 1.6653345369377348e-16
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 1.474514954580286e-16
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.08190741081981472,
+          "residual": 0.00003683590230642059,
+          "rodResidual": 1.2656542480726785e-14,
+          "strainRatio": 1.0016255542581753,
+          "apicalStrainRatio": 0.07683519195626302,
+          "volume": 0.9664300776336093,
+          "parts": {
+            "residual": 0.00003683590230642059,
+            "normalForce": 18.221332933328732,
+            "root": [
+              0.0041217266776610055,
+              0.0005377282134665115,
+              -0.0009400139950050863
+            ],
+            "wallResidual": 0.00003683590230642059,
+            "capResidual": 0,
+            "embeddedResidual": 2.3366866713780965e-7,
+            "worstWall": 1019,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "strain",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.000009828170218923946
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": 1.6653345369377348e-16
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": 1.474514954580286e-16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 195,
+      "advance": 0.08251640621963072,
+      "inside": 0.08251612920981315,
+      "limit": "strain",
+      "residual": 0.00003700136633017024,
+      "strain": 1.1999999999978161,
+      "ms": 456773.93529999995,
+      "trial": {
+        "command": 0.08251640621963072,
+        "next": 0.08157825309491416,
+        "residual": 0.00004938550414078629,
+        "rodResidual": 1.7763568394002505e-14,
+        "strainRatio": 1.0031461800276058,
+        "apicalStrainRatio": 0.07874030134179644,
+        "volume": 0.9536466565490401,
+        "parts": {
+          "residual": 0.00004938550414078629,
+          "normalForce": 16.06876680520856,
+          "root": [
+            -0.0006638518858373662,
+            0.00005663274882920852,
+            -0.0004317980060928653
+          ],
+          "wallResidual": 0.00004938550414078629,
+          "capResidual": 0,
+          "embeddedResidual": 9.662519904682365e-7,
+          "worstWall": 1089,
+          "worstRod": -1
+        },
+        "mechanicalLimit": "strain",
+        "worstLimit": [
+          {
+            "index": 771,
+            "a": 153,
+            "b": 165,
+            "excess": 0.000019021938319391946
+          },
+          {
+            "index": 823,
+            "a": 166,
+            "b": 178,
+            "excess": 1.214306433183765e-17
+          },
+          {
+            "index": 819,
+            "a": 165,
+            "b": 177,
+            "excess": -1.1102230246251565e-16
+          }
+        ]
+      },
+      "failures": [
+        {
+          "command": 0.08251640621963072,
+          "next": 0.08157825309491416,
+          "residual": 0.00004938550414078629,
+          "rodResidual": 1.7763568394002505e-14,
+          "strainRatio": 1.0031461800276058,
+          "apicalStrainRatio": 0.07874030134179644,
+          "volume": 0.9536466565490401,
+          "parts": {
+            "residual": 0.00004938550414078629,
+            "normalForce": 16.06876680520856,
+            "root": [
+              -0.0006638518858373662,
+              0.00005663274882920852,
+              -0.0004317980060928653
+            ],
+            "wallResidual": 0.00004938550414078629,
+            "capResidual": 0,
+            "embeddedResidual": 9.662519904682365e-7,
+            "worstWall": 1089,
+            "worstRod": -1
+          },
+          "mechanicalLimit": "strain",
+          "worstLimit": [
+            {
+              "index": 771,
+              "a": 153,
+              "b": 165,
+              "excess": 0.000019021938319391946
+            },
+            {
+              "index": 823,
+              "a": 166,
+              "b": 178,
+              "excess": 1.214306433183765e-17
+            },
+            {
+              "index": 819,
+              "a": 165,
+              "b": 177,
+              "excess": -1.1102230246251565e-16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 200,
+      "advance": 0.07206269997278912,
+      "inside": 0.0720618844646404,
+      "limit": null,
+      "residual": 0.00004976975010433787,
+      "strain": 0.5155944495261795,
+      "ms": 485347.2598,
+      "trial": {
+        "command": 0.0726813449476022,
+        "next": 0.07206269997278912,
+        "residual": 0.00004976975010433787,
+        "rodResidual": 1.2656542480726785e-14,
+        "strainRatio": 0.4296620412718163,
+        "apicalStrainRatio": 0.029042055188161314,
+        "volume": 0.9720371202821287,
+        "parts": {
+          "residual": 0.00004976975010433787,
+          "normalForce": 6.384476642333706,
+          "root": [
+            -0.0017376278073000786,
+            -0.02124287659948556,
+            -0.0013638366683378655
+          ],
+          "wallResidual": 0.0000388476605216858,
+          "capResidual": 0.00004976975010433787,
+          "embeddedResidual": 0,
+          "worstWall": 1079,
+          "worstRod": 401
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 152,
+            "a": 6,
+            "b": 7,
+            "excess": -0.00404720345791988
+          },
+          {
+            "index": 147,
+            "a": 1,
+            "b": 2,
+            "excess": -0.004084778355287113
+          },
+          {
+            "index": 153,
+            "a": 7,
+            "b": 8,
+            "excess": -0.00410525081275704
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 220,
+      "advance": 0.01738177498931001,
+      "inside": 0.017381774986848113,
+      "limit": null,
+      "residual": 0.00001490252172516894,
+      "strain": 0.10599627683815838,
+      "ms": 515541.4144,
+      "trial": {
+        "command": 0.018354237714016203,
+        "next": 0.01738177498931001,
+        "residual": 0.00001490252172516894,
+        "rodResidual": 1.2656542480726785e-14,
+        "strainRatio": 0.08833023069846532,
+        "apicalStrainRatio": 0.00000658230770445023,
+        "volume": 0.9997301040833606,
+        "parts": {
+          "residual": 0.00001490252172516894,
+          "normalForce": 0.28773105511036334,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.00001490252172516894,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": 17,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 145,
+            "a": 243,
+            "b": 254,
+            "excess": -0.0042091571270149375
+          },
+          {
+            "index": 123,
+            "a": 249,
+            "b": 250,
+            "excess": -0.00420916072043292
+          },
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209175616709327
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 240,
+      "advance": -0.018,
+      "inside": 0,
+      "limit": null,
+      "residual": 0,
+      "strain": 2.967065817482961e-7,
+      "ms": 517679.0158,
+      "trial": {
+        "command": -0.017960329525011982,
+        "next": -0.018,
+        "residual": 0,
+        "rodResidual": 0,
+        "strainRatio": 2.472554847902468e-7,
+        "apicalStrainRatio": 4.4161008183607464e-8,
+        "volume": 0.999999755865722,
+        "parts": {
+          "residual": 0,
+          "normalForce": 0,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": -1,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209164831843163
+          },
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209164861318872
+          },
+          {
+            "index": 145,
+            "a": 243,
+            "b": 254,
+            "excess": -0.004209165032780025
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 260,
+      "advance": -0.018,
+      "inside": 0,
+      "limit": null,
+      "residual": 0,
+      "strain": 1.9479238222430695e-9,
+      "ms": 518217.7686,
+      "trial": {
+        "command": -0.018,
+        "next": -0.018,
+        "residual": 0,
+        "rodResidual": 0,
+        "strainRatio": 1.6232698518692246e-9,
+        "apicalStrainRatio": 4.898174458626652e-10,
+        "volume": 0.9999999956274672,
+        "parts": {
+          "residual": 0,
+          "normalForce": 0,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": -1,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 123,
+            "a": 249,
+            "b": 250,
+            "excess": -0.0042091649465839315
+          },
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209164946616634
+          },
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209164946681235
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 280,
+      "advance": -0.018,
+      "inside": 0,
+      "limit": null,
+      "residual": 0,
+      "strain": 1.9479238222430695e-9,
+      "ms": 518438.2007,
+      "trial": {
+        "command": -0.018,
+        "next": -0.018,
+        "residual": 0,
+        "rodResidual": 0,
+        "strainRatio": 1.6232698518692246e-9,
+        "apicalStrainRatio": 4.898174458626652e-10,
+        "volume": 0.9999999956274672,
+        "parts": {
+          "residual": 0,
+          "normalForce": 0,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": -1,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 123,
+            "a": 249,
+            "b": 250,
+            "excess": -0.0042091649465839315
+          },
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209164946616634
+          },
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209164946681235
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "i": 300,
+      "advance": -0.018,
+      "inside": 0,
+      "limit": null,
+      "residual": 0,
+      "strain": 1.9479238222430695e-9,
+      "ms": 518629.80789999996,
+      "trial": {
+        "command": -0.018,
+        "next": -0.018,
+        "residual": 0,
+        "rodResidual": 0,
+        "strainRatio": 1.6232698518692246e-9,
+        "apicalStrainRatio": 4.898174458626652e-10,
+        "volume": 0.9999999956274672,
+        "parts": {
+          "residual": 0,
+          "normalForce": 0,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0,
+          "capResidual": 0,
+          "embeddedResidual": 0,
+          "worstWall": -1,
+          "worstRod": -1
+        },
+        "mechanicalLimit": null,
+        "worstLimit": [
+          {
+            "index": 123,
+            "a": 249,
+            "b": 250,
+            "excess": -0.0042091649465839315
+          },
+          {
+            "index": 118,
+            "a": 248,
+            "b": 249,
+            "excess": -0.004209164946616634
+          },
+          {
+            "index": 93,
+            "a": 243,
+            "b": 244,
+            "excess": -0.004209164946681235
+          }
+        ]
+      },
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node : (node:3712) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+所在位置 行:1 字符: 1
++ node --experimental-transform-types docs/evidence/pelvic-regional/who ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:3712) Exp...nge at any time:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"index":0,"requested":-0.018,"advance":-0.018,"inside":0,"residual":0,"strain":0,"limit":null,"blocked":false,"bulge":0,"vaultLoad":0,"seconds":0.07247770000000014,"wallGap":null,"cervixGap":null,"uterusGap":null}
+{"index":20,"requested":-0.00799999999999999,"advance":-0.00799999999999999,"inside":0,"residual":0,"strain":0,"limit":null,"blocked":false,"bulge":0,"vaultLoad":0,"seconds":1.1317661,"wallGap":null,"cervixGap":null,"uterusGap":null}
+{"index":40,"requested":0.002000000000000014,"advance":0.002000000000000014,"inside":0.0020000000000000248,"residual":0.0000010576569407349384,"strain":0.023263164885480414,"limit":null,"blocked":false,"bulge":3.05521353993754e-7,"vaultLoad":0,"seconds":2.7700738,"wallGap":-0.0000010109536667931782,"cervixGap":null,"uterusGap":null}
+{"index":60,"requested":0.012000000000000021,"advance":0.012000000000000021,"inside":0.012000000000000031,"residual":0.00004820383459746419,"strain":0.3565164244680714,"limit":null,"blocked":false,"bulge":0.000019643355699372478,"vaultLoad":0,"seconds":17.6885573,"wallGap":-0.00004831388229133496,"cervixGap":null,"uterusGap":null}
+{"index":80,"requested":0.02200000000000003,"advance":0.02200000000000003,"inside":0.022000000000000044,"residual":0.000025875485738983614,"strain":0.7777049410733456,"limit":null,"blocked":false,"bulge":0.000014890526472299825,"vaultLoad":0,"seconds":57.286246399999996,"wallGap":-0.000026054204749541288,"cervixGap":null,"uterusGap":null}
+{"index":100,"requested":0.032000000000000035,"advance":0.032000000000000035,"inside":0.03200000000000005,"residual":1.1275702593849246e-16,"strain":0.9861155773274972,"limit":null,"blocked":false,"bulge":0.00003124954309896566,"vaultLoad":0,"seconds":112.1069851,"wallGap":-9.108169371496722e-8,"cervixGap":null,"uterusGap":null}
+{"index":120,"requested":0.042000000000000044,"advance":0.042000000000000044,"inside":0.04200000000000006,"residual":1.2836953722228372e-16,"strain":1.0825815115050172,"limit":null,"blocked":false,"bulge":0.00006489270163001493,"vaultLoad":0,"seconds":186.36404549999997,"wallGap":-6.657862351017174e-8,"cervixGap":null,"uterusGap":null}
+{"index":140,"requested":0.05200000000000005,"advance":0.05200000000000005,"inside":0.052000000000000046,"residual":0.0000045579980907720086,"strain":1.1790125697915754,"limit":null,"blocked":false,"bulge":0.00012152430281275883,"vaultLoad":0,"seconds":270.5513153,"wallGap":-0.000004579998928402884,"cervixGap":null,"uterusGap":null}

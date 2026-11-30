@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "Preparation performance and numerical equivalence only; pelvic physical acceptance remains rejected",
+  "comparisons": [
+    {
+      "family": "original",
+      "beforeMs": 15419.8768,
+      "afterMs": 6859.914199999999,
+      "speedup": 2.2478235660731736,
+      "allFrameBuffersIdentical": true,
+      "allMetricsIdentical": true,
+      "hash": "72f71f10eca9f76b3b0e63707759613d3e7d18bc962bf1e4e7c02191523d3ca1",
+      "maxAdvance": 0.004175123420796893
+    },
+    {
+      "family": "clear",
+      "beforeMs": 2764.6889,
+      "afterMs": 1705.7024999999999,
+      "speedup": 1.62085058795423,
+      "allFrameBuffersIdentical": true,
+      "allMetricsIdentical": true,
+      "hash": "ba1472249cc5c30d3a81ba960b8d26fffbfaeccfe094d50c03ecda689b56f09a",
+      "maxAdvance": 0.00218590306122449
+    }
+  ],
+  "browser": {
+    "status": "PASS",
+    "firstReadyMs": 12452.99999997951,
+    "clearReadyMs": 1952.999999979511,
+    "cachedReturnMs": 234.99999986961484,
+    "progressText": "Preparing the full animation\u2026 5%\n\nOnce ready, playback and seeking do not need another calculation.",
+    "cachedAndPlaybackNoNewSolve": true,
+    "defaultPeakInsideMM": "4.0",
+    "supersededWorkerCancelled": true,
+    "jobs": [
+      {
+        "id": 1,
+        "angle": 0,
+        "length": 0.29
+      },
+      {
+        "id": 2,
+        "angle": 0,
+        "length": 0.135
+      },
+      {
+        "id": 3,
+        "angle": 6,
+        "length": 0.135
+      },
+      {
+        "id": 4,
+        "angle": 8,
+        "length": 0.135
+      }
+    ],
+    "completed": [
+      {
+        "id": 1,
+        "bytes": 29971476
+      },
+      {
+        "id": 2,
+        "bytes": 6200772
+      },
+      {
+        "id": 4,
+        "bytes": 6361068
+      }
+    ],
+    "errors": []
+  }
+}

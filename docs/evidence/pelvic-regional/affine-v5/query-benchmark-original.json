@@ -1,0 +1,42 @@
+{
+  "family": "original",
+  "samples": 36395,
+  "regions": [
+    {
+      "samples": 30142,
+      "outsideWeight": 0.2576390574569083
+    },
+    {
+      "samples": 6253,
+      "outsideWeight": 0.19120088310542524
+    }
+  ],
+  "unloadedMs": 0.02947599999999966,
+  "results": [
+    {
+      "advance": 0.02,
+      "msPerQuery": 0.01716000000000122,
+      "residual": 0
+    },
+    {
+      "advance": 0.04,
+      "msPerQuery": 4.752325000000002,
+      "residual": 0
+    },
+    {
+      "advance": 0.06,
+      "msPerQuery": 9.277494999999998,
+      "residual": 0
+    },
+    {
+      "advance": 0.08,
+      "msPerQuery": 14.027724999999998,
+      "residual": 0.010587548344381414
+    },
+    {
+      "advance": 0.1,
+      "msPerQuery": 21.299105000000008,
+      "residual": 0.014973893110934024
+    }
+  ]
+}

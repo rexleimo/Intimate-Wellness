@@ -1,0 +1,86 @@
+{
+  "profileLength": 0.135,
+  "index": 71,
+  "completed": 71,
+  "elapsed": 1.486111111111107,
+  "maxAdvance": 0.027361749999999994,
+  "peakFrame": 70,
+  "peak": {
+    "index": 70,
+    "advance": 0.027361749999999994,
+    "inside": 0.027361749999999997,
+    "limit": "strain",
+    "blocked": true,
+    "strain": 1.199999999997801,
+    "residual": 0.00002861475001108421,
+    "force": 3.073827591263576,
+    "vaultLoad": 0,
+    "bulge": 0.00003192442818544805
+  },
+  "last": [
+    {
+      "index": 66,
+      "advance": 0.02272220408163266,
+      "inside": 0.022722204081632627,
+      "limit": null,
+      "blocked": false,
+      "strain": 1.068103428679518,
+      "residual": 0.000023519496923099514,
+      "force": 2.5070699189212773,
+      "vaultLoad": 0,
+      "bulge": 0.000020621790099539794
+    },
+    {
+      "index": 67,
+      "advance": 0.02425276020408163,
+      "inside": 0.024252760204081656,
+      "limit": null,
+      "blocked": false,
+      "strain": 1.108462903317923,
+      "residual": 0.00001823870998562266,
+      "force": 2.487436638145959,
+      "vaultLoad": 0,
+      "bulge": 0.000023335764126386493
+    },
+    {
+      "index": 68,
+      "advance": 0.025799510204081635,
+      "inside": 0.025799510204081652,
+      "limit": null,
+      "blocked": false,
+      "strain": 1.1999999999977997,
+      "residual": 0.000023821241977852944,
+      "force": 2.756615125970481,
+      "vaultLoad": 0,
+      "bulge": 0.000025905901566147804
+    },
+    {
+      "index": 69,
+      "advance": 0.027361749999999994,
+      "inside": 0.027361749999999997,
+      "limit": null,
+      "blocked": false,
+      "strain": 1.1999999999978024,
+      "residual": 0.000028161511438085096,
+      "force": 3.0772031979939793,
+      "vaultLoad": 0,
+      "bulge": 0.000028700862458208576
+    },
+    {
+      "index": 70,
+      "advance": 0.027361749999999994,
+      "inside": 0.027361749999999997,
+      "limit": "strain",
+      "blocked": true,
+      "strain": 1.199999999997801,
+      "residual": 0.00002861475001108421,
+      "force": 3.073827591263576,
+      "vaultLoad": 0,
+      "bulge": 0.00003192442818544805
+    }
+  ],
+  "solverFrames": [],
+  "strainFrames": [
+    70
+  ]
+}

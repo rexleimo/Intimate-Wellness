@@ -1,0 +1,60 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/original-M-300-1795886452410.json",
+  "variant": "current",
+  "index": 64,
+  "seconds": 28.699181099999997,
+  "failure": "Error: Diagnostic stop after merit derivative audit",
+  "equilibrium": {
+    "trace": [
+      {
+        "iteration": 4,
+        "stage": "accepted",
+        "fraction": 0.026410048193181906,
+        "initialMerit": 1.8000434495819594e-7,
+        "merit": 1.800019655715494e-7,
+        "violation": 0.00001586516792286821
+      },
+      {
+        "iteration": 5,
+        "maximum": 0.0010950742911021794,
+        "rows": 857,
+        "primal": 3.6305671779970707e-10,
+        "dual": 3.079170560692311e-12,
+        "stationarity": 0.000672832530156287,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 23,
+        "bandwidth": 971,
+        "nonzeros": 69135,
+        "innerIterations": 5,
+        "energy": 1.7923039007625058e-7
+      },
+      {
+        "iteration": 5,
+        "stage": "accepted",
+        "fraction": 0.028536876679432627,
+        "initialMerit": 1.7998353235904607e-7,
+        "merit": 1.799824768466956e-7,
+        "violation": 0.000016771787945418174
+      },
+      {
+        "iteration": 6,
+        "maximum": 0.0011008892205043135,
+        "rows": 854,
+        "primal": 1.9172990816477318e-10,
+        "dual": 1.563765914658639e-12,
+        "stationarity": 0.0006669454289161147,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 19,
+        "bandwidth": 971,
+        "nonzeros": 69135,
+        "innerIterations": 4,
+        "energy": 1.7916074944942736e-7
+      }
+    ]
+  },
+  "rejected": [],
+  "elapsed": 0.006944444444444642,
+  "expectedElapsed": 0.020833333333333332
+}

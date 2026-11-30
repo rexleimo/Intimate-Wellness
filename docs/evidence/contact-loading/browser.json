@@ -1,0 +1,792 @@
+{
+  "status": "PASS",
+  "checks": {
+    "usableBeforeFullCycle": true,
+    "initialOverlayGone": true,
+    "unknownPeakUnavailable": true,
+    "seekClampsToReadyFrames": true,
+    "bufferingAutomaticallyResumes": true,
+    "mobileNoOverflow": true,
+    "supersededWorkerTerminated": true,
+    "noEnglishTranslationGaps": true,
+    "bowelCompletesNormally": true,
+    "completedStatusGone": true,
+    "fullTimelineSeek": true,
+    "completedPlaybackStopsAtEnd": true,
+    "completedPlaybackLoops": true,
+    "completedCacheAvoidsRecalculation": true,
+    "noPageErrors": true
+  },
+  "errors": [],
+  "timings": {
+    "originalMPagePlayableSeconds": 3.672000000020489,
+    "clearMChangePlayableSeconds": 1.297000000020489,
+    "cachedBowelMReadySeconds": 0.2970000000204891
+  },
+  "initialReadyFrames": 42,
+  "workers": [
+    {
+      "url": "http://127.0.0.1:3016/@fs/E:/coding/nswt/app/contact-simulation.worker.ts?worker_file&type=module",
+      "terminated": true,
+      "messages": [
+        {
+          "completed": 1,
+          "final": false,
+          "at": 2195.5999999046326
+        },
+        {
+          "completed": 6,
+          "final": false,
+          "at": 2220.2999999523163
+        },
+        {
+          "completed": 11,
+          "final": false,
+          "at": 2220.699999809265
+        },
+        {
+          "completed": 16,
+          "final": false,
+          "at": 2220.899999856949
+        },
+        {
+          "completed": 21,
+          "final": false,
+          "at": 2221.199999809265
+        },
+        {
+          "completed": 26,
+          "final": false,
+          "at": 2358
+        },
+        {
+          "completed": 31,
+          "final": false,
+          "at": 2358.5
+        },
+        {
+          "completed": 36,
+          "final": false,
+          "at": 2380.7999999523163
+        },
+        {
+          "completed": 41,
+          "final": false,
+          "at": 2436.899999856949
+        },
+        {
+          "completed": 42,
+          "final": false,
+          "at": 2619.5999999046326
+        },
+        {
+          "completed": 43,
+          "final": false,
+          "at": 3176.0999999046326
+        },
+        {
+          "completed": 44,
+          "final": false,
+          "at": 4553.199999809265
+        }
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:3016/@fs/E:/coding/nswt/app/contact-simulation.worker.ts?worker_file&type=module",
+      "terminated": true,
+      "messages": [
+        {
+          "completed": 1,
+          "final": false,
+          "at": 6341.899999856949
+        },
+        {
+          "completed": 6,
+          "final": false,
+          "at": 6364
+        },
+        {
+          "completed": 11,
+          "final": false,
+          "at": 6364.099999904633
+        },
+        {
+          "completed": 16,
+          "final": false,
+          "at": 6364.199999809265
+        },
+        {
+          "completed": 21,
+          "final": false,
+          "at": 6364.299999952316
+        },
+        {
+          "completed": 24,
+          "final": false,
+          "at": 6463.5
+        },
+        {
+          "completed": 29,
+          "final": false,
+          "at": 6562.099999904633
+        },
+        {
+          "completed": 33,
+          "final": false,
+          "at": 6663
+        },
+        {
+          "completed": 35,
+          "final": false,
+          "at": 6768.399999856949
+        },
+        {
+          "completed": 40,
+          "final": false,
+          "at": 6877.399999856949
+        },
+        {
+          "completed": 45,
+          "final": false,
+          "at": 6976.599999904633
+        }
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:3016/@fs/E:/coding/nswt/app/contact-simulation.worker.ts?worker_file&type=module",
+      "terminated": false,
+      "messages": [
+        {
+          "completed": 1,
+          "final": false,
+          "at": 8277.599999904633
+        },
+        {
+          "completed": 6,
+          "final": false,
+          "at": 8302.199999809265
+        },
+        {
+          "completed": 11,
+          "final": false,
+          "at": 8302.299999952316
+        },
+        {
+          "completed": 16,
+          "final": false,
+          "at": 8546.599999904633
+        },
+        {
+          "completed": 21,
+          "final": false,
+          "at": 8546.699999809265
+        },
+        {
+          "completed": 26,
+          "final": false,
+          "at": 8546.799999952316
+        },
+        {
+          "completed": 31,
+          "final": false,
+          "at": 8546.899999856949
+        },
+        {
+          "completed": 36,
+          "final": false,
+          "at": 8547.099999904633
+        },
+        {
+          "completed": 41,
+          "final": false,
+          "at": 8547.199999809265
+        },
+        {
+          "completed": 46,
+          "final": false,
+          "at": 8547.299999952316
+        },
+        {
+          "completed": 51,
+          "final": false,
+          "at": 8547.599999904633
+        },
+        {
+          "completed": 56,
+          "final": false,
+          "at": 8547.699999809265
+        },
+        {
+          "completed": 61,
+          "final": false,
+          "at": 8547.799999952316
+        },
+        {
+          "completed": 66,
+          "final": false,
+          "at": 8564.299999952316
+        },
+        {
+          "completed": 71,
+          "final": false,
+          "at": 8564.699999809265
+        },
+        {
+          "completed": 76,
+          "final": false,
+          "at": 8601.399999856949
+        },
+        {
+          "completed": 81,
+          "final": false,
+          "at": 8664.099999904633
+        },
+        {
+          "completed": 86,
+          "final": false,
+          "at": 8692.5
+        },
+        {
+          "completed": 91,
+          "final": false,
+          "at": 8736.699999809265
+        },
+        {
+          "completed": 96,
+          "final": false,
+          "at": 8797.699999809265
+        },
+        {
+          "completed": 101,
+          "final": false,
+          "at": 8850.099999904633
+        },
+        {
+          "completed": 106,
+          "final": false,
+          "at": 8925.199999809265
+        },
+        {
+          "completed": 111,
+          "final": false,
+          "at": 9007.799999952316
+        },
+        {
+          "completed": 116,
+          "final": false,
+          "at": 9078
+        },
+        {
+          "completed": 121,
+          "final": false,
+          "at": 9160.099999904633
+        },
+        {
+          "completed": 126,
+          "final": false,
+          "at": 9225.599999904633
+        },
+        {
+          "completed": 131,
+          "final": false,
+          "at": 9304.699999809265
+        },
+        {
+          "completed": 136,
+          "final": false,
+          "at": 9356.399999856949
+        },
+        {
+          "completed": 141,
+          "final": false,
+          "at": 9452.199999809265
+        },
+        {
+          "completed": 146,
+          "final": false,
+          "at": 9526.199999809265
+        },
+        {
+          "completed": 151,
+          "final": false,
+          "at": 9627.399999856949
+        },
+        {
+          "completed": 156,
+          "final": false,
+          "at": 9690.799999952316
+        },
+        {
+          "completed": 161,
+          "final": false,
+          "at": 9729.699999809265
+        },
+        {
+          "completed": 166,
+          "final": false,
+          "at": 9921.899999856949
+        },
+        {
+          "completed": 171,
+          "final": false,
+          "at": 9922.099999904633
+        },
+        {
+          "completed": 176,
+          "final": false,
+          "at": 9922.199999809265
+        },
+        {
+          "completed": 181,
+          "final": false,
+          "at": 9922.299999952316
+        },
+        {
+          "completed": 186,
+          "final": false,
+          "at": 9950.699999809265
+        },
+        {
+          "completed": 191,
+          "final": false,
+          "at": 9974.399999856949
+        },
+        {
+          "completed": 196,
+          "final": false,
+          "at": 10036.099999904633
+        },
+        {
+          "completed": 200,
+          "final": false,
+          "at": 10146.699999809265
+        },
+        {
+          "completed": 205,
+          "final": false,
+          "at": 10281.199999809265
+        },
+        {
+          "completed": 210,
+          "final": false,
+          "at": 10390.099999904633
+        },
+        {
+          "completed": 215,
+          "final": false,
+          "at": 10483.399999856949
+        },
+        {
+          "completed": 220,
+          "final": false,
+          "at": 10579.699999809265
+        },
+        {
+          "completed": 225,
+          "final": false,
+          "at": 10641.299999952316
+        },
+        {
+          "completed": 230,
+          "final": false,
+          "at": 10726.899999856949
+        },
+        {
+          "completed": 235,
+          "final": false,
+          "at": 10755.5
+        },
+        {
+          "completed": 240,
+          "final": false,
+          "at": 10810.5
+        },
+        {
+          "completed": 245,
+          "final": false,
+          "at": 10827.399999856949
+        },
+        {
+          "completed": 250,
+          "final": false,
+          "at": 10847.899999856949
+        },
+        {
+          "completed": 255,
+          "final": false,
+          "at": 10876
+        },
+        {
+          "completed": 260,
+          "final": false,
+          "at": 10946.299999952316
+        },
+        {
+          "completed": 265,
+          "final": false,
+          "at": 10995.899999856949
+        },
+        {
+          "completed": 270,
+          "final": false,
+          "at": 11117.399999856949
+        },
+        {
+          "completed": 275,
+          "final": false,
+          "at": 11165.199999809265
+        },
+        {
+          "completed": 280,
+          "final": false,
+          "at": 11235.299999952316
+        },
+        {
+          "completed": 285,
+          "final": false,
+          "at": 11259.599999904633
+        },
+        {
+          "completed": 290,
+          "final": false,
+          "at": 11323.399999856949
+        },
+        {
+          "completed": 295,
+          "final": false,
+          "at": 11339.099999904633
+        },
+        {
+          "completed": 300,
+          "final": false,
+          "at": 11339.299999952316
+        },
+        {
+          "completed": null,
+          "final": true,
+          "at": 11380.399999856949
+        },
+        {
+          "completed": 1,
+          "final": false,
+          "at": 15755.899999856949
+        },
+        {
+          "completed": 6,
+          "final": false,
+          "at": 15773.399999856949
+        },
+        {
+          "completed": 11,
+          "final": false,
+          "at": 15773.5
+        },
+        {
+          "completed": 16,
+          "final": false,
+          "at": 15773.5
+        },
+        {
+          "completed": 21,
+          "final": false,
+          "at": 15779.199999809265
+        },
+        {
+          "completed": 26,
+          "final": false,
+          "at": 15856.899999856949
+        },
+        {
+          "completed": 31,
+          "final": false,
+          "at": 15861.799999952316
+        },
+        {
+          "completed": 36,
+          "final": false,
+          "at": 15862
+        },
+        {
+          "completed": 41,
+          "final": false,
+          "at": 15862
+        },
+        {
+          "completed": 46,
+          "final": false,
+          "at": 15864.699999809265
+        },
+        {
+          "completed": 51,
+          "final": false,
+          "at": 15882.699999809265
+        },
+        {
+          "completed": 56,
+          "final": false,
+          "at": 15892.699999809265
+        },
+        {
+          "completed": 61,
+          "final": false,
+          "at": 15911.699999809265
+        },
+        {
+          "completed": 66,
+          "final": false,
+          "at": 15966.699999809265
+        },
+        {
+          "completed": 71,
+          "final": false,
+          "at": 15984.899999856949
+        },
+        {
+          "completed": 76,
+          "final": false,
+          "at": 16008.699999809265
+        },
+        {
+          "completed": 81,
+          "final": false,
+          "at": 16055.099999904633
+        },
+        {
+          "completed": 86,
+          "final": false,
+          "at": 16143.299999952316
+        },
+        {
+          "completed": 91,
+          "final": false,
+          "at": 16202.099999904633
+        },
+        {
+          "completed": 95,
+          "final": false,
+          "at": 16311
+        },
+        {
+          "completed": 100,
+          "final": false,
+          "at": 16434.799999952316
+        },
+        {
+          "completed": 104,
+          "final": false,
+          "at": 16535.599999904633
+        },
+        {
+          "completed": 109,
+          "final": false,
+          "at": 16609.299999952316
+        },
+        {
+          "completed": 113,
+          "final": false,
+          "at": 16722.699999809265
+        },
+        {
+          "completed": 115,
+          "final": false,
+          "at": 16879.799999952316
+        },
+        {
+          "completed": 120,
+          "final": false,
+          "at": 17006
+        },
+        {
+          "completed": 125,
+          "final": false,
+          "at": 17044.699999809265
+        },
+        {
+          "completed": 130,
+          "final": false,
+          "at": 17152.799999952316
+        },
+        {
+          "completed": 135,
+          "final": false,
+          "at": 17234
+        },
+        {
+          "completed": 140,
+          "final": false,
+          "at": 17318
+        },
+        {
+          "completed": 145,
+          "final": false,
+          "at": 17364.699999809265
+        },
+        {
+          "completed": 150,
+          "final": false,
+          "at": 17441.5
+        },
+        {
+          "completed": 155,
+          "final": false,
+          "at": 17470.099999904633
+        },
+        {
+          "completed": 160,
+          "final": false,
+          "at": 17536.799999952316
+        },
+        {
+          "completed": 165,
+          "final": false,
+          "at": 17602.799999952316
+        },
+        {
+          "completed": 170,
+          "final": false,
+          "at": 17630.299999952316
+        },
+        {
+          "completed": 175,
+          "final": false,
+          "at": 17668.199999809265
+        },
+        {
+          "completed": 180,
+          "final": false,
+          "at": 17691.199999809265
+        },
+        {
+          "completed": 185,
+          "final": false,
+          "at": 17719.099999904633
+        },
+        {
+          "completed": 190,
+          "final": false,
+          "at": 17762.299999952316
+        },
+        {
+          "completed": 195,
+          "final": false,
+          "at": 17827.799999952316
+        },
+        {
+          "completed": 199,
+          "final": false,
+          "at": 17952.89999985695
+        },
+        {
+          "completed": 200,
+          "final": false,
+          "at": 18066.199999809265
+        },
+        {
+          "completed": 204,
+          "final": false,
+          "at": 18184.799999952316
+        },
+        {
+          "completed": 209,
+          "final": false,
+          "at": 18299.199999809265
+        },
+        {
+          "completed": 212,
+          "final": false,
+          "at": 18399.5
+        },
+        {
+          "completed": 217,
+          "final": false,
+          "at": 18498.89999985695
+        },
+        {
+          "completed": 221,
+          "final": false,
+          "at": 18604.099999904633
+        },
+        {
+          "completed": 226,
+          "final": false,
+          "at": 18676.099999904633
+        },
+        {
+          "completed": 231,
+          "final": false,
+          "at": 18776.199999809265
+        },
+        {
+          "completed": 236,
+          "final": false,
+          "at": 18802.199999809265
+        },
+        {
+          "completed": 241,
+          "final": false,
+          "at": 18823.89999985695
+        },
+        {
+          "completed": 246,
+          "final": false,
+          "at": 18881.699999809265
+        },
+        {
+          "completed": 251,
+          "final": false,
+          "at": 18908.39999985695
+        },
+        {
+          "completed": 256,
+          "final": false,
+          "at": 18945.39999985695
+        },
+        {
+          "completed": 261,
+          "final": false,
+          "at": 19025.599999904633
+        },
+        {
+          "completed": 266,
+          "final": false,
+          "at": 19048
+        },
+        {
+          "completed": 271,
+          "final": false,
+          "at": 19092.39999985695
+        },
+        {
+          "completed": 276,
+          "final": false,
+          "at": 19150.599999904633
+        },
+        {
+          "completed": 281,
+          "final": false,
+          "at": 19211.39999985695
+        },
+        {
+          "completed": 286,
+          "final": false,
+          "at": 19237.599999904633
+        },
+        {
+          "completed": 291,
+          "final": false,
+          "at": 19258.699999809265
+        },
+        {
+          "completed": 296,
+          "final": false,
+          "at": 19296.39999985695
+        },
+        {
+          "completed": null,
+          "final": true,
+          "at": 19298.5
+        }
+      ]
+    }
+  ]
+}

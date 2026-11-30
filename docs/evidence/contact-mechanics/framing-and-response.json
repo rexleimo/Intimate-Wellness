@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "module": "bowel",
+      "anatomyProjection": {
+        "clipped": 0,
+        "total": 7375,
+        "coverageY": 1.672475839341491,
+        "coverageX": 0.5852367097100494
+      },
+      "reactionN": 10.0,
+      "elasticN": 5.9,
+      "bendingN": 0.02,
+      "frictionN": 4.09,
+      "dominantSite": "Anal canal (est.)",
+      "fullPropClippedVertices": 0
+    },
+    {
+      "module": "uterus",
+      "anatomyProjection": {
+        "clipped": 0,
+        "total": 13804,
+        "coverageY": 1.6010675695793666,
+        "coverageX": 0.5739470797162856
+      },
+      "reactionN": 10.0,
+      "elasticN": 3.19,
+      "bendingN": 0.51,
+      "frictionN": 6.3,
+      "dominantSite": "Vagina",
+      "fullPropClippedVertices": 0
+    }
+  ],
+  "pageErrors": []
+}

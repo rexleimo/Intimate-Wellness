@@ -1,0 +1,17 @@
+(node:49028) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic elastic distance constraints conserve center of mass and recover material length (5.5463ms)
+✔ pelvic unilateral contact has equal and opposite mass-weighted correction and no attraction after release (1.5718ms)
+✔ pelvic inertia rescales displacement when integration steps change (0.5144ms)
+✔ pelvic unloaded tissue remains at rest and a short thin original-length prop can fit without moving the uterus (5969.3513ms)
+✔ pelvic blocked advance still integrates the complete frame time for relaxation (1712.8545ms)
+✔ pelvic drive travel respects physical elapsed time when a distant request is subdivided (94.9478ms)
+✔ pelvic local surface displacement equals rendered readout and never becomes prescribed group translation (1587769.5877ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1596624.1448

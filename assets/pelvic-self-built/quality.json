@@ -1,0 +1,12 @@
+{
+  "points": 170,
+  "tetrahedra": 468,
+  "boundaryTriangles": 336,
+  "minimumElementVolume": 8.993954272960994e-10,
+  "tissueVolumeML": 32.9454613695698,
+  "nonmanifoldEdges": 0,
+  "inconsistentEdges": 0,
+  "restBonePenetrations": [],
+  "restBonePenetrationCount": 0,
+  "topologyPassed": true
+}

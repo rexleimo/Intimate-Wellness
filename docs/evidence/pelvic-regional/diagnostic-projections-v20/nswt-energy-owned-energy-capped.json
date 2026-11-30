@@ -1,0 +1,135 @@
+{
+  "pid": 52660,
+  "variant": "energy-capped",
+  "stack": [
+    {
+      "function": "multiply",
+      "url": "",
+      "line": 165
+    },
+    {
+      "function": "solveElasticContactStep",
+      "url": "",
+      "line": 189
+    },
+    {
+      "function": "advance",
+      "url": "",
+      "line": 524
+    },
+    {
+      "function": "hold",
+      "url": "",
+      "line": 657
+    },
+    {
+      "function": "step",
+      "url": "",
+      "line": 746
+    },
+    {
+      "function": "",
+      "url": "",
+      "line": 39
+    }
+  ],
+  "linear": {
+    "iterations": 55,
+    "cgTotal": 5589,
+    "primal": 0.0000014524459739131346,
+    "dualMovement": 0.0000029850656923092853,
+    "count": 1194,
+    "hard": 332,
+    "soft": 3328
+  },
+  "nonlinear": {
+    "count": 169,
+    "last": [
+      {
+        "iteration": 22,
+        "rows": 333,
+        "maximum": 0.003376082032404706,
+        "fraction": 0.14810066674945735,
+        "innerIterations": 100,
+        "cg": 7502,
+        "primal": 1.1258062497735448e-7,
+        "dual": 6.311638288542112e-8,
+        "linearConverged": false,
+        "errors": {
+          "residual": 0.00032704756307170603,
+          "normalForce": 31.418281111983532,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.00032704756307170603,
+          "capResidual": 0,
+          "embeddedResidual": 0.000002468831232671498,
+          "worstWall": 1059,
+          "worstRod": -1
+        },
+        "strain": 1.0000000039923094,
+        "rod": 0.00021164403808504595
+      },
+      {
+        "iteration": 23,
+        "rows": 332,
+        "maximum": 0.004587666170607548,
+        "fraction": 0.10898787780231722,
+        "innerIterations": 100,
+        "cg": 7543,
+        "primal": 1.7110379718785587e-7,
+        "dual": 6.730352889033355e-8,
+        "linearConverged": false,
+        "errors": {
+          "residual": 0.0003083057581265026,
+          "normalForce": 31.721031889213187,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.0003083057581265026,
+          "capResidual": 0,
+          "embeddedResidual": 0.0000028509885975254445,
+          "worstWall": 1059,
+          "worstRod": -1
+        },
+        "strain": 1.0000000006459697,
+        "rod": 0.0001886304448384113
+      },
+      {
+        "iteration": 24,
+        "rows": 334,
+        "maximum": 0.0033314502301352786,
+        "fraction": 0.1500847875430205,
+        "innerIterations": 86,
+        "cg": 7296,
+        "primal": 9.639122901554124e-8,
+        "dual": 9.960390393509911e-8,
+        "linearConverged": true,
+        "errors": {
+          "residual": 0.0002763579735210308,
+          "normalForce": 32.11213200206654,
+          "root": [
+            0,
+            0,
+            0
+          ],
+          "wallResidual": 0.0002763579735210308,
+          "capResidual": 0,
+          "embeddedResidual": 0.0000099508972543072,
+          "worstWall": 1059,
+          "worstRod": -1
+        },
+        "strain": 1.0000000045886412,
+        "rod": 0.0001626624444039937
+      }
+    ],
+    "trials": 3
+  },
+  "outer": {
+    "iteration": 25
+  }
+}

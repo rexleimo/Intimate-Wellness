@@ -1,0 +1,47 @@
+(node:4328) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic elastic distance constraints conserve center of mass and recover material length (5.8774ms)
+✔ pelvic unilateral contact has equal and opposite mass-weighted correction and no attraction after release (1.2235ms)
+✔ pelvic inertia rescales displacement when integration steps change (0.4668ms)
+✔ pelvic unloaded tissue remains at rest and a short thin original-length prop can fit without moving the uterus (14513.1585ms)
+✔ pelvic blocked advance still integrates the complete frame time for relaxation (6781.1436ms)
+✔ pelvic drive travel respects physical elapsed time when a distant request is subdivided (520.5113ms)
+Debugger listening on ws://127.0.0.1:9229/63349c3d-0f03-47e1-94a1-acaeacb8126c
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/63349c3d-0f03-47e1-94a1-acaeacb8126c
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/63349c3d-0f03-47e1-94a1-acaeacb8126c
+For help, see: https://nodejs.org/learn/getting-started/debugging
+✖ pelvic shell catalogue original/M retains original geometry, local contact and complete withdrawal (733838.3186ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 965074.2083
+
+✖ failing tests:
+
+test at tests\pelvic-contact.test.mjs:463:169
+✖ pelvic shell catalogue original/M retains original geometry, local contact and complete withdrawal (733838.3186ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 0.09102430792765281
+  - 0
+  
+      at TestContext.<anonymous> (file:///E:/coding/nswt/tests/pelvic-contact.test.mjs:485:12)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.09102430792765281,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+PROCESS_EXIT_CODE=1

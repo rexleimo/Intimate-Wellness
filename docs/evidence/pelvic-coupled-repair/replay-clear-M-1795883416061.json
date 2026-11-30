@@ -1,0 +1,13 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/clear-M-300-1795883260264.json",
+  "variant": "current",
+  "index": 73,
+  "seconds": 2.1332752,
+  "failure": "Error: Diagnostic quadratic captured before solving",
+  "equilibrium": {
+    "trace": []
+  },
+  "rejected": [],
+  "elapsed": 0.005208333333333259,
+  "expectedElapsed": 0.020833333333333332
+}

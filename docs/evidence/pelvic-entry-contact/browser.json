@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "readyMs": 29265.999999828637,
+  "defaultPeakInsideMM": 82.5,
+  "duringPlaybackInsideMM": 82.5,
+  "loadedDisplacementsM": {
+    "uterus": 0.003321862584234885,
+    "cervix": 0.012653727975971018,
+    "vagina": 0.022956615941679036,
+    "ovaries": 0,
+    "tubes": 0,
+    "bladder": 0.0052137969454070735,
+    "rectum": 0.00028573926393163926,
+    "sacrum": 0
+  },
+  "releasedDisplacementsM": {
+    "uterus": 0,
+    "cervix": 0,
+    "vagina": 0,
+    "ovaries": 0,
+    "tubes": 0,
+    "bladder": 0,
+    "rectum": 0,
+    "sacrum": 0
+  },
+  "closeupProjectionExtent": 0.8573318200670644,
+  "continuousPlaybackAndWithdrawal": true,
+  "playbackNoRecompute": true,
+  "mobileAndChinese": true,
+  "errors": []
+}

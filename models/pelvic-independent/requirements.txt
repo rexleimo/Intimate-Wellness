@@ -1,0 +1,4 @@
+mujoco-core==4.0.1
+numpy>=2.0,<3
+meshpy==2026.1.1
+ipctk==1.6.1

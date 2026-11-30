@@ -1,0 +1,90 @@
+import { add, cross, dot, mul, sub } from './contact-math.ts';
+import { pelvicWallContacts, pelvicWallDirector, pelvicWallStencil, PELVIC_ROWS, PELVIC_SIDES } from './pelvic-wall-geometry.ts';
+import type { ContactStation, V3 } from './contact-types.ts';
+
+type Director = ReturnType<typeof pelvicWallDirector>;
+type Vertex = { node: number; outer: boolean; weight: number; director?: Director };
+
+/** A displayed wall sample and the transpose Jacobian that transfers its load to the sheet. */
+export class PelvicWallContactSample {
+  readonly nodes: number[];
+  readonly tissueNodes: number[];
+  readonly constraintNodes: number[];
+  readonly gradients: V3[];
+  private readonly vertices: Vertex[];
+  private readonly slots: Map<number, number>;
+  private readonly rim: number[];
+
+  constructor(vertices: number[], readonly weights: number[], private readonly rows: ContactStation[]) {
+    const count = PELVIC_ROWS * PELVIC_SIDES;
+    this.vertices = vertices.map((vertex, index) => ({ node: vertex % count, outer: vertex >= count, weight: weights[index] }));
+    this.nodes = this.vertices.map(vertex => vertex.node);
+    const dependencies = new Set(this.nodes);
+    for (const vertex of this.vertices) if (vertex.outer) {
+      const stencil = pelvicWallStencil(vertex.node, rows.length);
+      for (const node of [...stencil.aroundNodes, ...stencil.alongNodes]) dependencies.add(node);
+    }
+    if ([...dependencies].some(node => node < PELVIC_SIDES)) for (let node = 0; node < PELVIC_SIDES; node++) dependencies.add(node);
+    this.tissueNodes = [...dependencies];
+    this.slots = new Map(this.tissueNodes.map((node, slot) => [node, slot]));
+    this.rim = this.tissueNodes.flatMap((node, slot) => node < PELVIC_SIDES ? [slot] : []);
+    this.constraintNodes = [...this.tissueNodes, 0, 0];
+    this.gradients = this.constraintNodes.map(() => [0, 0, 0]);
+  }
+
+  point(positions: readonly number[]): V3 {
+    const read = (node: number): V3 => [positions[node * 3], positions[node * 3 + 1], positions[node * 3 + 2]];
+    let result: V3 = [0, 0, 0];
+    for (const vertex of this.vertices) {
+      let point = read(vertex.node);
+      if (vertex.outer) {
+        vertex.director = pelvicWallDirector(read, this.rows, vertex.node);
+        point = add(point, mul(vertex.director.normal, vertex.director.thickness));
+      }
+      result = add(result, mul(point, vertex.weight));
+    }
+    return result;
+  }
+
+  /** Call after point(), before any particle changes; include the normal derivative and its bending moment. */
+  projectGradient(gradient: V3) {
+    this.gradients.forEach(value => { value[0] = value[1] = value[2] = 0; });
+    const accumulate = (node: number, value: V3, weight: number) => {
+      const target = this.gradients[this.slots.get(node)!];
+      for (let axis = 0; axis < 3; axis++) target[axis] += value[axis] * weight;
+    };
+    for (const vertex of this.vertices) {
+      accumulate(vertex.node, gradient, vertex.weight);
+      if (!vertex.director) continue;
+      const director = vertex.director;
+      let dual = mul(director.magnitude > 1e-12 ? sub(gradient, mul(director.normal, dot(gradient, director.normal))) : gradient,
+        director.thickness / Math.max(1e-12, director.magnitude));
+      if (director.entryTangent) dual = sub(dual, mul(director.entryTangent, dot(dual, director.entryTangent)));
+      const around = cross(director.along, dual), along = cross(dual, director.around);
+      director.aroundNodes.forEach((node, index) => accumulate(node, around, vertex.weight * (index ? -1 : 1)));
+      director.alongNodes.forEach((node, index) => accumulate(node, along, vertex.weight * (index ? -1 : 1)));
+    }
+    if (this.rim.length) {
+      const mean = mul(this.rim.reduce((sum, slot) => add(sum, this.gradients[slot]), [0, 0, 0] as V3), 1 / PELVIC_SIDES);
+      for (const slot of this.rim) {
+        const centered = sub(this.gradients[slot], mean), tangent = this.rows[0].tangent;
+        const projected = sub(centered, mul(tangent, dot(centered, tangent)));
+        for (let axis = 0; axis < 3; axis++) this.gradients[slot][axis] = projected[axis];
+      }
+    }
+  }
+}
+
+/** Both displayed sheets and the open rim participate in reciprocal contact. The closure uses its finite-face query. */
+export function pelvicWallContactSamples(rows: ContactStation[]) {
+  const count = PELVIC_ROWS * PELVIC_SIDES, inner = pelvicWallContacts();
+  const samples = inner.map(sample => new PelvicWallContactSample(sample.nodes, sample.weights, rows));
+  for (const sample of inner) samples.push(new PelvicWallContactSample(sample.nodes.map(node => node + count), sample.weights, rows));
+  for (let side = 0; side < PELVIC_SIDES; side++) {
+    const a = side, b = (side + 1) % PELVIC_SIDES;
+    for (const nodes of [[a, a + count], [b, a + count], [a, b, a + count], [b, b + count, a + count]]) {
+      samples.push(new PelvicWallContactSample(nodes, nodes.map(() => 1 / nodes.length), rows));
+    }
+  }
+  return samples;
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "driveDepthsMM": [
+    23.8,
+    69.1
+  ],
+  "loadRetry": true,
+  "backgroundResume": true,
+  "pauseDuringCameraMove": true,
+  "contextRecovery": true,
+  "resetParametersAndFrame": true,
+  "removedRoutesRedirect": true,
+  "pageErrors": []
+}

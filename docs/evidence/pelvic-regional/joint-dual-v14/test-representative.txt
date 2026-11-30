@@ -1,0 +1,26 @@
+(node:36008) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Debugger listening on ws://127.0.0.1:9229/2658ef51-d80e-4a62-83d1-3743977b726c
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/2658ef51-d80e-4a62-83d1-3743977b726c
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/2658ef51-d80e-4a62-83d1-3743977b726c
+For help, see: https://nodejs.org/learn/getting-started/debugging
+✖ tests\pelvic-contact.test.mjs (632238.3812ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 632249.217
+
+✖ failing tests:
+
+test at tests\pelvic-contact.test.mjs:1:1
+✖ tests\pelvic-contact.test.mjs (632238.3812ms)
+  'test failed'
+PROCESS_EXIT_CODE=1

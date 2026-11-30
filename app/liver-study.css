@@ -1,0 +1,5 @@
+.liver-study-video{display:block;width:100%;height:clamp(240px,54vh,550px);background:#1b222c;object-fit:contain}
+.liver-study .pelvic-inspector h2{font-size:20px;font-weight:600;letter-spacing:-.02em;margin:8px 0 4px}
+.liver-study .pelvic-inspector p:not(.pelvic-kicker){font-size:13px;line-height:1.55;color:var(--muted);margin:6px 0 0}
+.liver-study .pelvic-timeline .pelvic-hint{margin:0 0 10px}
+@media(max-width:767px){.liver-study-video{height:auto;aspect-ratio:8/5}}

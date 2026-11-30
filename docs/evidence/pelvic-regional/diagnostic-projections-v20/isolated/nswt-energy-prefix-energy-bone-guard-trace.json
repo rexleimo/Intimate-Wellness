@@ -1,0 +1,2844 @@
+[
+  {
+    "iteration": 0,
+    "rows": 70,
+    "maximum": 0.0016373357700361125,
+    "fraction": 0.30537413837173555,
+    "innerIterations": 4,
+    "cg": 253,
+    "primal": 3.4310074176722146e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.00032520680130866675,
+      "normalForce": 0.028906882590565258,
+      "root": [
+        -0.00033407867643074174,
+        -0.00298106546555426,
+        -0.0016740081892717075
+      ],
+      "wallResidual": 0.00032520680130866675,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 7,
+      "worstRod": -1
+    },
+    "strain": 0.05770403581785063,
+    "rod": 0.0037816359403868294
+  },
+  {
+    "iteration": 1,
+    "rows": 82,
+    "maximum": 0.0005349264601675137,
+    "fraction": 0.9347079219887975,
+    "innerIterations": 41,
+    "cg": 2004,
+    "primal": 3.282886205225157e-8,
+    "dual": 7.867783141604515e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.000019032696046446598,
+      "normalForce": 0.1111048965868016,
+      "root": [
+        0.0003092084415779856,
+        -0.009701311626455413,
+        -0.0006357186873755273
+      ],
+      "wallResidual": 0.000019032696046446598,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 7,
+      "worstRod": -1
+    },
+    "strain": 0.04960230090208055,
+    "rod": 0.00024691221193617885
+  },
+  {
+    "iteration": 2,
+    "rows": 80,
+    "maximum": 0.0001901969437952755,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 307,
+    "primal": 2.0117656436724382e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 6.442959642367907e-8,
+      "normalForce": 0.11825207499902905,
+      "root": [
+        0.00046978147444905953,
+        -0.0101389679511701,
+        -0.0004646810365104253
+      ],
+      "wallResidual": 6.442959642367907e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 31,
+      "worstRod": -1
+    },
+    "strain": 0.04658205842945777,
+    "rod": 7.10205672049824e-10
+  },
+  {
+    "iteration": 3,
+    "rows": 80,
+    "maximum": 0.000021565395668508805,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 273,
+    "primal": 6.986761532420219e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 6.708243093997424e-8,
+      "normalForce": 0.1181807102408817,
+      "root": [
+        0.0004724573670147065,
+        -0.010114430617883783,
+        -0.0004935385835914043
+      ],
+      "wallResidual": 6.708243093997424e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 49,
+      "worstRod": -1
+    },
+    "strain": 0.04648882030638254,
+    "rod": 2.5863464703235195e-9
+  },
+  {
+    "iteration": 4,
+    "rows": 80,
+    "maximum": 0.000010172523288769702,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 293,
+    "primal": 1.0969353671690955e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 7.002581332501978e-9,
+      "normalForce": 0.11817268884818333,
+      "root": [
+        0.0004748136818049447,
+        -0.01011301463167843,
+        -0.000490113511188939
+      ],
+      "wallResidual": 7.002581332501978e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 11,
+      "worstRod": -1
+    },
+    "strain": 0.04650174963041154,
+    "rod": 1.1690541867892534e-9
+  },
+  {
+    "iteration": 5,
+    "rows": 80,
+    "maximum": 0.0000052740182311323485,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 290,
+    "primal": 1.0977180634550819e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.944102886984437e-9,
+      "normalForce": 0.11817649008932926,
+      "root": [
+        0.00047269221635439494,
+        -0.010113144960210683,
+        -0.0004921436289262646
+      ],
+      "wallResidual": 5.944102886984437e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 91,
+      "worstRod": -1
+    },
+    "strain": 0.046510623207135136,
+    "rod": 1.099610957844277e-9
+  },
+  {
+    "iteration": 6,
+    "rows": 80,
+    "maximum": 0.0000020157792148365357,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 286,
+    "primal": 1.0963835910078965e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.344616846314487e-9,
+      "normalForce": 0.11817617223268623,
+      "root": [
+        0.00047406282728704565,
+        -0.010113015498363645,
+        -0.000491409264679131
+      ],
+      "wallResidual": 5.344616846314487e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 7,
+      "worstRod": -1
+    },
+    "strain": 0.04652373869206213,
+    "rod": 1.086897016833177e-9
+  },
+  {
+    "iteration": 7,
+    "rows": 80,
+    "maximum": 8.164591189854101e-7,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 287,
+    "primal": 1.096824538701458e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.2692966882178505e-9,
+      "normalForce": 0.11817632929656317,
+      "root": [
+        0.0004734779332697047,
+        -0.010113064661537345,
+        -0.0004916990686920897
+      ],
+      "wallResidual": 5.2692966882178505e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 19,
+      "worstRod": -1
+    },
+    "strain": 0.04651882428852616,
+    "rod": 1.0877581058110763e-9
+  },
+  {
+    "iteration": 0,
+    "rows": 56,
+    "maximum": 0.003441909611231845,
+    "fraction": 0.14526819599456364,
+    "innerIterations": 3,
+    "cg": 174,
+    "primal": 9.473370639996112e-9,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.00025650169565746145,
+      "normalForce": 0,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 0.00025650169565746145,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 1,
+      "worstRod": -1
+    },
+    "strain": 0.04010058598346189,
+    "rod": 0.0035750733569832605
+  },
+  {
+    "iteration": 1,
+    "rows": 80,
+    "maximum": 0.000405542433387546,
+    "fraction": 1,
+    "innerIterations": 28,
+    "cg": 1021,
+    "primal": 6.8226331052302115e-9,
+    "dual": 8.456809091181751e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.000015731837472384574,
+      "normalForce": 0.11511102493173815,
+      "root": [
+        0.0007665436004466572,
+        -0.010800117444126782,
+        -0.0005803448484534229
+      ],
+      "wallResidual": 0.000015731837472384574,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 55,
+      "worstRod": -1
+    },
+    "strain": 0.047946721987495354,
+    "rod": 4.52049508936625e-11
+  },
+  {
+    "iteration": 2,
+    "rows": 81,
+    "maximum": 0.0001630064308062198,
+    "fraction": 1,
+    "innerIterations": 26,
+    "cg": 1366,
+    "primal": 6.821944027366432e-9,
+    "dual": 8.966472258691242e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 4.295934184772587e-9,
+      "normalForce": 0.11735208502257505,
+      "root": [
+        0.0006352051449760854,
+        -0.011104324326236491,
+        -0.0006204588475501444
+      ],
+      "wallResidual": 4.295934184772587e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 11,
+      "worstRod": -1
+    },
+    "strain": 0.048581480765165774,
+    "rod": 7.039169247491373e-11
+  },
+  {
+    "iteration": 3,
+    "rows": 80,
+    "maximum": 0.000019086401018828987,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 278,
+    "primal": 7.245699450750476e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 4.32910479047921e-7,
+      "normalForce": 0.11730478694146348,
+      "root": [
+        0.000658407289405469,
+        -0.011096302187270226,
+        -0.0005872196980857532
+      ],
+      "wallResidual": 4.32910479047921e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 25,
+      "worstRod": -1
+    },
+    "strain": 0.048527911206506055,
+    "rod": 1.2044915176367965e-8
+  },
+  {
+    "iteration": 4,
+    "rows": 81,
+    "maximum": 0.000007610053445965077,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 283,
+    "primal": 1.0946346942039778e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.0609345622511479e-8,
+      "normalForce": 0.11735711188105404,
+      "root": [
+        0.0006639792264489554,
+        -0.0111021288936903,
+        -0.000627237275679197
+      ],
+      "wallResidual": 1.0609345622511479e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 19,
+      "worstRod": -1
+    },
+    "strain": 0.04849691345622298,
+    "rod": 4.850062795824783e-9
+  },
+  {
+    "iteration": 5,
+    "rows": 81,
+    "maximum": 0.0000035308529578432737,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 292,
+    "primal": 1.1666303668144799e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.3138982344826355e-8,
+      "normalForce": 0.11736468242397678,
+      "root": [
+        0.0006703257054663533,
+        -0.011102778383543468,
+        -0.0006280990826879093
+      ],
+      "wallResidual": 1.3138982344826355e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 149,
+      "worstRod": -1
+    },
+    "strain": 0.048525976057834375,
+    "rod": 5.378748113571419e-9
+  },
+  {
+    "iteration": 6,
+    "rows": 81,
+    "maximum": 0.0000014004632238914472,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 289,
+    "primal": 1.1182461852941667e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 4.9783886076071315e-9,
+      "normalForce": 0.1173635604656405,
+      "root": [
+        0.0006679642193633674,
+        -0.011102722794550064,
+        -0.0006280410070177152
+      ],
+      "wallResidual": 4.9783886076071315e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 31,
+      "worstRod": -1
+    },
+    "strain": 0.04851357810981265,
+    "rod": 5.100882605191259e-9
+  },
+  {
+    "iteration": 7,
+    "rows": 81,
+    "maximum": 5.963173773899588e-7,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 292,
+    "primal": 1.1051709756976805e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 7.55501089466648e-9,
+      "normalForce": 0.11736362636240466,
+      "root": [
+        0.000668783237281453,
+        -0.011102713726449711,
+        -0.000628063036389994
+      ],
+      "wallResidual": 7.55501089466648e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 149,
+      "worstRod": -1
+    },
+    "strain": 0.04851836405731595,
+    "rod": 5.068197639346295e-9
+  },
+  {
+    "iteration": 0,
+    "rows": 72,
+    "maximum": 0.00045542766979451857,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 227,
+    "primal": 3.1993957841586384e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.0003674819118378893,
+      "normalForce": 0.13130316872813255,
+      "root": [
+        0.0010139462819336994,
+        -0.01559644562648013,
+        -0.0010171015309096312
+      ],
+      "wallResidual": 0.0003674819118378893,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 31,
+      "worstRod": -1
+    },
+    "strain": 0.055270838163067514,
+    "rod": 3.4276337768091025e-8
+  },
+  {
+    "iteration": 1,
+    "rows": 95,
+    "maximum": 0.0004365266611100525,
+    "fraction": 1,
+    "innerIterations": 54,
+    "cg": 2426,
+    "primal": 7.206793829530276e-8,
+    "dual": 8.248152302597813e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.0000012265420405513372,
+      "normalForce": 0.138035841575351,
+      "root": [
+        0.0008548705831185458,
+        -0.015299218556472217,
+        -0.001001765871999004
+      ],
+      "wallResidual": 0.0000012265420405513372,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 49,
+      "worstRod": -1
+    },
+    "strain": 0.05363174214637427,
+    "rod": 8.757027325501099e-10
+  },
+  {
+    "iteration": 2,
+    "rows": 82,
+    "maximum": 0.00005195612805948508,
+    "fraction": 1,
+    "innerIterations": 27,
+    "cg": 1688,
+    "primal": 4.204752510249184e-9,
+    "dual": 7.293081121388411e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 6.207691914186797e-7,
+      "normalForce": 0.13831292080258392,
+      "root": [
+        0.000852039574972771,
+        -0.015286397919218084,
+        -0.0009727682187541041
+      ],
+      "wallResidual": 6.207691914186797e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 49,
+      "worstRod": -1
+    },
+    "strain": 0.05350220381999542,
+    "rod": 1.5920775808808685e-10
+  },
+  {
+    "iteration": 3,
+    "rows": 81,
+    "maximum": 0.000016940844585196875,
+    "fraction": 1,
+    "innerIterations": 15,
+    "cg": 1051,
+    "primal": 1.0606825257750257e-9,
+    "dual": 8.43964091697204e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.0645727628599833e-7,
+      "normalForce": 0.1383115036119754,
+      "root": [
+        0.0008619144953968733,
+        -0.015290356528647336,
+        -0.0009733440514007025
+      ],
+      "wallResidual": 1.0645727628599833e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 49,
+      "worstRod": -1
+    },
+    "strain": 0.05359899387915516,
+    "rod": 2.5831337069348592e-11
+  },
+  {
+    "iteration": 4,
+    "rows": 81,
+    "maximum": 0.000007474613867548931,
+    "fraction": 1,
+    "innerIterations": 18,
+    "cg": 1340,
+    "primal": 1.1905258366192046e-9,
+    "dual": 9.465359179353183e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 8.772622514183204e-8,
+      "normalForce": 0.1383240233594598,
+      "root": [
+        0.0008584306464892834,
+        -0.015293347903773742,
+        -0.000976283299316344
+      ],
+      "wallResidual": 8.772622514183204e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 61,
+      "worstRod": -1
+    },
+    "strain": 0.05348871004029421,
+    "rod": 2.944955390660198e-11
+  },
+  {
+    "iteration": 5,
+    "rows": 81,
+    "maximum": 0.0000038822781705514035,
+    "fraction": 1,
+    "innerIterations": 9,
+    "cg": 756,
+    "primal": 2.70323565312855e-10,
+    "dual": 9.074918416357684e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 4.993549678096454e-8,
+      "normalForce": 0.13831762815042578,
+      "root": [
+        0.0008598389892435069,
+        -0.015291025243026465,
+        -0.0009748112125212676
+      ],
+      "wallResidual": 4.993549678096454e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 49,
+      "worstRod": -1
+    },
+    "strain": 0.053561041146648246,
+    "rod": 6.200373547926574e-12
+  },
+  {
+    "iteration": 6,
+    "rows": 81,
+    "maximum": 0.0000022293000162164835,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 300,
+    "primal": 2.9013439686759696e-8,
+    "dual": 3.462873137720303e-11,
+    "linearConverged": true,
+    "errors": {
+      "residual": 4.750805499172117e-8,
+      "normalForce": 0.1383193422629022,
+      "root": [
+        0.0008588849195261339,
+        -0.015292235059554654,
+        -0.0009757422823112145
+      ],
+      "wallResidual": 4.750805499172117e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 61,
+      "worstRod": -1
+    },
+    "strain": 0.05351478054103409,
+    "rod": 8.887514613142855e-9
+  },
+  {
+    "iteration": 7,
+    "rows": 81,
+    "maximum": 0.0000013098066359465512,
+    "fraction": 1,
+    "innerIterations": 9,
+    "cg": 804,
+    "primal": 2.8164613966131537e-10,
+    "dual": 9.499318756478283e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.9059880356289693e-8,
+      "normalForce": 0.13832046930517986,
+      "root": [
+        0.0008594743689787575,
+        -0.015291623895349132,
+        -0.0009752910343071208
+      ],
+      "wallResidual": 1.9059880356289693e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 49,
+      "worstRod": -1
+    },
+    "strain": 0.05354189327013777,
+    "rod": 6.310729716574315e-12
+  },
+  {
+    "iteration": 8,
+    "rows": 81,
+    "maximum": 8.026264423410606e-7,
+    "fraction": 1,
+    "innerIterations": 9,
+    "cg": 827,
+    "primal": 2.864004049555715e-10,
+    "dual": 9.671118125685011e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.130147839153668e-9,
+      "normalForce": 0.1383212601700516,
+      "root": [
+        0.0008590561997311001,
+        -0.015292065515825869,
+        -0.0009756358340131903
+      ],
+      "wallResidual": 9.130147839153668e-9,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 61,
+      "worstRod": -1
+    },
+    "strain": 0.053527018536487045,
+    "rod": 6.394884621840902e-12
+  },
+  {
+    "iteration": 0,
+    "rows": 67,
+    "maximum": 0.002102236624272177,
+    "fraction": 0.23784192237308532,
+    "innerIterations": 39,
+    "cg": 1642,
+    "primal": 8.162046992378665e-9,
+    "dual": 8.228656904565076e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.0003236482434377033,
+      "normalForce": 0.020475580446824633,
+      "root": [
+        0.0012514626853474243,
+        -0.002046961797172496,
+        0.00008531019997551337
+      ],
+      "wallResidual": 0.0003236482434377033,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 17,
+      "worstRod": -1
+    },
+    "strain": 0.05094057088310696,
+    "rod": 0.003187863393401047
+  },
+  {
+    "iteration": 1,
+    "rows": 97,
+    "maximum": 0.00045922829363677847,
+    "fraction": 1,
+    "innerIterations": 50,
+    "cg": 2385,
+    "primal": 9.386718333444601e-8,
+    "dual": 9.102034777477158e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.00002639468274606184,
+      "normalForce": 0.15236816977452763,
+      "root": [
+        0.0008713975300593031,
+        -0.015188811131590707,
+        -0.001062081846867119
+      ],
+      "wallResidual": 0.00002639468274606184,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 21,
+      "worstRod": -1
+    },
+    "strain": 0.054799233385074975,
+    "rod": 2.7633748622690746e-8
+  },
+  {
+    "iteration": 2,
+    "rows": 84,
+    "maximum": 0.00011144948368554304,
+    "fraction": 1,
+    "innerIterations": 26,
+    "cg": 1493,
+    "primal": 9.981702326154464e-9,
+    "dual": 6.331225299779281e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.59438980013827e-7,
+      "normalForce": 0.1535479820060742,
+      "root": [
+        0.0007204547315977563,
+        -0.015369842476121741,
+        -0.0012909871855474775
+      ],
+      "wallResidual": 9.59438980013827e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 53,
+      "worstRod": -1
+    },
+    "strain": 0.054488973819755336,
+    "rod": 1.9390591354806475e-9
+  },
+  {
+    "iteration": 3,
+    "rows": 83,
+    "maximum": 0.000012380391709479667,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 282,
+    "primal": 2.1932777487515233e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.252811537299895e-8,
+      "normalForce": 0.15350529435828159,
+      "root": [
+        0.0007297819079833083,
+        -0.015374269063153423,
+        -0.0012973280090773432
+      ],
+      "wallResidual": 5.252811537299895e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 77,
+      "worstRod": -1
+    },
+    "strain": 0.054301803156983075,
+    "rod": 1.4187290231504335e-9
+  },
+  {
+    "iteration": 4,
+    "rows": 83,
+    "maximum": 0.00000505869306751084,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 287,
+    "primal": 1.3364653373667573e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 7.547084711172214e-8,
+      "normalForce": 0.153519432843991,
+      "root": [
+        0.0007199029229814447,
+        -0.015372084819543063,
+        -0.0013013007242989383
+      ],
+      "wallResidual": 7.547084711172214e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.054456066903788757,
+    "rod": 2.336230764399261e-9
+  },
+  {
+    "iteration": 5,
+    "rows": 83,
+    "maximum": 0.0000032362467252798783,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 288,
+    "primal": 1.330343449292399e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 3.898202149965613e-8,
+      "normalForce": 0.15351970442053609,
+      "root": [
+        0.0007247291536719254,
+        -0.015374561243063965,
+        -0.001300999119365856
+      ],
+      "wallResidual": 3.898202149965613e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 83,
+      "worstRod": -1
+    },
+    "strain": 0.054340265437644586,
+    "rod": 2.713653080022027e-9
+  },
+  {
+    "iteration": 6,
+    "rows": 83,
+    "maximum": 0.00000236741718363932,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 291,
+    "primal": 1.3301922786914612e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 4.361129505268957e-8,
+      "normalForce": 0.1535177143274907,
+      "root": [
+        0.0007220677497702068,
+        -0.015372783097616626,
+        -0.001300334731422935
+      ],
+      "wallResidual": 4.361129505268957e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.054425094906737456,
+    "rod": 2.242369401272981e-9
+  },
+  {
+    "iteration": 7,
+    "rows": 83,
+    "maximum": 0.0000017264856870145317,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 293,
+    "primal": 1.3302499458037362e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 2.232060076351461e-8,
+      "normalForce": 0.1535199354048032,
+      "root": [
+        0.0007236851022384222,
+        -0.015374136593909982,
+        -0.0013010636163909236
+      ],
+      "wallResidual": 2.232060076351461e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 83,
+      "worstRod": -1
+    },
+    "strain": 0.05436301774101186,
+    "rod": 2.4916364527172163e-9
+  },
+  {
+    "iteration": 8,
+    "rows": 83,
+    "maximum": 0.0000012565827513739593,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 292,
+    "primal": 1.329146659377535e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 2.4463358557630377e-8,
+      "normalForce": 0.15351828810981807,
+      "root": [
+        0.000722605185509493,
+        -0.015373203535582074,
+        -0.0013004506084410851
+      ],
+      "wallResidual": 2.4463358557630377e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.05440811469803186,
+    "rod": 2.2052182302445544e-9
+  },
+  {
+    "iteration": 9,
+    "rows": 83,
+    "maximum": 9.135176402331512e-7,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 290,
+    "primal": 1.3293333487216427e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.311149732709238e-8,
+      "normalForce": 0.15351960471329965,
+      "root": [
+        0.0007233402256706796,
+        -0.01537392330490844,
+        -0.001300911220652773
+      ],
+      "wallResidual": 1.311149732709238e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 77,
+      "worstRod": -1
+    },
+    "strain": 0.05437529107791088,
+    "rod": 2.33020558404462e-9
+  },
+  {
+    "iteration": 0,
+    "rows": 62,
+    "maximum": 0.002099478196065964,
+    "fraction": 0.23815441424298098,
+    "innerIterations": 52,
+    "cg": 1423,
+    "primal": 1.1238243850341371e-8,
+    "dual": 9.939008035016922e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.0003794883160321682,
+      "normalForce": 0.013526782522297172,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 0.0003794883160321682,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 7,
+      "worstRod": -1
+    },
+    "strain": 0.049040518032786126,
+    "rod": 0.03603269872757675
+  },
+  {
+    "iteration": 1,
+    "rows": 96,
+    "maximum": 0.0005283728102507601,
+    "fraction": 0.9463015323644405,
+    "innerIterations": 58,
+    "cg": 1895,
+    "primal": 1.0517799498856693e-8,
+    "dual": 8.248322659714085e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.000023654292421888476,
+      "normalForce": 0.15507320340301645,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 0.000023654292421888476,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 3,
+      "worstRod": -1
+    },
+    "strain": 0.053460493297865695,
+    "rod": 0.001934898501674831
+  },
+  {
+    "iteration": 2,
+    "rows": 84,
+    "maximum": 0.0001135012916237888,
+    "fraction": 1,
+    "innerIterations": 45,
+    "cg": 1860,
+    "primal": 2.888472935149393e-8,
+    "dual": 8.971611517153292e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 3.854771715716687e-8,
+      "normalForce": 0.1651091415543699,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 3.854771715716687e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 13,
+      "worstRod": -1
+    },
+    "strain": 0.053134717265034825,
+    "rod": 6.552114850677526e-9
+  },
+  {
+    "iteration": 3,
+    "rows": 79,
+    "maximum": 0.00005238181726931528,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 285,
+    "primal": 1.4962377919630344e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 6.777772258281106e-7,
+      "normalForce": 0.1649947322925137,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 6.777772258281106e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.0549077162107342,
+    "rod": 2.2785479059095337e-9
+  },
+  {
+    "iteration": 4,
+    "rows": 80,
+    "maximum": 0.000050567886516824765,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 466,
+    "primal": 8.285457718399425e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 7.523381458096612e-8,
+      "normalForce": 0.16509406363611856,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 7.523381458096612e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05329169982034495,
+    "rod": 5.4798082738116705e-9
+  },
+  {
+    "iteration": 5,
+    "rows": 80,
+    "maximum": 0.00004933760897301505,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 474,
+    "primal": 5.6688498785975535e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.638388067552569e-8,
+      "normalForce": 0.1650503846915715,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.638388067552569e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05483420545314459,
+    "rod": 8.5294432627947e-9
+  },
+  {
+    "iteration": 6,
+    "rows": 80,
+    "maximum": 0.00004813673887665139,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 292,
+    "primal": 8.469425082017353e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 8.244447196985305e-8,
+      "normalForce": 0.16509090098507465,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 8.244447196985305e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05333845206126231,
+    "rod": 1.0138170969398175e-8
+  },
+  {
+    "iteration": 7,
+    "rows": 80,
+    "maximum": 0.00004691567011225739,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 476,
+    "primal": 5.761594399561253e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.708889521532923e-8,
+      "normalForce": 0.1650589513751587,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.708889521532923e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.054789393608098244,
+    "rod": 8.732750633733133e-9
+  },
+  {
+    "iteration": 8,
+    "rows": 80,
+    "maximum": 0.000045712326039631835,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 292,
+    "primal": 9.084101115959848e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 8.859721142839838e-8,
+      "normalForce": 0.1650951569739598,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 8.859721142839838e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05337253178218537,
+    "rod": 1.026947560323066e-8
+  },
+  {
+    "iteration": 9,
+    "rows": 80,
+    "maximum": 0.000044521956579408,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 476,
+    "primal": 5.739350306027029e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.703963670486423e-8,
+      "normalForce": 0.16506613095877254,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.703963670486423e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05474805161304368,
+    "rod": 8.696472098002062e-9
+  },
+  {
+    "iteration": 10,
+    "rows": 80,
+    "maximum": 0.00004336962393688745,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 292,
+    "primal": 9.223264372519162e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.02076998515744e-8,
+      "normalForce": 0.16509949470421487,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.02076998515744e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.0534042114480332,
+    "rod": 1.0418537144119e-8
+  },
+  {
+    "iteration": 11,
+    "rows": 80,
+    "maximum": 0.000042236911925270215,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 476,
+    "primal": 5.710354495288507e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.684154581915568e-8,
+      "normalForce": 0.16507248401898872,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.684154581915568e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05470910662772499,
+    "rod": 8.647969118591448e-9
+  },
+  {
+    "iteration": 12,
+    "rows": 80,
+    "maximum": 0.00004114421902749319,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 288,
+    "primal": 9.335044139329076e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.158720347575422e-8,
+      "normalForce": 0.16510337861201346,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.158720347575422e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05343433352465232,
+    "rod": 1.0555488039187821e-8
+  },
+  {
+    "iteration": 13,
+    "rows": 80,
+    "maximum": 0.00004007221510430746,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 476,
+    "primal": 5.682039534680751e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.661302029599802e-8,
+      "normalForce": 0.16507820123203312,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.661302029599802e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05467245134611517,
+    "rod": 8.601047207790202e-9
+  },
+  {
+    "iteration": 14,
+    "rows": 80,
+    "maximum": 0.000039038408141625505,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 291,
+    "primal": 9.445784289218827e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.294824772701493e-8,
+      "normalForce": 0.16510681025940116,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.294824772701493e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05346300156465293,
+    "rod": 1.0680878403945826e-8
+  },
+  {
+    "iteration": 15,
+    "rows": 80,
+    "maximum": 0.00003802472451575303,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 477,
+    "primal": 5.654765075477884e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.6377372322641284e-8,
+      "normalForce": 0.16508336917285904,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.6377372322641284e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.054637960068407154,
+    "rod": 8.556263697556687e-9
+  },
+  {
+    "iteration": 16,
+    "rows": 80,
+    "maximum": 0.000037046728104935404,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 293,
+    "primal": 9.556518095082909e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.428991509796703e-8,
+      "normalForce": 0.1651098362179727,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.428991509796703e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05349028251643222,
+    "rod": 1.0796295857318228e-8
+  },
+  {
+    "iteration": 17,
+    "rows": 80,
+    "maximum": 0.000036087934357353914,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 478,
+    "primal": 5.6285144535369434e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.614092284285388e-8,
+      "normalForce": 0.16508804934156704,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.614092284285388e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.054605488406005986,
+    "rod": 8.513425076017711e-9
+  },
+  {
+    "iteration": 18,
+    "rows": 80,
+    "maximum": 0.00003516235015389357,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 293,
+    "primal": 9.666800227036988e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.560673994504776e-8,
+      "normalForce": 0.1651125025933015,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.560673994504776e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05351624581521035,
+    "rod": 1.0902573399640403e-8
+  },
+  {
+    "iteration": 19,
+    "rows": 80,
+    "maximum": 0.00003425501441910738,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 478,
+    "primal": 5.603260179195536e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.590597088218907e-8,
+      "normalForce": 0.16509229327543512,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.590597088218907e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.054574895854903424,
+    "rod": 8.472487600386103e-9
+  },
+  {
+    "iteration": 20,
+    "rows": 80,
+    "maximum": 0.00003337859203211909,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 293,
+    "primal": 9.776152229725445e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.689529764829452e-8,
+      "normalForce": 0.16511485060918346,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.689529764829452e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05354095941995189,
+    "rod": 1.1000682476058898e-8
+  },
+  {
+    "iteration": 21,
+    "rows": 80,
+    "maximum": 0.000032519504077136875,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 480,
+    "primal": 5.578977346197892e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.5673709758660705e-8,
+      "normalForce": 0.16509614595492528,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.5673709758660705e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05454605242127468,
+    "rod": 8.433325704437777e-9
+  },
+  {
+    "iteration": 22,
+    "rows": 80,
+    "maximum": 0.00003168922981292437,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 294,
+    "primal": 9.88416476831777e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.815322422890294e-8,
+      "normalForce": 0.1651169166224534,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.815322422890294e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.053564487703335883,
+    "rod": 1.1091343066205184e-8
+  },
+  {
+    "iteration": 23,
+    "rows": 80,
+    "maximum": 0.0000308754280258718,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 480,
+    "primal": 5.555636462782052e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.544490104189559e-8,
+      "normalForce": 0.16509964707510072,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.544490104189559e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05451883927803029,
+    "rod": 8.395895978452472e-9
+  },
+  {
+    "iteration": 24,
+    "rows": 80,
+    "maximum": 0.000030088523153370963,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 294,
+    "primal": 9.990493894749392e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.937875117618789e-8,
+      "normalForce": 0.16511873267561097,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.937875117618789e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05358689109990489,
+    "rod": 1.117527026472942e-8
+  },
+  {
+    "iteration": 25,
+    "rows": 80,
+    "maximum": 0.000029317280012956775,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 480,
+    "primal": 5.533207724381921e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.522013536533865e-8,
+      "normalForce": 0.16510283183352692,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.522013536533865e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.054493147907428804,
+    "rod": 8.360134473583969e-9
+  },
+  {
+    "iteration": 26,
+    "rows": 80,
+    "maximum": 0.000028606330795705444,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 386,
+    "primal": 5.384678721355422e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.176224442994537e-8,
+      "normalForce": 0.16512712882602654,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.176224442994537e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.0536073716496388,
+    "rod": 8.220913616518999e-9
+  },
+  {
+    "iteration": 27,
+    "rows": 80,
+    "maximum": 0.000027906413494453223,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 9.998981092534756e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.0011370093869487e-7,
+      "normalForce": 0.1651003650797406,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 1.0011370093869487e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05446945799315169,
+    "rod": 9.663511657542756e-9
+  },
+  {
+    "iteration": 28,
+    "rows": 80,
+    "maximum": 0.000027211363578065404,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 5.7679743723612873e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.539843840954295e-8,
+      "normalForce": 0.16512702984799582,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.539843840954295e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05362732690175639,
+    "rod": 8.846131938078372e-9
+  },
+  {
+    "iteration": 29,
+    "rows": 80,
+    "maximum": 0.0000265033907288382,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 481,
+    "primal": 5.3483128547771334e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.378741875332327e-8,
+      "normalForce": 0.16510926243979307,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.378741875332327e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.054446471109191506,
+    "rod": 8.007624452410766e-9
+  },
+  {
+    "iteration": 30,
+    "rows": 80,
+    "maximum": 0.000025800500841999828,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 295,
+    "primal": 9.809947322715442e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.800746356841694e-8,
+      "normalForce": 0.1651231847989275,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.800746356841694e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05364744696061223,
+    "rod": 1.1421299128677731e-8
+  },
+  {
+    "iteration": 31,
+    "rows": 80,
+    "maximum": 0.000025139729002318172,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 482,
+    "primal": 5.4637221533786454e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.452281713787255e-8,
+      "normalForce": 0.16511079017413033,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.452281713787255e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05442471943801745,
+    "rod": 8.247163285624026e-9
+  },
+  {
+    "iteration": 32,
+    "rows": 80,
+    "maximum": 0.000024536017456808575,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 5.5223805431520934e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.358283685676091e-8,
+      "normalForce": 0.16513096982275177,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.358283685676091e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.053665092547047585,
+    "rod": 8.421972230721053e-9
+  },
+  {
+    "iteration": 33,
+    "rows": 80,
+    "maximum": 0.000023939080343252412,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 9.317616271046095e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.341202153977102e-8,
+      "normalForce": 0.16510770294454846,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.341202153977102e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05440473594584161,
+    "rod": 9.773447051664164e-9
+  },
+  {
+    "iteration": 34,
+    "rows": 80,
+    "maximum": 0.0000233461302710085,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 5.891005288876297e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.704114146992678e-8,
+      "normalForce": 0.16513043148834697,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.704114146992678e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05368231087145644,
+    "rod": 9.0257379348202e-9
+  },
+  {
+    "iteration": 35,
+    "rows": 80,
+    "maximum": 0.00002274175346542293,
+    "fraction": 1,
+    "innerIterations": 5,
+    "cg": 481,
+    "primal": 5.286113830217151e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.3134271149613e-8,
+      "normalForce": 0.16511587679439627,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.3134271149613e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.054385268637432614,
+    "rod": 7.907511645477427e-9
+  },
+  {
+    "iteration": 36,
+    "rows": 80,
+    "maximum": 0.00002216932543244303,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 5.5439834917087316e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.407530723200438e-8,
+      "normalForce": 0.16513295813789866,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.407530723200438e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05369897181594049,
+    "rod": 8.442757382098875e-9
+  },
+  {
+    "iteration": 37,
+    "rows": 80,
+    "maximum": 0.00002162903119553693,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 8.821899281071267e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 8.851775029627973e-8,
+      "normalForce": 0.16511163030905313,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 8.851775029627973e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05436735124475863,
+    "rod": 9.863104000196188e-9
+  },
+  {
+    "iteration": 38,
+    "rows": 80,
+    "maximum": 0.000021094999537189214,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 390,
+    "primal": 5.9587816266503384e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.794698851660507e-8,
+      "normalForce": 0.16513205179945223,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.794698851660507e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05371461020078776,
+    "rod": 9.124417776895655e-9
+  },
+  {
+    "iteration": 39,
+    "rows": 80,
+    "maximum": 0.000020573128468482896,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 389,
+    "primal": 9.710052506986268e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.728019302601698e-8,
+      "normalForce": 0.1651130276877165,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.728019302601698e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05435026290326236,
+    "rod": 9.609840700974814e-9
+  },
+  {
+    "iteration": 40,
+    "rows": 80,
+    "maximum": 0.000020063770974749294,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 390,
+    "primal": 6.014586295907967e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.859331626140163e-8,
+      "normalForce": 0.16513261194447854,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.859331626140163e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.053729546984655305,
+    "rod": 9.207905993235954e-9
+  },
+  {
+    "iteration": 41,
+    "rows": 80,
+    "maximum": 0.000019563512513585586,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 389,
+    "primal": 9.602663636750596e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.6219188392907e-8,
+      "normalForce": 0.16511456768654462,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.6219188392907e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05433402272102132,
+    "rod": 9.616416440927367e-9
+  },
+  {
+    "iteration": 42,
+    "rows": 80,
+    "maximum": 0.000019079174763335993,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 390,
+    "primal": 6.04681093126801e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.90079934706389e-8,
+      "normalForce": 0.16513317235303215,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.90079934706389e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.053743791306120246,
+    "rod": 9.255095689830739e-9
+  },
+  {
+    "iteration": 43,
+    "rows": 80,
+    "maximum": 0.000018603592535610348,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 388,
+    "primal": 9.453574922672835e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.474016461272217e-8,
+      "normalForce": 0.16511599336459007,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.474016461272217e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.0543186246377266,
+    "rod": 9.634618547416096e-9
+  },
+  {
+    "iteration": 44,
+    "rows": 80,
+    "maximum": 0.000018143356893555008,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 391,
+    "primal": 6.07623037113177e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.938995047485851e-8,
+      "normalForce": 0.16513366101894394,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.938995047485851e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05375736343027367,
+    "rod": 9.298104730603995e-9
+  },
+  {
+    "iteration": 45,
+    "rows": 80,
+    "maximum": 0.000017691492127382378,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 389,
+    "primal": 9.311774153352938e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.333085599673441e-8,
+      "normalForce": 0.16511730274250616,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.333085599673441e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.05430402846951954,
+    "rod": 9.651430654677995e-9
+  },
+  {
+    "iteration": 46,
+    "rows": 80,
+    "maximum": 0.00001725418148887488,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 391,
+    "primal": 6.104071137027478e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.975054007296976e-8,
+      "normalForce": 0.16513408207429509,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 5.975054007296976e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05377029235344592,
+    "rod": 9.338767870126219e-9
+  },
+  {
+    "iteration": 47,
+    "rows": 80,
+    "maximum": 0.00001682483329962967,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 391,
+    "primal": 9.179008978954266e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 9.2009462947934e-8,
+      "normalForce": 0.1651185057290542,
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "wallResidual": 9.2009462947934e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 111,
+      "worstRod": -1
+    },
+    "strain": 0.054290190477700825,
+    "rod": 9.66638191712832e-9
+  },
+  {
+    "iteration": 0,
+    "rows": 62,
+    "maximum": 0.002014194485981863,
+    "fraction": 0.24823819322306612,
+    "innerIterations": 52,
+    "cg": 1631,
+    "primal": 1.095107941581321e-8,
+    "dual": 9.718012122908504e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.0003549092060263388,
+      "normalForce": 0.011511781253996324,
+      "root": [
+        -0.0015549313293272107,
+        -0.001021833945069936,
+        0.0007014928256641727
+      ],
+      "wallResidual": 0.0003549092060263388,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 7,
+      "worstRod": -1
+    },
+    "strain": 0.048142632360911874,
+    "rod": 0.03241139173417129
+  },
+  {
+    "iteration": 1,
+    "rows": 94,
+    "maximum": 0.00039348723596682007,
+    "fraction": 1,
+    "innerIterations": 47,
+    "cg": 1875,
+    "primal": 2.317870639183034e-8,
+    "dual": 7.545595189011002e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.000026064340849204018,
+      "normalForce": 0.1435256954607922,
+      "root": [
+        0.001151008692818066,
+        -0.014557001563655518,
+        -0.001225435519246234
+      ],
+      "wallResidual": 0.000026064340849204018,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 1,
+      "worstRod": -1
+    },
+    "strain": 0.0512335368263761,
+    "rod": 7.883103281258741e-9
+  },
+  {
+    "iteration": 2,
+    "rows": 84,
+    "maximum": 0.00010878426746269237,
+    "fraction": 1,
+    "innerIterations": 27,
+    "cg": 1562,
+    "primal": 2.8385054882658104e-9,
+    "dual": 8.478174852640121e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 0.000016675351415813833,
+      "normalForce": 0.1410432029334747,
+      "root": [
+        0.0007361487042179143,
+        -0.01447063244696913,
+        -0.0010472968296552586
+      ],
+      "wallResidual": 0.000016675351415813833,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 107,
+      "worstRod": -1
+    },
+    "strain": 0.05136626056406598,
+    "rod": 4.0608560958332873e-10
+  },
+  {
+    "iteration": 3,
+    "rows": 85,
+    "maximum": 0.000039810123190405996,
+    "fraction": 1,
+    "innerIterations": 4,
+    "cg": 320,
+    "primal": 4.233258879669893e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 3.5846415516981034e-7,
+      "normalForce": 0.1411321919019222,
+      "root": [
+        0.0006323242119260273,
+        -0.01443428969056981,
+        -0.0010200963785396478
+      ],
+      "wallResidual": 3.5846415516981034e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.052699066137766135,
+    "rod": 5.831590765836836e-10
+  },
+  {
+    "iteration": 4,
+    "rows": 85,
+    "maximum": 0.000024133936823408586,
+    "fraction": 1,
+    "innerIterations": 13,
+    "cg": 959,
+    "primal": 1.923105807099725e-9,
+    "dual": 8.172341246302378e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 3.6716587125187883e-7,
+      "normalForce": 0.1411547913884532,
+      "root": [
+        0.0006455934275299676,
+        -0.014427677382656833,
+        -0.0010369134217001264
+      ],
+      "wallResidual": 3.6716587125187883e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.051805654326615436,
+    "rod": 4.744875603535093e-10
+  },
+  {
+    "iteration": 5,
+    "rows": 84,
+    "maximum": 0.000017261128990867375,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 281,
+    "primal": 1.3086102611587497e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.869851863564424e-7,
+      "normalForce": 0.14114759191810303,
+      "root": [
+        0.0006320658353934897,
+        -0.014420385463094798,
+        -0.0010285821503201993
+      ],
+      "wallResidual": 5.869851863564424e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.0524347061850744,
+    "rod": 3.9895315939730835e-9
+  },
+  {
+    "iteration": 6,
+    "rows": 85,
+    "maximum": 0.000012449772207932749,
+    "fraction": 1,
+    "innerIterations": 11,
+    "cg": 842,
+    "primal": 1.6083404345422513e-9,
+    "dual": 8.720286357602719e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.8614624426767368e-7,
+      "normalForce": 0.1411644184370245,
+      "root": [
+        0.0006420760679398049,
+        -0.01442750301027102,
+        -0.0010332232904076682
+      ],
+      "wallResidual": 1.8614624426767368e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.05197513911537518,
+    "rod": 3.4151970140783305e-10
+  },
+  {
+    "iteration": 7,
+    "rows": 84,
+    "maximum": 0.000008995415131593177,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 283,
+    "primal": 1.3075165583258416e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 3.734629431591946e-7,
+      "normalForce": 0.14115588390045516,
+      "root": [
+        0.0006348138365720685,
+        -0.014422641848191102,
+        -0.0010304746082600816
+      ],
+      "wallResidual": 3.734629431591946e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05230416953200627,
+    "rod": 3.73509023710028e-9
+  },
+  {
+    "iteration": 8,
+    "rows": 85,
+    "maximum": 0.000006512928947963632,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 278,
+    "primal": 1.3283775868185133e-8,
+    "dual": 7.602366468524358e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.0577562362633353e-7,
+      "normalForce": 0.1411647635875859,
+      "root": [
+        0.0006399090099661157,
+        -0.014425508178934184,
+        -0.001032227011491075
+      ],
+      "wallResidual": 1.0577562362633353e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.05206534692583513,
+    "rod": 7.3380030940484176e-9
+  },
+  {
+    "iteration": 9,
+    "rows": 84,
+    "maximum": 0.000004715415714646528,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 285,
+    "primal": 1.3068037534830217e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 2.313826472314512e-7,
+      "normalForce": 0.1411584392496211,
+      "root": [
+        0.000636332623309944,
+        -0.014423652905053744,
+        -0.0010313143902869193
+      ],
+      "wallResidual": 2.313826472314512e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.0522371190886171,
+    "rod": 3.4768232737292237e-9
+  },
+  {
+    "iteration": 10,
+    "rows": 85,
+    "maximum": 0.0000034120375474183644,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 281,
+    "primal": 1.3113866465380896e-8,
+    "dual": 5.343720802918797e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 5.655138480241406e-8,
+      "normalForce": 0.14115730594357792,
+      "root": [
+        0.0006394612685807794,
+        -0.014425054946738767,
+        -0.0010335092619197842
+      ],
+      "wallResidual": 5.655138480241406e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.052112235326917486,
+    "rod": 6.047300216138751e-9
+  },
+  {
+    "iteration": 11,
+    "rows": 84,
+    "maximum": 0.0000024737086376621676,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 287,
+    "primal": 1.306158461377216e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.686975466611007e-7,
+      "normalForce": 0.1411595707118785,
+      "root": [
+        0.0006370737408660604,
+        -0.014424194377889433,
+        -0.0010317708664287486
+      ],
+      "wallResidual": 1.686975466611007e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05220248590394716,
+    "rod": 3.4503686574538506e-9
+  },
+  {
+    "iteration": 12,
+    "rows": 85,
+    "maximum": 0.000001797317976751577,
+    "fraction": 1,
+    "innerIterations": 6,
+    "cg": 517,
+    "primal": 4.4370942243495855e-10,
+    "dual": 9.799740151073996e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 2.7184056103357612e-8,
+      "normalForce": 0.14115511087082247,
+      "root": [
+        0.0006392656483443982,
+        -0.01442549696476261,
+        -0.0010338602716122016
+      ],
+      "wallResidual": 2.7184056103357612e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.0521362059002208,
+    "rod": 6.212819148032622e-11
+  },
+  {
+    "iteration": 13,
+    "rows": 84,
+    "maximum": 0.0000013082614845499288,
+    "fraction": 1,
+    "innerIterations": 3,
+    "cg": 291,
+    "primal": 1.3056986393349477e-8,
+    "dual": 0,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.326589371755671e-7,
+      "normalForce": 0.14116009911410982,
+      "root": [
+        0.0006374616013410291,
+        -0.01442452894478199,
+        -0.0010319805329405067
+      ],
+      "wallResidual": 1.326589371755671e-7,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 41,
+      "worstRod": -1
+    },
+    "strain": 0.05218443672170725,
+    "rod": 3.548671134723236e-9
+  },
+  {
+    "iteration": 14,
+    "rows": 85,
+    "maximum": 9.536398261261071e-7,
+    "fraction": 1,
+    "innerIterations": 7,
+    "cg": 604,
+    "primal": 3.3833367117735373e-9,
+    "dual": 3.952567444646637e-8,
+    "linearConverged": true,
+    "errors": {
+      "residual": 1.4398557124373212e-8,
+      "normalForce": 0.14115874857425112,
+      "root": [
+        0.0006388702952088247,
+        -0.014425922418908584,
+        -0.0010329418358843352
+      ],
+      "wallResidual": 1.4398557124373212e-8,
+      "capResidual": 0,
+      "embeddedResidual": 0,
+      "boneResidual": 0,
+      "worstBone": -1,
+      "worstWall": 65,
+      "worstRod": -1
+    },
+    "strain": 0.052149209109234415,
+    "rod": 1.314146569342256e-10
+  }
+]

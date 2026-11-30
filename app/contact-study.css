@@ -1,0 +1,51 @@
+.contact-study-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+.contact-study-body{flex:1;min-height:0}
+.contact-modebar{display:flex;gap:5px;flex-shrink:0;padding:9px max(24px,calc((100% - 1190px)/2));background:#101114;border-bottom:1px solid #282b31}
+.contact-modebar button{padding:6px 10px!important;border:1px solid #363d49!important;border-radius:6px;font-size:11px;color:#bbc5d4!important;background:#171b21!important}
+.contact-modebar button[aria-pressed=true]{border-color:#535c8b!important;background:#292e46!important;color:#e2e5ff!important}
+.contact-modebar button:hover{background:#303648!important}
+.contact-status{position:absolute;z-index:3;left:50%;top:45%;transform:translate(-50%,-50%);max-width:85%;padding:15px 22px;border:1px solid #3a4351;border-radius:8px;background:#14191ff5;color:#d8e0eb;font-size:12px;text-align:center}
+.contact-status p{margin:0 0 8px}
+.contact-status progress{display:block;width:100%;height:6px;margin:10px 0;accent-color:#7d82dc}
+.contact-status small{display:block;max-width:260px;font-size:11px;line-height:1.5;color:#b8c4d3}
+.contact-preparation{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-bottom:12px;color:#bdc7d5;font-size:11px}
+.contact-preparation progress{flex:1;min-width:60px;height:6px;accent-color:#7d82dc}
+.contact-preparation small{flex-basis:100%;color:#aebdcd;line-height:1.5}
+.contact-study .organ-live small{display:flex;gap:12px;justify-content:space-between;color:#bdc7d5;font-size:11px}
+.contact-study .organ-live b{font-variant-numeric:tabular-nums;color:#d9edee}
+.contact-study .organ-stage-caption>span{margin-left:0}
+.contact-study .organ-toolbar{flex-wrap:wrap}
+.contact-study .organ-toolbar button{flex-shrink:0}
+.contact-loading-note{margin:0;padding:10px 16px;border-top:1px solid var(--edge);color:#aebdcd;font-size:11px;line-height:1.6;background:#161c24}
+.contact-loading-note[data-extrapolated=true]{color:#e8caa3;background:#26211c}
+.contact-loading-note strong{display:block;font-weight:600}
+.contact-response{padding:14px 16px;border-top:1px solid var(--edge)}
+.contact-response-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:9px}
+.contact-response-heading h2{margin:0;font-size:15px;font-weight:600}
+.contact-response-heading>span{font-size:10px;color:#a7aeb9}
+.contact-table-scroll{overflow:auto}
+.contact-response table{width:100%;border-collapse:collapse;font-size:11px;font-variant-numeric:tabular-nums}
+.contact-response :is(th,td){padding:7px 8px;border-bottom:1px solid #29303a;text-align:right;white-space:nowrap}
+.contact-response thead th{font-weight:500;color:#aab8c8;font-size:10px}
+.contact-response th:first-child{text-align:left}
+.contact-response th small{display:block;font-size:9px;color:#8695a9;font-weight:400}
+.contact-response tbody th{padding-left:0;font-weight:500}
+.contact-response tbody td{color:#d1e1ec}
+.contact-study .contact-response th button{display:flex;align-items:center;gap:6px;padding:3px 5px;border-radius:4px;color:#c5cfdd;font-size:11px;white-space:normal;text-align:left}
+.contact-study .contact-response th button:hover,.contact-response tr[data-selected=true]{background:#292e46;color:#f2f4ff}
+.contact-response i{display:inline-block;flex-shrink:0;width:6px;height:6px;border-radius:50%}
+.contact-equations{padding:15px 16px;border-top:1px solid var(--edge);color:#b4c0d0;font-size:11px;line-height:1.6}
+.contact-equations summary{font-weight:600;font-size:12px;color:#d1dae6}
+.contact-equations code{font-size:11px;overflow-wrap:anywhere;color:#d5e5eb}
+.contact-materials{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:10px}
+.contact-materials :is(th,td){padding:5px 7px;border-bottom:1px solid #303843;text-align:right}
+.contact-materials th:first-child{text-align:left}
+.contact-study .organ-inspector select{display:block;width:100%;min-height:35px;padding:5px 8px;border:1px solid #3a3e47;border-radius:7px;background:#202229;color:var(--ink);font-size:12px}
+.contact-study .organ-readouts dd{white-space:normal;text-align:right}
+.contact-study .organ-readouts dl>div{align-items:flex-start}
+.contact-medical-evidence ul{padding-left:18px;margin:12px 0 0}
+.contact-medical-evidence li+li{margin-top:12px}
+.contact-medical-evidence li p{margin:4px 0;color:#a7b2c1}
+.contact-medical-evidence a{color:#b3c7ec;text-decoration:underline;text-underline-offset:3px}
+.contact-medical-evidence a:focus-visible{outline:2px solid #828fff;outline-offset:3px}
+@media(max-width:520px){.contact-modebar{padding:8px 12px}.contact-response{padding:12px 9px}.contact-response :is(th,td){padding:6px 5px;font-size:10px}.contact-study .contact-response th button{font-size:10px;max-width:105px}.contact-response-heading h2{font-size:13px}}

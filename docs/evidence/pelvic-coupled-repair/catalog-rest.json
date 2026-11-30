@@ -1,0 +1,194 @@
+[
+  {
+    "family": "original",
+    "size": "S",
+    "length": 0.22,
+    "span": 0.21999996257807694,
+    "error": 3.742192306033232e-8,
+    "rigid": false
+  },
+  {
+    "family": "original",
+    "size": "M",
+    "length": 0.29,
+    "span": 0.2899999913342907,
+    "error": 8.66570926127963e-9,
+    "rigid": false
+  },
+  {
+    "family": "original",
+    "size": "L",
+    "length": 0.36,
+    "span": 0.3599999900334464,
+    "error": 9.966553582430038e-9,
+    "rigid": false
+  },
+  {
+    "family": "original",
+    "size": "XL",
+    "length": 0.44,
+    "span": 0.43999998467159496,
+    "error": 1.5328405045256233e-8,
+    "rigid": false
+  },
+  {
+    "family": "textured",
+    "size": "S",
+    "length": 0.19,
+    "span": 0.18999997592718695,
+    "error": 2.4072813048503505e-8,
+    "rigid": false
+  },
+  {
+    "family": "textured",
+    "size": "M",
+    "length": 0.285,
+    "span": 0.28499999336479437,
+    "error": 6.63520560717501e-9,
+    "rigid": false
+  },
+  {
+    "family": "textured",
+    "size": "L",
+    "length": 0.38,
+    "span": 0.37999998131275686,
+    "error": 1.86872431418017e-8,
+    "rigid": false
+  },
+  {
+    "family": "beads",
+    "size": "S",
+    "length": 0.25,
+    "span": 0.24999997898222145,
+    "error": 2.1017778545351362e-8,
+    "rigid": false
+  },
+  {
+    "family": "beads",
+    "size": "M",
+    "length": 0.3,
+    "span": 0.2999999866924724,
+    "error": 1.3307527579886624e-8,
+    "rigid": false
+  },
+  {
+    "family": "beads",
+    "size": "L",
+    "length": 0.4,
+    "span": 0.39999997231952567,
+    "error": 2.768047435708354e-8,
+    "rigid": false
+  },
+  {
+    "family": "beads",
+    "size": "XL",
+    "length": 0.5,
+    "span": 0.49999997286116715,
+    "error": 2.713883284766183e-8,
+    "rigid": false
+  },
+  {
+    "family": "gradient",
+    "size": "S",
+    "length": 0.31,
+    "span": 0.3099999823231956,
+    "error": 1.7676804409116897e-8,
+    "rigid": false
+  },
+  {
+    "family": "gradient",
+    "size": "M",
+    "length": 0.405,
+    "span": 0.404999970306886,
+    "error": 2.969311402312158e-8,
+    "rigid": false
+  },
+  {
+    "family": "gradient",
+    "size": "L",
+    "length": 0.53,
+    "span": 0.529999974685789,
+    "error": 2.5314211060667446e-8,
+    "rigid": false
+  },
+  {
+    "family": "silver",
+    "size": "standard",
+    "length": 1.5,
+    "span": 1.499999992906347,
+    "error": 7.093652998335642e-9,
+    "rigid": false
+  },
+  {
+    "family": "clear",
+    "size": "S",
+    "length": 0.111,
+    "span": 0.11100000480527646,
+    "error": 4.805276454522556e-9,
+    "rigid": true
+  },
+  {
+    "family": "clear",
+    "size": "M",
+    "length": 0.135,
+    "span": 0.13499997025860463,
+    "error": 2.9741395374260904e-8,
+    "rigid": true
+  },
+  {
+    "family": "clear",
+    "size": "L",
+    "length": 0.161,
+    "span": 0.16099998274636268,
+    "error": 1.725363732441032e-8,
+    "rigid": true
+  },
+  {
+    "family": "clear",
+    "size": "XL",
+    "length": 0.186,
+    "span": 0.18600000147392853,
+    "error": 1.473928534778679e-9,
+    "rigid": true
+  },
+  {
+    "family": "straight",
+    "size": "sand",
+    "length": 1,
+    "span": 0.9999999756811406,
+    "error": 2.431885937070888e-8,
+    "rigid": false
+  },
+  {
+    "family": "straight",
+    "size": "black",
+    "length": 1,
+    "span": 0.9999999756811406,
+    "error": 2.431885937070888e-8,
+    "rigid": false
+  },
+  {
+    "family": "red",
+    "size": "S",
+    "length": 0.8,
+    "span": 0.7999999818897939,
+    "error": 1.8110206112531557e-8,
+    "rigid": false
+  },
+  {
+    "family": "red",
+    "size": "M",
+    "length": 0.9,
+    "span": 0.8999999749205495,
+    "error": 2.507945051632987e-8,
+    "rigid": false
+  },
+  {
+    "family": "red",
+    "size": "L",
+    "length": 1,
+    "span": 0.9999999756811406,
+    "error": 2.431885937070888e-8,
+    "rigid": false
+  }
+]

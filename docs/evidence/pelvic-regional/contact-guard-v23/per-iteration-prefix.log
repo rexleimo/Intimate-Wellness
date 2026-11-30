@@ -1,0 +1,21 @@
+node : (node:15024) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+所在位置 行:1 字符: 1
++ node --experimental-transform-types docs/evidence/pelvic-regional/con ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:15024) Ex...nge at any time:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"completed":1,"total":301,"seconds":0.28845010000000004,"maxAdvance":0,"limit":null,"blocked":false}
+{"completed":11,"total":301,"seconds":0.2903931,"maxAdvance":0,"limit":null,"blocked":false}
+{"completed":21,"total":301,"seconds":0.29118560000000004,"maxAdvance":0,"limit":null,"blocked":false}
+{"completed":31,"total":301,"seconds":0.41094719999999996,"maxAdvance":0,"limit":null,"blocked":false}
+{"completed":41,"total":301,"seconds":0.47908939999999994,"maxAdvance":0,"limit":null,"blocked":false}
+{"completed":51,"total":301,"seconds":0.5524233999999999,"maxAdvance":0,"limit":null,"blocked":false}
+{"completed":61,"total":301,"seconds":1.5606794,"maxAdvance":0.003334809207590793,"limit":null,"blocked":false}
+{"completed":71,"total":301,"seconds":16.8861627,"maxAdvance":0.013374719422927634,"limit":null,"blocked":false}
+{"completed":81,"total":301,"seconds":45.3380297,"maxAdvance":0.024355871220952303,"limit":null,"blocked":false}
+{"completed":91,"total":301,"seconds":80.1933284,"maxAdvance":0.035807643810320894,"limit":null,"blocked":false}
+{"completed":101,"total":301,"seconds":115.66950320000001,"maxAdvance":0.04725941639968946,"limit":null,"blocked":false}
+{"completed":111,"total":301,"seconds":158.8933423,"maxAdvance":0.05824056819771414,"limit":null,"blocked":false}
+{"completed":121,"total":301,"seconds":218.9212392,"maxAdvance":0.06828047841305099,"limit":null,"blocked":false}

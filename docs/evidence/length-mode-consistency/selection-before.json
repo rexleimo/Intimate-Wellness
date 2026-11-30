@@ -1,0 +1,12 @@
+{
+  "before": {
+    "family": "clear",
+    "size": "M",
+    "total": "135 mm"
+  },
+  "after": {
+    "family": "original",
+    "size": "M",
+    "total": "290 mm"
+  }
+}

@@ -1,0 +1,22 @@
+import { solveContactTimeline } from './contact-mechanics.ts';
+import type { ContactRoute, ContactLoading, ContactProfile, ContactSettings, ContactTimeline } from './contact-types.ts';
+export type ContactRequest = { anatomy: ContactRoute } | { id: number; profile: ContactProfile; settings: ContactSettings; loading: ContactLoading };
+export type ContactReply = { id: number } & ({ timeline: ContactTimeline } | { completed: number; total: number } | { error: string });
+let anatomy: ContactRoute;
+self.addEventListener('message', ({ data }: MessageEvent<ContactRequest>) => {
+  try {
+    if ('anatomy' in data) { anatomy = data.anatomy; return; }
+    const timeline = solveContactTimeline(anatomy, data.profile, data.settings, data.loading, (completed, total) => {
+      self.postMessage({ id: data.id, completed, total } satisfies ContactReply);
+    });
+    const buffers = new Set<ArrayBuffer>();
+    for (const frame of timeline.frames) {
+      buffers.add(frame.pose.buffer as ArrayBuffer); buffers.add(frame.field.buffer as ArrayBuffer); buffers.add(frame.abdomen.buffer as ArrayBuffer);
+      if (frame.channelCenters) buffers.add(frame.channelCenters.buffer as ArrayBuffer);
+      if (frame.contactOutline) buffers.add(frame.contactOutline.buffer as ArrayBuffer);
+      if (frame.abdomenPoints) buffers.add(frame.abdomenPoints.buffer as ArrayBuffer);
+      for (const points of frame.surfacePoints?.values() ?? []) buffers.add(points.buffer as ArrayBuffer);
+    }
+    self.postMessage({ id: data.id, timeline } satisfies ContactReply, { transfer: [...buffers] });
+  } catch (cause) { if ('id' in data) self.postMessage({ id: data.id, error: cause instanceof Error ? cause.message : String(cause) } satisfies ContactReply); }
+});

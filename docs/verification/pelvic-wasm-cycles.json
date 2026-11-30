@@ -1,0 +1,207 @@
+{
+  "engine": "@dimforge/rapier3d-compat@0.21.0",
+  "result": "REJECTED",
+  "scenarios": [
+    {
+      "family": "original",
+      "size": "M",
+      "result": "REJECTED",
+      "completeCycle": false,
+      "plannedStates": 301,
+      "completedStates": 41,
+      "milliseconds": 2344.9671000000003,
+      "lastAccepted": {
+        "requested": -0.0004956268221574349,
+        "advance": -0.0004975040307378248,
+        "elapsed": 0.8541666666666671,
+        "residual": 0,
+        "gaps": {
+          "uterus": "Infinity",
+          "cervix": "Infinity",
+          "vagina": "Infinity"
+        },
+        "rodResidual": 0.00004112722213072407,
+        "strain": 0.004073639111473071,
+        "strainRatio": 0.625011530501724,
+        "volume": 0.9999204216900857,
+        "finite": true
+      },
+      "failure": {
+        "frame": 41,
+        "message": "Experimental WASM state rejected (solver): penetration 0.681 mm, rod residual 0.000014857715460609101, material ratio 0.6250103773293577",
+        "limit": "solver",
+        "state": {
+          "requested": 0.0011970000000000001,
+          "advance": 0.0011931783650801636,
+          "elapsed": 0.8750000000000004,
+          "residual": 0.0006806219768850719,
+          "gaps": {
+            "uterus": "Infinity",
+            "cervix": "Infinity",
+            "vagina": -0.0006806219768850719
+          },
+          "rodResidual": 0.000014857715460609101,
+          "strain": 0.04322751646206391,
+          "strainRatio": 0.6250103773293577,
+          "volume": 0.9999172641378428,
+          "finite": true
+        },
+        "independentGaps": {
+          "uterus": "Infinity",
+          "cervix": "Infinity",
+          "vagina": -0.0006806219768850665
+        }
+      },
+      "metrics": {
+        "backend": "rapier-wasm",
+        "setupMilliseconds": 261.569,
+        "nativeSteps": 210,
+        "completedStates": 41,
+        "maximumStepMilliseconds": 159.0349,
+        "maximumContactResidual": 0.0006806219768850719,
+        "maximumRodResidual": 0.00004283219729687172
+      },
+      "productionReady": false,
+      "unverified": [
+        "drive reaction and energy",
+        "material calibration",
+        "browser integration",
+        "whole-cycle performance target"
+      ]
+    },
+    {
+      "family": "original",
+      "size": "L",
+      "result": "REJECTED",
+      "completeCycle": false,
+      "plannedStates": 301,
+      "completedStates": 39,
+      "milliseconds": 2119.7349000000004,
+      "lastAccepted": {
+        "requested": -0.0004983323615160365,
+        "advance": -0.0004985688976275517,
+        "elapsed": 0.8125000000000003,
+        "residual": 0,
+        "gaps": {
+          "uterus": "Infinity",
+          "cervix": "Infinity",
+          "vagina": "Infinity"
+        },
+        "rodResidual": 0.000016449324995915062,
+        "strain": 0.004073639111473071,
+        "strainRatio": 0.625011530501724,
+        "volume": 0.9999204216900857,
+        "finite": true
+      },
+      "failure": {
+        "frame": 39,
+        "message": "Experimental WASM state rejected (solver): penetration 0.398 mm, rod residual 0.000025769201925621765, material ratio 0.6250064539599326",
+        "limit": "solver",
+        "state": {
+          "requested": 0.0013987507288629741,
+          "advance": 0.0013933703150386754,
+          "elapsed": 0.8333333333333337,
+          "residual": 0.0003976207362689811,
+          "gaps": {
+            "uterus": "Infinity",
+            "cervix": "Infinity",
+            "vagina": -0.0003976207362689811
+          },
+          "rodResidual": 0.000025769201925621765,
+          "strain": 0.31022712675708086,
+          "strainRatio": 0.6250064539599326,
+          "volume": 0.9998400708349715,
+          "finite": true
+        },
+        "independentGaps": {
+          "uterus": "Infinity",
+          "cervix": "Infinity",
+          "vagina": -0.0003976207362689768
+        }
+      },
+      "metrics": {
+        "backend": "rapier-wasm",
+        "setupMilliseconds": 191.78639999999996,
+        "nativeSteps": 200,
+        "completedStates": 39,
+        "maximumStepMilliseconds": 67.22429999999986,
+        "maximumContactResidual": 0.0003976207362689811,
+        "maximumRodResidual": 0.000025769201925621765
+      },
+      "productionReady": false,
+      "unverified": [
+        "drive reaction and energy",
+        "material calibration",
+        "browser integration",
+        "whole-cycle performance target"
+      ]
+    },
+    {
+      "family": "clear",
+      "size": "M",
+      "result": "REJECTED",
+      "completeCycle": false,
+      "plannedStates": 301,
+      "completedStates": 49,
+      "milliseconds": 2182.5872999999992,
+      "lastAccepted": {
+        "requested": -0.0012559999999999932,
+        "advance": -0.0012562762391759852,
+        "elapsed": 1.020833333333334,
+        "residual": 0,
+        "gaps": {
+          "uterus": "Infinity",
+          "cervix": "Infinity",
+          "vagina": "Infinity"
+        },
+        "rodResidual": 0,
+        "strain": 0.007111616853113345,
+        "strainRatio": 0.6250114597358865,
+        "volume": 0.9999188054947856,
+        "finite": true
+      },
+      "failure": {
+        "frame": 49,
+        "message": "Experimental WASM state rejected (solver): penetration 12.294 mm, rod residual 0, material ratio 0.6393613957509735",
+        "limit": "solver",
+        "state": {
+          "requested": -0.0001373316326530559,
+          "advance": -0.0000754638436168964,
+          "elapsed": 1.0416666666666672,
+          "residual": 0.012294093221762201,
+          "gaps": {
+            "uterus": "Infinity",
+            "cervix": "Infinity",
+            "vagina": -0.012294093221762201
+          },
+          "rodResidual": 0,
+          "strain": 0.7672336749011681,
+          "strainRatio": 0.6393613957509735,
+          "volume": 0.9907901009633383,
+          "finite": true
+        },
+        "independentGaps": {
+          "uterus": "Infinity",
+          "cervix": "Infinity",
+          "vagina": -0.012294093221762196
+        }
+      },
+      "metrics": {
+        "backend": "rapier-wasm",
+        "setupMilliseconds": 152.6837999999998,
+        "nativeSteps": 250,
+        "completedStates": 49,
+        "maximumStepMilliseconds": 260.08880000000045,
+        "maximumContactResidual": 0.012294093221762201,
+        "maximumRodResidual": 0
+      },
+      "productionReady": false,
+      "unverified": [
+        "drive reaction and energy",
+        "material calibration",
+        "browser integration",
+        "whole-cycle performance target"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "path": "app/pelvic-contact-solver.ts",
+    "lines": 504,
+    "sha256": "5b51767ce0711414c97c19f24c17a7c2f09d0bac01a72915473bf1a73ec0431b"
+  },
+  {
+    "path": "app/pelvic-rod-query.ts",
+    "lines": 151,
+    "sha256": "d77a1eccc60609df595f6c8d74c00a3fcfbc9cf31827571bd743989e1503797f"
+  },
+  {
+    "path": "app/pelvic-embedded-contact.ts",
+    "lines": 196,
+    "sha256": "1670c68e8c2ce045fdd6e23b3fa52304321d0123f158d7b78f680e5eda3e5a60"
+  },
+  {
+    "path": "app/pelvic-wall-contact.ts",
+    "lines": 129,
+    "sha256": "14ad94f6013b8e86d154aeb8eec991316c938a572296053cdf568681dd57b727"
+  },
+  {
+    "path": "app/pelvic-bone-query.ts",
+    "lines": 105,
+    "sha256": "676562a8cd65b7872801af2148ba35f15349cab5fab16b944efb5a9d50aa6c18"
+  },
+  {
+    "path": "app/pelvic-bone-contact.ts",
+    "lines": 50,
+    "sha256": "be368ade10171ee1e832fc1314b295e1cd065c7ca7c7f46af39fc0ac3fea0307"
+  },
+  {
+    "path": "app/contact-mechanics.ts",
+    "lines": 197,
+    "sha256": "ce3e74c72a76618fd8f48859d73f85ae6dc1460da1be30d76b7b954a2f742028"
+  },
+  {
+    "path": "app/contact-simulation.worker.ts",
+    "lines": 34,
+    "sha256": "5dd23fc879f88f84a452a0a74a84d5da534dd122b5047b0223093f3221c41f61"
+  },
+  {
+    "path": "tests/pelvic-contact.test.mjs",
+    "lines": 856,
+    "sha256": "67bcdce82936c4ff23097bd7ed30903eac8dd54741c6da692729cb658ef7b8ed"
+  }
+]

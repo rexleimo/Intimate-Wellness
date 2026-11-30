@@ -1,0 +1,22 @@
+[
+  {
+    "path": "source/nswt-embedded-v14-baseline.ts.txt",
+    "sha256": "7f8e53524bfb0c1e53ff239b0375938c99b4535f48c131061a807ac760a8c849"
+  },
+  {
+    "path": "source/nswt-embedded-bounded-candidate.ts.txt",
+    "sha256": "4f283b2ed24289af97e9e128e867375113efe994a5dd47e9e0cbf3a27cf13fe6"
+  },
+  {
+    "path": "source/nswt-rod-bounded-candidate.ts.txt",
+    "sha256": "7575b9619ed61e24f586a5d2117d218bcfeb7262330745dd645d0781df724968"
+  },
+  {
+    "path": "source/nswt-bounded-embedded-compare.mjs",
+    "sha256": "03e694ff04633a8b628eccd457e3e4bb6e966121d5cce17538f591b41df9ed87"
+  },
+  {
+    "path": "source/nswt-bounded-query-setup.py",
+    "sha256": "8bdae152a48245a598a4b4fd923cdb5649a0c027e882642f6f824658b5450c19"
+  }
+]

@@ -1,0 +1,14 @@
+(node:41816) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all 24 original profiles use bounded uterine contact without shrinking or crossing the fundal boundary (1509.8487ms)
+✔ all 24 bowel profiles keep contact constraints, finite energy and complete withdrawal (6308.0581ms)
+✔ prescribed bowel playback advances all 24 original profiles to the requested depth and withdraws (30430.5797ms)
+✔ prescribed uterus playback advances all 24 original profiles to the requested depth and withdraws (2034.0489ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 41912.138

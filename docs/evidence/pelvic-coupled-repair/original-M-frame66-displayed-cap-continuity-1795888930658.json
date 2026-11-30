@@ -1,0 +1,63 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/original-M-frame66-merit-audit-1795888333389.json",
+  "kind": "geometry-continuity diagnostic, not a frame replay",
+  "migration": "Existing side-wall and per-bone reactions preserved by sample index; new cap samples have zero warm starts; obsolete section reactions discarded.",
+  "oldCount": 41856,
+  "newCount": 44930,
+  "curves": [
+    {
+      "fraction": 0,
+      "rows": 1470,
+      "merit": 2.0750057033057962e-7,
+      "violation": 0.0000795242067444501
+    },
+    {
+      "fraction": 0.001,
+      "rows": 1470,
+      "merit": 2.0741121315206744e-7,
+      "violation": 0.00007944467913802356
+    },
+    {
+      "fraction": 0.00390625,
+      "rows": 1470,
+      "merit": 2.071522093420188e-7,
+      "violation": 0.00007921351346593874
+    },
+    {
+      "fraction": 0.005,
+      "rows": 1472,
+      "merit": 2.0705500092868583e-7,
+      "violation": 0.00007912650078652275
+    },
+    {
+      "fraction": 0.01,
+      "rows": 1470,
+      "merit": 2.0661247357848173e-7,
+      "violation": 0.00007872862534189977
+    },
+    {
+      "fraction": 0.1,
+      "rows": 1468,
+      "merit": 1.991593150766556e-7,
+      "violation": 0.00007153849202859706
+    },
+    {
+      "fraction": 0.25,
+      "rows": 1455,
+      "merit": 1.8879930107477414e-7,
+      "violation": 0.000059441442596132096
+    },
+    {
+      "fraction": 0.5,
+      "rows": 1442,
+      "merit": 1.777752868016353e-7,
+      "violation": 0.00003899481252514587
+    },
+    {
+      "fraction": 1,
+      "rows": 1486,
+      "merit": 3.6326859267613073e-7,
+      "violation": 0.00009418800076639383
+    }
+  ]
+}

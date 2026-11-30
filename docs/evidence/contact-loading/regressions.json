@@ -1,0 +1,18 @@
+[
+  {
+    "name": "shared-organs",
+    "command": [
+      "node",
+      "--experimental-transform-types",
+      "--test",
+      "tests/organ-study.test.mjs"
+    ],
+    "exitCode": 0,
+    "summary": [
+      "\u2139 tests 5",
+      "\u2139 pass 5",
+      "\u2139 fail 0",
+      "\u2139 duration_ms 237.6455"
+    ]
+  }
+]

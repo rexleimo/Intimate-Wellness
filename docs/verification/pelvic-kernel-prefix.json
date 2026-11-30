@@ -1,0 +1,26 @@
+{
+  "backend": "custom-rust-wasm-experimental",
+  "family": "original",
+  "size": "M",
+  "result": "PREFIX_ONLY",
+  "completed": 60,
+  "milliseconds": 8916.0492,
+  "kernelMilliseconds": 8714.173300000002,
+  "maximumGap": 0.0000389069024914826,
+  "peak": 0.04190434110787172,
+  "last": {
+    "index": 59,
+    "requested": 0.04190434110787172,
+    "advance": 0.04190434110787172,
+    "limit": 0,
+    "residual": 0.00001345919748128345,
+    "rodResidual": 1.176836406102666e-14,
+    "strainRatio": 0.6639537598447001,
+    "volume": 0.9997017547059853,
+    "elapsed": 1.2499999999999998,
+    "iterations": 19536,
+    "visits": 288838842,
+    "acceptedFraction": 1,
+    "displayedResidual": 0.000013460030236783424
+  }
+}

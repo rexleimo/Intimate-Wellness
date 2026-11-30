@@ -1,0 +1,71 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/clear-M-300-1795882428709.json",
+  "index": 72,
+  "seconds": 53.1101927,
+  "frame": {
+    "advance": 0.03213436734693878,
+    "inside": 0.032134367346938766,
+    "residual": 0,
+    "rodResidual": 1.3211653993039363e-14,
+    "strain": 0.7801248735705943,
+    "boneClearance": 2.459708426509648e-11,
+    "limit": null
+  },
+  "equilibrium": {
+    "converged": true,
+    "iterations": 9,
+    "maximum": 0.0000034705919297187423,
+    "stationarity": 3.8773811145608953e-7,
+    "residual": 2.7058058376348837e-11,
+    "trace": [
+      {
+        "iteration": 6,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 5.299827214405517e-7,
+        "merit": 5.298841854566423e-7,
+        "violation": 8.653507771461122e-11
+      },
+      {
+        "iteration": 7,
+        "maximum": 0.00000489576058403362,
+        "rows": 1689,
+        "primal": 3.9575225565243314e-10,
+        "dual": 9.27210914850629e-14,
+        "stationarity": 0.0000012167757658398726,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 3,
+        "bandwidth": 969,
+        "nonzeros": 82270,
+        "innerIterations": 2,
+        "energy": 5.298843029179705e-7
+      },
+      {
+        "iteration": 7,
+        "stage": "accepted",
+        "fraction": 1,
+        "initialMerit": 5.298841858546407e-7,
+        "merit": 5.298840804632011e-7,
+        "violation": 2.7058058376348837e-11
+      },
+      {
+        "iteration": 8,
+        "maximum": 0.0000034705919297187423,
+        "rows": 1689,
+        "primal": 7.690861704236604e-10,
+        "dual": 8.961554725100944e-14,
+        "stationarity": 3.8773811145608953e-7,
+        "linearConverged": true,
+        "cg": 0,
+        "factorizations": 2,
+        "bandwidth": 969,
+        "nonzeros": 82296,
+        "innerIterations": 2,
+        "energy": 5.298841176899626e-7
+      }
+    ]
+  },
+  "elapsed": 0.020833333333333037,
+  "expectedElapsed": 0.020833333333333332
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "check": "typecheck",
+    "command": "npm run check",
+    "exitCode": 0,
+    "status": "PASS",
+    "tail": [
+      "",
+      "> human-atlas@0.1.0 check",
+      "> tsc --noEmit",
+      ""
+    ]
+  },
+  {
+    "check": "lint",
+    "command": "npm run lint",
+    "exitCode": 0,
+    "status": "PASS",
+    "tail": [
+      "  99 |    const aspect=camera.aspect,mobile=el.clientWidth<768,normalDistance=mobile?Math.max(4.5,1.8*el.clientHeight/Math.max(160,el.clientHeight-350)/(2*Math.tan(T.MathUtils.degToRad(camera.fov/2)))):4;",
+      "     :          ^^^|^^",
+      "     :             `-- 'aspect' is declared here",
+      " 100 |    const reservedHeight=mobile?350:270;const availableAspect=Math.max(.35,(el.clientWidth-(mobile?40:340))/Math.max(160,el.clientHeight-reservedHeight));const atlasDistance=Math.max(packingHeight,packingWidth/availableAspect)/(2*Math.tan(T.MathUtils.degToRad(camera.fov/2)))*(el.clientHeight/Math.max(160,el.clientHeight-reservedHeight))*1.08;",
+      "     `----",
+      "  help: Consider removing this declaration.",
+      "",
+      "Found 1 warning and 0 errors.",
+      "Finished in 10ms on 78 files with 96 rules using 12 threads."
+    ]
+  },
+  {
+    "check": "focused-lint",
+    "command": "npm exec --no -- oxlint app/contact-types.ts app/contact-math.ts app/contact-anatomy.ts app/contact-profile.ts app/contact-mechanics.ts app/contact-deformation.ts app/contact-simulation.worker.ts app/use-contact-simulation.ts app/contact-viewport.ts app/contact-study.tsx app/contact-readouts.tsx app/contact-i18n.ts app/study-app.tsx app/organ-study-anatomy.ts tests/contact-mechanics.test.mjs",
+    "exitCode": 0,
+    "status": "PASS",
+    "tail": [
+      "Found 0 warnings and 0 errors.",
+      "Finished in 11ms on 15 files with 96 rules using 12 threads."
+    ]
+  },
+  {
+    "check": "contact-tests",
+    "command": "npm run test:contact",
+    "exitCode": 0,
+    "status": "PASS",
+    "tail": [
+      "✔ entry angle changes bending energy even for a thin non-contacting validation profile (13.0351ms)",
+      "ℹ tests 14",
+      "ℹ suites 0",
+      "ℹ pass 14",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 10716.7539"
+    ]
+  },
+  {
+    "check": "organ-tests",
+    "command": "npm run test:organs",
+    "exitCode": 0,
+    "status": "PASS",
+    "tail": [
+      "✔ module titles, phase labels and all organ descriptions have English translations (0.4141ms)",
+      "ℹ tests 5",
+      "ℹ suites 0",
+      "ℹ pass 5",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 225.0937"
+    ]
+  },
+  {
+    "check": "build",
+    "command": "npm run build",
+    "exitCode": 0,
+    "status": "PASS",
+    "tail": [
+      "dist/assets/pelvic-playback-ByqypdXI.js             65.79 kB │ gzip:  21.70 kB",
+      "dist/assets/index-D0Niva2i.js                      926.58 kB │ gzip: 246.39 kB",
+      "",
+      "\u001b[32m✓ built in 1.29s\u001b[39m",
+      "\u001b[33m[plugin builtin:vite-reporter] ",
+      "(!) Some chunks are larger than 500 kB after minification. Consider:",
+      "- Using dynamic import() to code-split the application",
+      "- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting",
+      "- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m"
+    ]
+  }
+]

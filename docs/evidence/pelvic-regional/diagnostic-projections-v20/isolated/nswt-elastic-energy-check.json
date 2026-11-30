@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "unconstrained global step matches implicit spring dynamics",
+      "iterations": 1,
+      "cg": 1
+    },
+    {
+      "name": "active contact matches the analytic spring and inertia reaction",
+      "iterations": 4,
+      "cg": 4
+    },
+    {
+      "name": "separated contact releases its old reaction and permits spring contraction",
+      "iterations": 43,
+      "cg": 43
+    },
+    {
+      "name": "internal elasticity lowers incremental energy without net linear impulse",
+      "iterations": 1,
+      "cg": 2
+    }
+  ]
+}

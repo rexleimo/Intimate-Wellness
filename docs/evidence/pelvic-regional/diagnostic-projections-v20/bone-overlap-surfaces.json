@@ -1,0 +1,180 @@
+{
+  "status": "CHECKED",
+  "scope": "Displayed vertices, unique edge midpoints and face centers against closed bones. Every native negative classification checked by three independent ray directions.",
+  "reports": [
+    {
+      "bone": "pubis",
+      "part": "vagina",
+      "samples": 2738,
+      "inside": 23,
+      "insideVertices": 4,
+      "insideEdges": 11,
+      "insideFaces": 8,
+      "maximumDepth": 0.0006091611509748819,
+      "independentPositiveChecks": 13,
+      "worst": [
+        {
+          "kind": "vertex",
+          "index": 269,
+          "point": [
+            -0.028226574882864952,
+            0.7642684578895569,
+            -0.06342396885156631
+          ],
+          "depth": 0.0006091611509748819
+        },
+        {
+          "kind": "edge",
+          "index": "42/55",
+          "point": [
+            -0.015110349748283625,
+            0.7694555819034576,
+            -0.055714335292577744
+          ],
+          "depth": 0.0005915387603871019
+        },
+        {
+          "kind": "face",
+          "index": 236,
+          "point": [
+            -0.025621252134442333,
+            0.7786373297373453,
+            -0.06268541018168132
+          ],
+          "depth": 0.00046470862443485347
+        },
+        {
+          "kind": "face",
+          "index": 198,
+          "point": [
+            -0.006884745011727015,
+            0.7716319958368938,
+            -0.05299166589975357
+          ],
+          "depth": 0.0004299538464384964
+        },
+        {
+          "kind": "edge",
+          "index": "270/283",
+          "point": [
+            -0.01572949532419443,
+            0.7694506645202637,
+            -0.053871432319283485
+          ],
+          "depth": 0.0004217760324770997
+        },
+        {
+          "kind": "edge",
+          "index": "66/67",
+          "point": [
+            -0.01703916396945715,
+            0.7820770740509033,
+            -0.05576293356716633
+          ],
+          "depth": 0.0004206555689734601
+        },
+        {
+          "kind": "vertex",
+          "index": 66,
+          "point": [
+            -0.021849405020475388,
+            0.781834602355957,
+            -0.057564787566661835
+          ],
+          "depth": 0.00040592522641577666
+        },
+        {
+          "kind": "face",
+          "index": 185,
+          "point": [
+            -0.02717037436862787,
+            0.7673343817392984,
+            -0.06802190840244293
+          ],
+          "depth": 0.00040416585471012836
+        }
+      ]
+    },
+    {
+      "bone": "pubis",
+      "part": "cervix",
+      "samples": 5830,
+      "inside": 0,
+      "insideVertices": 0,
+      "insideEdges": 0,
+      "insideFaces": 0,
+      "maximumDepth": 0,
+      "independentPositiveChecks": 4,
+      "worst": []
+    },
+    {
+      "bone": "pubis",
+      "part": "uterus",
+      "samples": 23476,
+      "inside": 0,
+      "insideVertices": 0,
+      "insideEdges": 0,
+      "insideFaces": 0,
+      "maximumDepth": 0,
+      "independentPositiveChecks": 150,
+      "worst": []
+    },
+    {
+      "bone": "sacrum",
+      "part": "vagina",
+      "samples": 2738,
+      "inside": 2,
+      "insideVertices": 0,
+      "insideEdges": 1,
+      "insideFaces": 1,
+      "maximumDepth": 0.0006410109814391474,
+      "independentPositiveChecks": 6,
+      "worst": [
+        {
+          "kind": "face",
+          "index": 763,
+          "point": [
+            -0.009977380745112896,
+            0.9018466671307881,
+            -0.09071854501962662
+          ],
+          "depth": 0.0006410109814391474
+        },
+        {
+          "kind": "edge",
+          "index": "412/413",
+          "point": [
+            -0.01317870570346713,
+            0.9020988345146179,
+            -0.09282682463526726
+          ],
+          "depth": 0.00041892621725437624
+        }
+      ]
+    },
+    {
+      "bone": "sacrum",
+      "part": "cervix",
+      "samples": 5830,
+      "inside": 0,
+      "insideVertices": 0,
+      "insideEdges": 0,
+      "insideFaces": 0,
+      "maximumDepth": 0,
+      "independentPositiveChecks": 37,
+      "worst": []
+    },
+    {
+      "bone": "sacrum",
+      "part": "uterus",
+      "samples": 23476,
+      "inside": 0,
+      "insideVertices": 0,
+      "insideEdges": 0,
+      "insideFaces": 0,
+      "maximumDepth": 0,
+      "independentPositiveChecks": 0,
+      "worst": []
+    }
+  ]
+}

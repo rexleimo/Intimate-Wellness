@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "kind": "rex.requirements-decision.v1",
+  "decisionRef": "artifact:docs/requirements/3d-health-education.md",
+  "acceptanceCriteria": [
+    "页面提供彼此独立的肛肠模块和子宫模块",
+    "肛肠模块使用有限预设参数展示相对风险机制",
+    "子宫模块使用示意位置、尺寸和路径，不提供安全插入深度",
+    "参数变化只输出相对风险与机制，不输出安全阈值或个体概率",
+    "至少一个肛肠情景完成模型加载、动画、重置和风险说明",
+    "页面展示权威来源、不确定性声明和就医信号",
+    "不收集或上传用户身体与健康数据",
+    "内部原型持续显示未经临床审核标识",
+    "WebGL或模型加载失败时提供静态降级内容"
+  ],
+  "nonGoals": [
+    "不诊断疾病或判断用户是否受伤",
+    "不预测个体损伤概率",
+    "不计算安全厘米数、安全直径或推荐尺寸",
+    "不提供异物置入或自行取出指导",
+    "不做色情内容",
+    "不在本阶段公开上线"
+  ],
+  "firstSlice": {
+    "outcome": "双模块页面骨架与肛肠单场景端到端原型可运行",
+    "verification": "构建通过；自动化测试参数映射与边界；浏览器烟雾测试模型加载、播放、重置、模块切换和移动端布局；禁用WebGL验证静态降级"
+  },
+  "observations": [
+    {
+      "kind": "change.behavior-requested",
+      "evidenceRefs": ["intent:user-goal", "artifact:docs/requirements/3d-health-education.md#目标"]
+    },
+    {
+      "kind": "change.constraint-requested",
+      "evidenceRefs": [
+        "intent:public-education",
+        "intent:relative-risk-output",
+        "artifact:docs/requirements/3d-health-education.md#核心安全边界"
+      ]
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "decisions": [
+      {
+        "id": "audience",
+        "dependsOn": [],
+        "status": "resolved",
+        "impact": "critical",
+        "rationale": "面向成年公众的健康教育，不提供个人医疗建议",
+        "evidenceRefs": [
+          "intent:public-education",
+          "artifact:docs/adr/0001-public-health-education-scope.md#决定"
+        ]
+      },
+      {
+        "id": "dual-modules",
+        "dependsOn": ["audience"],
+        "status": "resolved",
+        "impact": "critical",
+        "rationale": "肛肠和子宫解剖与风险机制不同，必须独立建模和表达",
+        "evidenceRefs": [
+          "intent:dual-modules",
+          "artifact:docs/requirements/3d-health-education.md#用户与范围"
+        ]
+      },
+      {
+        "id": "risk-output",
+        "dependsOn": ["audience", "dual-modules"],
+        "status": "resolved",
+        "impact": "critical",
+        "rationale": "只展示相对风险与机制，避免虚假精确和安全阈值承诺",
+        "evidenceRefs": [
+          "intent:relative-risk-output",
+          "artifact:docs/adr/0001-public-health-education-scope.md#背景"
+        ]
+      },
+      {
+        "id": "web-platform",
+        "dependsOn": ["audience", "dual-modules", "risk-output"],
+        "status": "resolved",
+        "impact": "critical",
+        "rationale": "首版通过浏览器访问，兼顾桌面和移动端",
+        "evidenceRefs": [
+          "intent:web-platform",
+          "artifact:docs/requirements/3d-health-education.md#用户与范围"
+        ]
+      },
+      {
+        "id": "blender-web-pipeline",
+        "dependsOn": ["web-platform"],
+        "status": "resolved",
+        "impact": "critical",
+        "rationale": "Blender制作场景和动画并导出glTF，Three.js负责Web加载与交互",
+        "evidenceRefs": [
+          "intent:blender-3d-animation",
+          "artifact:docs/requirements/3d-health-education.md#可行性依据"
+        ]
+      },
+      {
+        "id": "visual-style",
+        "dependsOn": ["audience", "dual-modules"],
+        "status": "resolved",
+        "impact": "critical",
+        "rationale": "采用半透明、非写实、非色情的医学示意风格",
+        "evidenceRefs": [
+          "intent:medical-schematic-style",
+          "artifact:docs/adr/0001-public-health-education-scope.md#决定"
+        ]
+      },
+      {
+        "id": "prototype-only",
+        "dependsOn": ["audience", "risk-output", "visual-style"],
+        "status": "resolved",
+        "impact": "critical",
+        "rationale": "当前无临床审核人，只开发内部原型；公开上线是后续门禁",
+        "evidenceRefs": [
+          "intent:prototype-first",
+          "artifact:docs/requirements/3d-health-education.md#待后续阶段处理"
+        ]
+      }
+    ],
+    "walkthroughs": {
+      "happyPath": ["artifact:docs/requirements/3d-health-education.md#正常路径"],
+      "failurePath": ["artifact:docs/requirements/3d-health-education.md#失败与边界路径"]
+    },
+    "feasibility": {
+      "status": "supported",
+      "evidenceRefs": [
+        "artifact:docs/requirements/3d-health-education.md#可行性依据",
+        "artifact:docs/adr/0001-public-health-education-scope.md#证据"
+      ]
+    },
+    "alignment": {
+      "status": "confirmed",
+      "evidenceRefs": [
+        "intent:user-goal",
+        "intent:public-education",
+        "intent:dual-modules",
+        "intent:relative-risk-output",
+        "intent:web-platform",
+        "intent:blender-3d-animation",
+        "intent:medical-schematic-style",
+        "intent:prototype-first"
+      ]
+    }
+  }
+}

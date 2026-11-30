@@ -1,0 +1,210 @@
+{
+  "assumptions": "Perpendicular rigid circular profile through a planar enclosing 12-edge rim; model strain limits, not human data.",
+  "maximumPerimeter": 0.1561152904375933,
+  "maximumInscribedRadius": 0.024276258156311247,
+  "acceptedContactTolerance": 0.0001,
+  "nominalFlexibleSamples": [
+    {
+      "size": "S",
+      "length": 0.22,
+      "interpretation": "Nominal straight-axis cross sections only; not an impossibility certificate for a bending rod.",
+      "samples": [
+        {
+          "depth": 0.05,
+          "radius": 0.011716376638613761
+        },
+        {
+          "depth": 0.08,
+          "radius": 0.013897441245639627
+        },
+        {
+          "depth": 0.1,
+          "radius": 0.01320098606628623
+        },
+        {
+          "depth": 0.12,
+          "radius": 0.015530550640074182
+        }
+      ]
+    },
+    {
+      "size": "M",
+      "length": 0.29,
+      "interpretation": "Nominal straight-axis cross sections only; not an impossibility certificate for a bending rod.",
+      "samples": [
+        {
+          "depth": 0.05,
+          "radius": 0.015925600122462327
+        },
+        {
+          "depth": 0.08,
+          "radius": 0.018486311629679442
+        },
+        {
+          "depth": 0.1,
+          "radius": 0.01841026182752757
+        },
+        {
+          "depth": 0.12,
+          "radius": 0.019676466691202994
+        }
+      ]
+    },
+    {
+      "size": "L",
+      "length": 0.36,
+      "interpretation": "Nominal straight-axis cross sections only; not an impossibility certificate for a bending rod.",
+      "samples": [
+        {
+          "depth": 0.05,
+          "radius": 0.019509992853813173
+        },
+        {
+          "depth": 0.08,
+          "radius": 0.02022053222975943
+        },
+        {
+          "depth": 0.1,
+          "radius": 0.021862356337483988
+        },
+        {
+          "depth": 0.12,
+          "radius": 0.022800209969422214
+        }
+      ]
+    },
+    {
+      "size": "XL",
+      "length": 0.44,
+      "interpretation": "Nominal straight-axis cross sections only; not an impossibility certificate for a bending rod.",
+      "samples": [
+        {
+          "depth": 0.05,
+          "radius": 0.02310576387660203
+        },
+        {
+          "depth": 0.08,
+          "radius": 0.02438654739106204
+        },
+        {
+          "depth": 0.1,
+          "radius": 0.026267681337129912
+        },
+        {
+          "depth": 0.12,
+          "radius": 0.02681937631914606
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "size": "S",
+      "length": 0.111,
+      "firstGeometricallyIncompatibleDepth": 0.09778999999999478,
+      "samples": [
+        {
+          "depth": 0.027,
+          "radius": 0.020221621835880964
+        },
+        {
+          "depth": 0.029,
+          "radius": 0.02053505386200308
+        },
+        {
+          "depth": 0.031,
+          "radius": 0.02071113913077178
+        },
+        {
+          "depth": 0.033,
+          "radius": 0.020887224165219778
+        },
+        {
+          "depth": 0.035,
+          "radius": 0.02106330943373328
+        }
+      ]
+    },
+    {
+      "size": "M",
+      "length": 0.135,
+      "firstGeometricallyIncompatibleDepth": 0.030849999999998913,
+      "samples": [
+        {
+          "depth": 0.027,
+          "radius": 0.02332000166107898
+        },
+        {
+          "depth": 0.029,
+          "radius": 0.023869630924055498
+        },
+        {
+          "depth": 0.031,
+          "radius": 0.024419259957410823
+        },
+        {
+          "depth": 0.033,
+          "radius": 0.024968889921480032
+        },
+        {
+          "depth": 0.035,
+          "radius": 0.02528653266311422
+        }
+      ]
+    },
+    {
+      "size": "L",
+      "length": 0.161,
+      "firstGeometricallyIncompatibleDepth": 0.02063999999999933,
+      "samples": [
+        {
+          "depth": 0.027,
+          "radius": 0.02713043674959049
+        },
+        {
+          "depth": 0.029,
+          "radius": 0.027695652399423752
+        },
+        {
+          "depth": 0.031,
+          "radius": 0.02826086912471873
+        },
+        {
+          "depth": 0.033,
+          "radius": 0.028826088231148215
+        },
+        {
+          "depth": 0.035,
+          "radius": 0.029391304059996026
+        }
+      ]
+    },
+    {
+      "size": "XL",
+      "length": 0.186,
+      "firstGeometricallyIncompatibleDepth": 0.018289999999999425,
+      "samples": [
+        {
+          "depth": 0.027,
+          "radius": 0.02907931318910378
+        },
+        {
+          "depth": 0.029,
+          "radius": 0.029867205536695512
+        },
+        {
+          "depth": 0.031,
+          "radius": 0.03041666778889933
+        },
+        {
+          "depth": 0.033,
+          "radius": 0.03096612840479731
+        },
+        {
+          "depth": 0.035,
+          "radius": 0.03151559160475244
+        }
+      ]
+    }
+  ]
+}

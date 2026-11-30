@@ -1,0 +1,12 @@
+{
+  "input": "docs/evidence/pelvic-coupled-repair/continuation-clear-M-1795883082840.json",
+  "variant": "current",
+  "index": 73,
+  "seconds": 60.0097969,
+  "failure": "ContactComputationError: Contact computation failed (step-timeout) at frame 73 after 60009.4 ms",
+  "equilibrium": {
+    "trace": []
+  },
+  "elapsed": 0.005208333333333259,
+  "expectedElapsed": 0.020833333333333332
+}

@@ -1,0 +1,53 @@
+{
+  "backend": "custom-rust-wasm-experimental",
+  "family": "original",
+  "size": "M",
+  "resumedFrom": "C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-kernel-log-M-100.json",
+  "result": "RESUMED_SEGMENT_COMPLETED",
+  "completed": 30,
+  "milliseconds": 42938.516599999995,
+  "kernelMilliseconds": 42709.0066,
+  "maximumGap": 0.00009313922407942071,
+  "peak": 0.23536682508097756,
+  "last": {
+    "index": 130,
+    "requested": 0.26068804664723033,
+    "advance": 0.23536676859210656,
+    "limit": 1,
+    "residual": 0.00005919905138088849,
+    "rodResidual": 7.993605777301127e-15,
+    "strainRatio": 0.9999999910832242,
+    "volume": 0.9973524951061308,
+    "elapsed": 2.7291666666666687,
+    "iterations": 5280,
+    "visits": 22163037,
+    "acceptedFraction": 0,
+    "firstTrial": [
+      0.23724148609790008,
+      0.0008487680239562846,
+      0.9999999900030438,
+      0.0000014280128069306753,
+      0
+    ],
+    "contactResiduals": [
+      0.00005919905138088849,
+      2.990973352323678e-8,
+      0
+    ],
+    "frameMilliseconds": 2943.7474999999977,
+    "displayedResidual": 0.00003248484311642319,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        -0.007885210798121989,
+        0.7438947260379791,
+        -0.05002421513199806
+      ],
+      "height": 0.0532839410007,
+      "segment": 48
+    },
+    "referenceStrainRatio": 0.9999999836507445,
+    "referenceRodResidual": 1.5210055437364645e-14,
+    "referenceVolume": 0.9973524951061308
+  }
+}

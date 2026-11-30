@@ -1,0 +1,54 @@
+{
+  "backend": "custom-rust-wasm-experimental",
+  "wasmDigest": "1201076d14bafa8ae568aa7a7b052c827ef4cd0c6f55bc40da234420355294d8",
+  "inputDigest": "d4906dff8fa0bf02a862d0743dc356033fbb5a5d30a562bba991cf2fa69e2ddc",
+  "family": "original",
+  "size": "M",
+  "result": "PREFIX_ONLY",
+  "completed": 81,
+  "milliseconds": 26125.9032,
+  "kernelMilliseconds": 25664.580800000007,
+  "maximumGap": 0.00006679873560499344,
+  "peak": 0.10637317046465886,
+  "last": {
+    "index": 80,
+    "requested": 0.10637317784256559,
+    "advance": 0.10637317046465886,
+    "limit": 0,
+    "residual": 0.00005752489945903827,
+    "rodResidual": 1.3211653993039363e-14,
+    "strainRatio": 0.8093019347004318,
+    "volume": 0.946391690869994,
+    "elapsed": 1.6874999999999982,
+    "iterations": 1984,
+    "visits": 3604021,
+    "acceptedFraction": 0.9999977707037352,
+    "firstTrial": [
+      0.10471810806649491,
+      0.00028606107080317994,
+      0.8113128348788227,
+      0.0003852311758600701,
+      0
+    ],
+    "contactResiduals": [
+      0.00005752489945903827,
+      1.0478234843507017e-7,
+      0
+    ],
+    "frameMilliseconds": 2783.5587000000014,
+    "displayedResidual": 0.000008057384612947943,
+    "worst": {
+      "part": "vagina",
+      "point": [
+        -0.026931005530059338,
+        0.7528683543205261,
+        -0.07300640270113945
+      ],
+      "height": 0.19593509538991882,
+      "segment": 165
+    },
+    "referenceStrainRatio": 0.6503868802826415,
+    "referenceRodResidual": 2.1871393585115584e-14,
+    "referenceVolume": 0.946391690869994
+  }
+}

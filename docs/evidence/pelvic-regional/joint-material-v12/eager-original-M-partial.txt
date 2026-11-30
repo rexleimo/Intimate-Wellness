@@ -1,0 +1,12 @@
+(node:53840) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"family":"original","size":"M","done":1,"ms":553.4674000000001}
+{"family":"original","size":"M","done":21,"ms":894.4116}
+{"family":"original","size":"M","done":41,"ms":1180.6578}
+{"family":"original","size":"M","done":61,"ms":53693.3364}
+{"family":"original","size":"M","done":81,"ms":360217.6294}
+{"family":"original","size":"M","done":101,"ms":509054.9358}
+{"family":"original","size":"M","done":121,"ms":509056.3921}
+{"family":"original","size":"M","done":141,"ms":509068.03489999997}
+{"family":"original","size":"M","done":161,"ms":509069.41229999997}
+{"family":"original","size":"M","done":181,"ms":509070.1294}

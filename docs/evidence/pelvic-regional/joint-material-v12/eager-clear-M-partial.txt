@@ -1,0 +1,14 @@
+(node:37080) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"family":"clear","size":"M","done":1,"ms":482.1192}
+{"family":"clear","size":"M","done":21,"ms":785.5547}
+{"family":"clear","size":"M","done":41,"ms":1024.1761000000001}
+{"family":"clear","size":"M","done":61,"ms":31422.1763}
+Debugger listening on ws://127.0.0.1:9229/56790a78-3220-4957-9d2b-ee8cd4b6c1ce
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/56790a78-3220-4957-9d2b-ee8cd4b6c1ce
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/56790a78-3220-4957-9d2b-ee8cd4b6c1ce
+For help, see: https://nodejs.org/learn/getting-started/debugging

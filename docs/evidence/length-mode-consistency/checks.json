@@ -1,0 +1,14 @@
+{
+  "check": {
+    "exitCode": 0,
+    "status": "PASS"
+  },
+  "lint": {
+    "exitCode": 0,
+    "status": "PASS"
+  },
+  "build": {
+    "exitCode": 0,
+    "status": "PASS"
+  }
+}

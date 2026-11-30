@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "default": {
+    "tip": "Vaginal fornix",
+    "lift": "24.0 mm",
+    "angle": "40.4\u00b0",
+    "outside": "188.2 mm"
+  },
+  "explicit60mmScenarioFullEntry": {
+    "total": "135 mm",
+    "inside": "135.0",
+    "lift": "60.0 mm",
+    "angle": "0.0\u00b0"
+  },
+  "renderState": {
+    "parts": {
+      "uterus": {
+        "visible": true,
+        "liftWeights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "uniformLift": 0.024
+      },
+      "cervix": {
+        "visible": true,
+        "liftWeights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "uniformLift": 0.024
+      },
+      "vagina": {
+        "visible": true,
+        "liftWeights": [
+          0.0001924442476592958,
+          0,
+          0.0003822011931333691,
+          0,
+          0.0010742702288553119
+        ],
+        "uniformLift": 0.024
+      },
+      "ovaries": {
+        "visible": true,
+        "liftWeights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "uniformLift": 0.024
+      },
+      "tubes": {
+        "visible": true,
+        "liftWeights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "uniformLift": 0.024
+      },
+      "bladder": {
+        "visible": true,
+        "liftWeights": [
+          0.14550046622753143,
+          0.14891237020492554,
+          0.15396852791309357,
+          0.1560353934764862,
+          0.1379205882549286
+        ],
+        "uniformLift": 0.024
+      },
+      "rectum": {
+        "visible": true,
+        "liftWeights": [
+          0.021532906219363213,
+          0.02348211221396923,
+          0.020921899005770683,
+          0.0219115037471056,
+          0.08549436181783676
+        ],
+        "uniformLift": 0.024
+      },
+      "sacrum": {
+        "visible": true,
+        "liftWeights": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "uniformLift": 0.024
+      }
+    },
+    "markers": [
+      "entry",
+      "fornix",
+      "external",
+      "internal",
+      "fundus"
+    ],
+    "paths": [
+      "vaginal-vault",
+      "cervical-reference"
+    ]
+  },
+  "phoneNoOverflow": true,
+  "languageKeepsState": true,
+  "pauseKeepsProgress": true,
+  "resetRestores24mm": true,
+  "recoilReturnsVault": true,
+  "disposedRendererGeometries": [
+    0,
+    0,
+    0,
+    26
+  ],
+  "disposedRendererTextures": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "errors": []
+}

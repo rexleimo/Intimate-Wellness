@@ -1,0 +1,50 @@
+(node:52192) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"family":"original","size":"M","done":1,"ms":300.33090000000004}
+{"family":"original","size":"M","done":21,"ms":538.7620000000001}
+{"family":"original","size":"M","done":41,"ms":741.7009999999999}
+{"family":"original","size":"M","done":61,"ms":17072.1967}
+{"family":"original","size":"M","done":81,"ms":131624.7617}
+Debugger listening on ws://127.0.0.1:9229/fd1a6908-8044-497c-807d-b81d6d47e384
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/fd1a6908-8044-497c-807d-b81d6d47e384
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/fd1a6908-8044-497c-807d-b81d6d47e384
+For help, see: https://nodejs.org/learn/getting-started/debugging
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/fd1a6908-8044-497c-807d-b81d6d47e384
+For help, see: https://nodejs.org/learn/getting-started/debugging
+{"family":"original","size":"M","done":101,"ms":399392.38149999996}
+{"family":"original","size":"M","done":121,"ms":399395.5965}
+{"family":"original","size":"M","done":141,"ms":399396.67209999997}
+{"family":"original","size":"M","done":161,"ms":399398.595}
+{"family":"original","size":"M","done":181,"ms":399399.6773}
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/fd1a6908-8044-497c-807d-b81d6d47e384
+For help, see: https://nodejs.org/learn/getting-started/debugging
+{"family":"original","size":"M","done":201,"ms":706397.8785}
+{"family":"original","size":"M","done":221,"ms":788837.7051}
+{"family":"original","size":"M","done":241,"ms":795572.1667000001}
+{"family":"original","size":"M","done":261,"ms":796809.3904}
+{"family":"original","size":"M","done":281,"ms":797080.3865}
+{"family":"original","size":"M","done":301,"ms":797271.8263000001}
+Debugger listening on ws://127.0.0.1:9229/b920ae90-3a70-4ca5-a7ac-df90fef865f2
+For help, see: https://nodejs.org/learn/getting-started/debugging
+{"variant":"adaptive","family":"original","size":"M","ms":814432.4253,"finishes":0,"elapsed":6.270833333333409,"maxAdvance":0.11414780660835763,"peakFrame":83,"inside":0,"wallMoved":false,"solverFrames":[83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,193]}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: peak contact must not be a numerical failure
+    at file:///C:/Users/Administrator/AppData/Local/Temp/opencode/nswt-transfer-cycle.mjs:30:8 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'solver',
+  expected: 'solver',
+  operator: 'notStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.16.0

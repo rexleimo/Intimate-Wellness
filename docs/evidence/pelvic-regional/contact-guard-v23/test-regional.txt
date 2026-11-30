@@ -1,0 +1,31 @@
+(node:48120) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pelvic wall bone contact pushes an inside sample out and releases after separation (16.7479ms)
+✔ pelvic volume elasticity resists compression without creating net linear momentum (1.2292ms)
+✔ pelvic embedded support transfers equal and opposite corrections to surrounding tissue (0.3466ms)
+✔ pelvic regional bulk transmits wall loading to the atlas abdomen and stays at rest without loading (137.0523ms)
+✔ pelvic fornices surround the cervical collar and share identical rest geometry with the solver (7.0438ms)
+✔ pelvic finite cervical face blocks crossing while its edge permits lateral forniceal contact (1.8349ms)
+✔ pelvic wall thickness stays outside the prop at the recorded forniceal bend (80.2686ms)
+✔ pelvic wall contact gradients include the deformed thickness and constrained entrance (5.4376ms)
+✔ pelvic wall broadphase retains every displayed sample inside the contact halo (48.6273ms)
+✔ pelvic wall outer contact preserves force and bending moment on its supporting sheet (4.3502ms)
+✔ pelvic apical body carries cervical loading to a deformable uterine surface without prescribing translation (327.8117ms)
+✔ pelvic apical surface and anatomical reference embedding preserves a rigid rotation of its solid cage (225.75ms)
+✔ pelvic anatomical references preserve atlas rest coordinates and survive frame transfer (356.9736ms)
+✔ pelvic embedded organ contact loads its displayed surface and reciprocal solid bindings (2.6065ms)
+✔ pelvic embedded extrapolation retains signed contact weights and conservative motion bounds (0.636ms)
+✔ pelvic embedded queries reuse geometry while honoring in-place profile changes (0.4508ms)
+✔ pelvic embedded spatial tree preserves exhaustive sample order, coordinates and multipliers (9.393ms)
+✔ pelvic open entrance preserves a planar rim without triangles covering its center (1.2274ms)
+✔ pelvic open entrance polygon has the geometric inradius implied by its material perimeter (0.4188ms)
+✔ pelvic open entrance rejects proven rigid material incompatibility without losing frame time (366.0266ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3159.0118
+PROCESS_EXIT_CODE=0

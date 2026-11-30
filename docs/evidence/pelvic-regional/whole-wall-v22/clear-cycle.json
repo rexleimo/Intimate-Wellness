@@ -1,0 +1,69 @@
+{
+  "family": "clear",
+  "size": "M",
+  "status": "PASS",
+  "seconds": 388.7237936,
+  "frames": 301,
+  "maxAdvance": 0.08861528762064178,
+  "peakFrame": 106,
+  "peakStrain": 1.1804744482409864,
+  "peakResidual": 0.00004497828673334994,
+  "abdomenPeak": 0.0008485917933285236,
+  "bulgePeak": 0.0008485917933285236,
+  "finalInside": 0,
+  "finalWallAtRest": true,
+  "failures": [],
+  "surfaceChecks": [
+    {
+      "index": 50,
+      "advance": 0.0010102040816326562,
+      "wall": -9.850022231801953e-7,
+      "cervix": null,
+      "uterus": null
+    },
+    {
+      "index": 75,
+      "advance": 0.03702104591836734,
+      "wall": -0.0000023685805098233592,
+      "cervix": null,
+      "uterus": null
+    },
+    {
+      "index": 100,
+      "advance": 0.07963265306122448,
+      "wall": -0.0000033235165413508794,
+      "cervix": 0.00004832627810068442,
+      "uterus": null
+    },
+    {
+      "index": 125,
+      "advance": 0.08861528762064178,
+      "wall": -7.442255233261474e-8,
+      "cervix": -7.44028751248349e-8,
+      "uterus": 0.0013638283330028762
+    },
+    {
+      "index": 106,
+      "advance": 0.08861528762064178,
+      "wall": -0.0000050190281626893984,
+      "cervix": 2.370304733219364e-8,
+      "uterus": 0.00408176892973189
+    },
+    {
+      "index": 160,
+      "advance": 0.08861528762064178,
+      "wall": -7.442255233261474e-8,
+      "cervix": -7.44028751248349e-8,
+      "uterus": 0.0013638283330028762
+    },
+    {
+      "index": 215,
+      "advance": 0.035307643810320886,
+      "wall": -5.287644345708387e-7,
+      "cervix": null,
+      "uterus": null
+    }
+  ],
+  "foldCircumference": 0.08156709305067325,
+  "materialPerimeter": 0.09107533746377795
+}

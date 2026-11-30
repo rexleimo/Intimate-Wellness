@@ -1,0 +1,112 @@
+{
+  "family": "clear",
+  "size": "M",
+  "length": 0.135,
+  "rigid": true,
+  "seconds": 656.2715979,
+  "maxAdvance": 0.08861528762064178,
+  "peakFrame": 106,
+  "finalInside": 0,
+  "finalAbdomenDisplacement": 2.6925978682353452e-8,
+  "numericalFailures": [],
+  "surfaceChecks": [
+    {
+      "index": 50,
+      "advance": 0.0010102040816326562,
+      "residual": 0.000001050367606277719,
+      "limit": null,
+      "wallGap": -9.850022231801953e-7,
+      "cervixGap": null,
+      "uterusGap": null
+    },
+    {
+      "index": 60,
+      "advance": 0.01391836734693878,
+      "residual": 6.418476861114186e-17,
+      "limit": null,
+      "wallGap": -2.5158735048394498e-8,
+      "cervixGap": null,
+      "uterusGap": null
+    },
+    {
+      "index": 70,
+      "advance": 0.028938775510204084,
+      "residual": 4.984734341059727e-7,
+      "limit": null,
+      "wallGap": -3.9898262205184665e-7,
+      "cervixGap": null,
+      "uterusGap": null
+    },
+    {
+      "index": 106,
+      "advance": 0.08861528762064178,
+      "residual": 0.000005027175460116384,
+      "limit": null,
+      "wallGap": -0.0000050190281626893984,
+      "cervixGap": 2.370304733219364e-8,
+      "uterusGap": 0.00408176892973189
+    },
+    {
+      "index": 160,
+      "advance": 0.08861528762064178,
+      "residual": 1.1238117961220873e-7,
+      "limit": null,
+      "wallGap": -7.838811344820784e-8,
+      "cervixGap": -8.094723176824137e-8,
+      "uterusGap": 0.0013584226379551676
+    },
+    {
+      "index": 191,
+      "advance": 0.08848905512009894,
+      "residual": 1.3103327896335504e-7,
+      "limit": null,
+      "wallGap": -1.0161671104222392e-7,
+      "cervixGap": -1.5951038432118758e-7,
+      "uterusGap": 0.0013566495062117632
+    },
+    {
+      "index": 215,
+      "advance": 0.035307643810320886,
+      "residual": 5.531620615902011e-7,
+      "limit": null,
+      "wallGap": -5.293300419408065e-7,
+      "cervixGap": null,
+      "uterusGap": null
+    },
+    {
+      "index": 240,
+      "advance": -0.018,
+      "residual": 0,
+      "limit": null,
+      "wallGap": null,
+      "cervixGap": null,
+      "uterusGap": null
+    },
+    {
+      "index": 300,
+      "advance": -0.018,
+      "residual": 0,
+      "limit": null,
+      "wallGap": null,
+      "cervixGap": null,
+      "uterusGap": null
+    }
+  ],
+  "checks": {
+    "completeFrameCount": true,
+    "noNumericalFailure": true,
+    "noFirstContactBoundary": true,
+    "withdrawalMonotonic": true,
+    "acceptedContact": true,
+    "acceptedMaterial": true,
+    "finiteFrames": true,
+    "actualEntry": true,
+    "fullWithdrawal": true,
+    "wallRebound": true,
+    "abdomenRebound": true,
+    "displayedSurface": true,
+    "rigidLength": true,
+    "rigidOrientation": true
+  },
+  "status": "PASS"
+}

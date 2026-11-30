@@ -1,0 +1,31 @@
+(node:40564) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ vaginal prop path ends in the posterior vault while the cervical and fundal reference stays separate (0.9978ms)
+✔ vaginal shape metrics distinguish a global axis turn from a local tight bend (0.4063ms)
+✔ uterine channel crosses actual vaginal, external-os and internal-os landmarks and ends inside the fundus (0.3174ms)
+✔ membrane reaction is the derivative of elastic potential energy in SI units (0.1977ms)
+✔ contact projection prevents penetration and damped free response returns tissue to rest (0.2771ms)
+✔ drive force, friction, stiffness and entry angle change the computed state (145.2474ms)
+✔ rigid clear geometry uses a single orthonormal transform at every ring (32.2997ms)
+✔ an unobstructed thin validation profile reaches the closed fundal boundary and cannot cross it (33.4189ms)
+✔ uncontacted uterine tissue stays at rest while a loaded vaginal wall displaces the nearby bladder (155.3847ms)
+✔ bowel shares the same solver, while neighboring tissue and fixed bone use distinct coupling (556.4034ms)
+✔ a 30 mm one-metre prop follows the illustrated route into the small bowel and drives abdominal recoil (2932.3728ms)
+✔ force-limited contact retains the ileocecal boundary while the small bowel continuation remains illustrative (1164.7738ms)
+✔ stored tissue energy follows the rendered wall during unloading and resistance components reconstruct reaction (19.8803ms)
+✔ a rigid shaft tests its actual axis against curved sections beyond the flexible arc cutoff (0.6008ms)
+✔ rigid axial overlap alone cannot contact a distant bowel section (0.3315ms)
+✔ all four short rigid props preserve their length and only contact sections within their finite volume (6964.7791ms)
+✔ abdominal rendering uses explicit scale without changing model offsets and keeps the legacy default (3.7144ms)
+✔ energy gradient uses the actual one-sided interval at the closed route endpoint (2.132ms)
+✔ entry angle changes bending energy even for a thin non-contacting validation profile (16.8496ms)
+✔ prescribed advance continues beyond the force stop and treats drive as a reference (254.5474ms)
+✔ repeated force targets keep a stable stop while reversing still releases the prop (74.2137ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14552.5551

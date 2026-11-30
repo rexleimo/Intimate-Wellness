@@ -1,0 +1,6 @@
+pyuipc==0.0.30
+gmsh==4.15.2
+numpy==2.5.5
+scipy==1.18.1
+ipctk==1.6.1
+meshpy==2026.1.1

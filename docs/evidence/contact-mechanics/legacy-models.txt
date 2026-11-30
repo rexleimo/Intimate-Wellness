@@ -1,0 +1,24 @@
+✔ route follows shared anatomical junctions from the estimated entry to the terminal ileum (3.8738ms)
+✔ reference distance follows matched bowel openings and places the 1.5 m point inside the original ileum mesh (230.1153ms)
+✔ the eight visible route labels share the scene colors and neighboring colon segments stay distinct (0.332ms)
+✔ the visible anal canal joins the entrance rim to the rectal junction and follows the live opening (6.7551ms)
+✔ the kneeling silhouette meets both sides of the live entrance without drawing across it (24.5603ms)
+✔ the sacrum and coccyx project inside the back line in the default side view (52.1787ms)
+✔ the abdomen framing centers the displayed anatomy with margins in both posture presets (50.0437ms)
+✔ all four Blender meshes retain dimensions, pigment, and base and tip vertices (0.453ms)
+✔ the textured models use the photographed dimensions and retain the model bend constraints (3274.6566ms)
+✔ bead molds match the chart and move through the existing simulation (4364.5905ms)
+✔ gradient molds match the two marked shaft diameters and the separate base width (3729.3364ms)
+✔ the extended catalog matches the ten photographed options and keeps unknown measurements empty (82.2377ms)
+✔ extended total lengths and the route constraint stay consistent throughout playback (3086.508ms)
+✔ the silver rod follows the reference anatomy to its travel limit and returns to its starting pose (1069.1314ms)
+✔ close-up framing keeps the clear XL base and tip inside both camera presets throughout playback (767.8232ms)
+✔ every catalog option has a static WebP preview (193.4857ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19348.8515
