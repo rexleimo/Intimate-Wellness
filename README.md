@@ -1,16 +1,10 @@
 ﻿# 体内风险 · 3D 解剖碰撞原型
 
-> 当前重建入口（2026-11-29）：用户要求放弃此前路线、从零建模。新版本位于 [models/pelvic-rebuild](models/pelvic-rebuild/README.md)，包含新 CAD 实体、GPU 接触场景、Blender 文件及独立查看器。运行 `node models/pelvic-rebuild/serve.mjs`，打开 <http://127.0.0.1:3027>，点击播放。原款 S 的完整管壁进退演示已发布：962 帧、7.3 秒，连续几何、分区应变/恢复、实际显示坐标及桌面/手机完整播放检查通过。该验收只覆盖当前原款 S 演示，材料/支撑校准、其他规格和收敛验证仍开放。下面的 `pelvic-independent` 和旧网页记录均为历史路线。
-
-> 外形修订依据用户提供的四张解剖参考图；当前入口修订为 `closed-wall-entry-03`。静态 Blender 保留完整解剖与剖面集合，动画默认显示完整环形管壁、接触近景及可切换全景。[模型记录](models/pelvic-rebuild/APPEARANCE.md) · [当前动态证据](models/pelvic-rebuild/CLOSED_WALL.md)。
+> 2026-11-30：按用户要求撤销两套独立盆腔子工程，保留当前主应用。统一入口使用下方 `npm run dev`（3016）；原子工程的 3027/3028 查看器已停用。历史研究与验收记录仅用于追溯，不作为继续开发子工程的指令。见 [撤销记录](docs/adr/0016-retire-pelvic-subprojects.md)。
 
 基于 Human Reference Atlas 参考解剖的肠道、子宫道具接触学习原型。两个模块共用原尺寸道具、控制和数值读数。
 
 > 内部原型，未经临床审核。当前接触模式为带明确假设的降阶力学计算，尚未由人体实测参数或试验校准。
-
-> 最新状态（2026-11-29）：旧盆腔模型的受载几何检查发现自交，完整推进失败；该修补路线已停止。用户要求的独立重建位于 [models/pelvic-independent](models/pelvic-independent/README.md)，使用自己的尺寸参数、完整厚壁实体网格和独立仿真入口。静止建模已有文件与检查，完整推进、保持、撤出和自然恢复尚未验收，尚未接入页面；网页服务保持关闭。见 [最新进度与失败证据](docs/evidence/pelvic-coupled-repair/authored-model-progress-2026-11-29.md)。下方应用能力记录描述旧程序，不代表新模型通过验收。
-
-> 独立模型续作：SOFA 候选已通过完整组织施力—恢复和低载荷接触—撤载检查，并定位压缩状态下的阻尼注能缺陷。较大载荷接触仍失败，整体未验收。见 [候选配置与本轮证据](docs/evidence/pelvic-coupled-repair/sofa-contact-candidate-2026-11-29.md)。
 
 ## 当前能力
 

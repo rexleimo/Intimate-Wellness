@@ -1,5 +1,13 @@
 ﻿# 项目上下文
 
+## 当前指令（2026-11-30，优先于下方历史）
+
+用户要求撤销所有独立盆腔子工程版本，保留当前主应用。`models/pelvic-independent` 与 `models/pelvic-rebuild` 已从工作区撤下，不再运行、恢复或开发这些子工程及其 3027/3028 查看器。
+
+主应用以 Git 初始快照 `6fca3e37d` 为保留基线，入口为 `npm run dev`（3016）。本地只有该初始提交，未找到可单独指认的 merge 提交；撤销不修改主应用源码、资源或依赖。边界见 `docs/adr/0016-retire-pelvic-subprojects.md`。
+
+## 历史记录（已被当前指令覆盖）
+
 > 2026-11-30 最新：offset50-main03已1800s外部超时，17保存状态到.546821209s/原生分段曲线手柄25.2320653495mm，全部独立物理门通过（swept10nm/端点无交/正J/区域strain/hard点/handle），峰值组织位移仅.0124295302mm、minJ.997617485、maxUtil.0132411673，非完整.55s区间或动画验收。最新检查点在step16保存，下一step17/.546902s迭代被截断不取用。真实rest/last×4视图已捕获并看last-entry，零页面错；解剖缺项不变。
 >
 > 当前唯一物理后台为隔离续算`first-contact-offset50-resume-main04`，shell `sh_22b8caba8001OtXzLHSb51gsow`/PID64340；命令`node models/pelvic-rebuild/run.mjs resume_febio_entry.py --source first-contact-offset50-main03 --label first-contact-offset50-resume-main04 --timeout 7200`。source/几何/prop/nativeXML/binary/末记录与dmp marker先验通过；复制6个native文件逐个SHA校验，source目录保留。checkpoint SHA1b48f01ab20148bedea0d29f9785fda41895f61bdb279ac10297d03f2ef12b7f；实际原生日志已确认Restarting from time .546821。目标仍.55s，不重算前段、无物理/门放松，只增加外部运行时限。结束还要全轨迹独立检查、源artifact未变、prefix精确未变及native重启时间检查。等自动通知，勿轮询/重复。新resume脚本归档在run/sources；旧失败main02 dmp仍不可用。
@@ -160,4 +168,3 @@
 - 当前整壁材料与制备优化：`docs/adr/0012-whole-wall-contact-preparation.md`、`docs/verification/pelvic-regional-contact.md`。
 - 当前盆腔区域机制：`docs/adr/0010-pelvic-regional-contact.md`；逐迭代壁面候选检测：`docs/adr/0011-pelvic-contact-candidate-refresh.md`；阴道壁—骨骼接触：`docs/adr/0012-pelvic-wall-bone-contact.md`；机制示意改方法：`docs/adr/0013-pelvic-mechanism-illustration.md`。
 - 历史四模块扩展（已被后续用户要求取代）：`docs/requirements/organ-study-expansion.md`、`docs/adr/0004-independent-organ-studies.md`
-
