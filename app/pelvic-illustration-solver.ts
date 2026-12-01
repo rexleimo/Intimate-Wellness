@@ -1,5 +1,6 @@
 import { add, clamp, cross, dot, length, mix, mul, sub, unit } from './contact-math.ts';
 import { entranceDirection, profileRadius } from './contact-profile.ts';
+import { smoothstep } from './pelvic-illustration-mesh.ts';
 import type {
   ContactFrame,
   ContactLoading,
@@ -27,11 +28,6 @@ const CANAL_SAMPLES = 32;
 const PHYSIOLOGICAL_VAULT_LIMIT = 0.143;
 
 type PathNode = { point: V3; tangent: V3; normal: V3; arc: number; curvature: number };
-
-function smoothstep(edge0: number, edge1: number, x: number) {
-  const t = clamp((x - edge0) / Math.max(1e-9, edge1 - edge0));
-  return t * t * (3 - 2 * t);
-}
 
 function membraneEnergy(displacement: number, radius: number, stiffness: number) {
   const s = displacement / radius;

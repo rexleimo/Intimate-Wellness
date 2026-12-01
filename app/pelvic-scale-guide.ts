@@ -87,8 +87,10 @@ export function createPelvicScaleGuide(anatomy: ContactAnatomy) {
     opacity: 0.42,
     depthWrite: false,
   });
+  const dashedLoopGeos: T.BufferGeometry[] = [];
   const addDashedLoop = (pts: T.Vector3[]) => {
     const geo = new T.BufferGeometry().setFromPoints(pts);
+    dashedLoopGeos.push(geo);
     const line = new T.Line(geo, dashedMat);
     line.computeLineDistances();
     line.renderOrder = 4;
@@ -174,8 +176,10 @@ export function createPelvicScaleGuide(anatomy: ContactAnatomy) {
 
   // 4. Clean projected sprite badges anchored on the open right edge with thin leader lines
   const labelGeo = new T.Sprite().geometry.clone();
+  const dotGeo = new T.SphereGeometry(0.0022, 10, 8);
   const makeBadge = (color: string) => {
-    const dot = new T.Mesh(new T.SphereGeometry(0.0022, 10, 8), new T.MeshBasicMaterial({ color, depthTest: false }));
+    const dotMat = new T.MeshBasicMaterial({ color, depthTest: false });
+    const dot = new T.Mesh(dotGeo, dotMat);
     dot.renderOrder = 9;
     group.add(dot);
     const mat = new T.SpriteMaterial({ depthTest: false, transparent: true, sizeAttenuation: false });
@@ -191,7 +195,7 @@ export function createPelvicScaleGuide(anatomy: ContactAnatomy) {
     leader.renderOrder = 8;
     leader.frustumCulled = false;
     group.add(leader);
-    return { dot, sprite, leader, color, text: '' };
+    return { dot, dotMat, sprite, leader, color, text: '' };
   };
 
   const vaultBadge = makeBadge('#f5b15c');
@@ -227,6 +231,8 @@ export function createPelvicScaleGuide(anatomy: ContactAnatomy) {
   let lastVaultMm = -1;
   let lastPropMm = -1;
   let lastLang: StudyLanguage | undefined;
+  const tmpProj = new T.Vector3();
+  const tmpEdge = new T.Vector3();
 
   return {
     group,
@@ -285,23 +291,25 @@ export function createPelvicScaleGuide(anatomy: ContactAnatomy) {
       const anchorX = width - 12;
       let prevY = 10;
       for (const item of activeBadges) {
-        const projected = item.dot.position.clone().project(camera);
-        let sy = (1 - projected.y) * height / 2;
+        tmpProj.copy(item.dot.position).project(camera);
+        let sy = (1 - tmpProj.y) * height / 2;
         sy = T.MathUtils.clamp(sy, prevY + badgeH / 2, height * 0.42);
         prevY = sy + badgeH / 2 + 6;
         item.sprite.scale.set(badgeW * scale, badgeH * scale, 1);
-        item.sprite.position.set(anchorX * 2 / width - 1, 1 - sy * 2 / height, projected.z).unproject(camera);
-        const leftEdge = new T.Vector3((anchorX - badgeW) * 2 / width - 1, 1 - sy * 2 / height, projected.z).unproject(camera);
+        item.sprite.position.set(anchorX * 2 / width - 1, 1 - sy * 2 / height, tmpProj.z).unproject(camera);
+        tmpEdge.set((anchorX - badgeW) * 2 / width - 1, 1 - sy * 2 / height, tmpProj.z).unproject(camera);
         const lp = item.leader.geometry.getAttribute('position') as T.BufferAttribute;
         lp.setXYZ(0, item.dot.position.x, item.dot.position.y, item.dot.position.z);
-        lp.setXYZ(1, leftEdge.x, leftEdge.y, leftEdge.z);
+        lp.setXYZ(1, tmpEdge.x, tmpEdge.y, tmpEdge.z);
         lp.needsUpdate = true;
       }
     },
     dispose() {
       labelGeo.dispose();
+      dotGeo.dispose();
       shellGeo.dispose();
       shellMat.dispose();
+      for (const geo of dashedLoopGeos) geo.dispose();
       dashedMat.dispose();
       rulerGeo.dispose();
       rulerMat.dispose();
@@ -311,6 +319,7 @@ export function createPelvicScaleGuide(anatomy: ContactAnatomy) {
       vaultTieMat.dispose();
       fundusTickGeo.dispose();
       for (const b of [vaultBadge, gravidBadge, torsoBadge]) {
+        b.dotMat.dispose();
         b.sprite.material.map?.dispose();
         b.sprite.material.dispose();
         b.leader.geometry.dispose();

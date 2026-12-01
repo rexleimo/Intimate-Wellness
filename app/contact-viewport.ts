@@ -215,6 +215,7 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
   controls.addEventListener('change', draw); controls.addEventListener('start', cancelReset);
   const contextLost = (event: Event) => { event.preventDefault(); lost = true; cancelReset(); onInterrupted(); };
   renderer.domElement.addEventListener('webglcontextlost', contextLost); fit();
+  let lastAppearanceKey = '';
   return {
     update(next: View) {
       if (lost || disposed) return;
@@ -228,10 +229,19 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
       if (next.frame.channelCenters) {
         const positions = routeLine.geometry.getAttribute('position') as T.BufferAttribute;
         const centers = next.frame.channelCenters, last = centers.length / 3 - 1;
-        anatomy.stations.forEach((_station, index) => {
-          const coordinate = index / (anatomy.stations.length - 1) * last, before = Math.min(last - 1, Math.floor(coordinate)), fraction = coordinate - before;
-          positions.setXYZ(index, ...[0, 1, 2].map(axis => centers[before * 3 + axis] * (1 - fraction) + centers[(before + 1) * 3 + axis] * fraction) as [number, number, number]);
-        });
+        const stationCount = anatomy.stations.length;
+        for (let index = 0; index < stationCount; index++) {
+          const coordinate = index / (stationCount - 1) * last;
+          const before = Math.min(last - 1, Math.floor(coordinate));
+          const fraction = coordinate - before;
+          const i0 = before * 3, i1 = i0 + 3, inv = 1 - fraction;
+          positions.setXYZ(
+            index,
+            centers[i0] * inv + centers[i1] * fraction,
+            centers[i0 + 1] * inv + centers[i1 + 1] * fraction,
+            centers[i0 + 2] * inv + centers[i1 + 2] * fraction,
+          );
+        }
         positions.needsUpdate = true; routeLine.computeLineDistances();
       }
       if (next.frame.pelvicState && next.frame.pelvicState !== previousPelvicState) {
@@ -337,14 +347,18 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
       tip.position.fromArray(next.frame.pose, next.frame.pose.length - 9); tip.visible = next.frame.inside > 0;
       pathGroup.visible = next.path;
       abdomen?.update(next.frame.abdomen, next.frame.bulge, next.xray, next.showAbdomen, next.abdomenScale, next.frame.abdomenPoints);
-      for (const { part, mesh } of walls) {
-        mesh.visible = !part.context || next.context;
-        const pelvicCutOpaque = isPelvicIllustration && next.cutaway && !part.context;
-        mesh.material.opacity = part.context ? (isPelvicIllustration && next.cutaway ? 0.14 : 0.17) : pelvicCutOpaque ? (next.selected === part.id ? 0.96 : 0.84) : next.xray ? next.selected === part.id ? 0.87 : 0.56 : 1;
-        mesh.material.depthWrite = (!next.xray && !part.context) || pelvicCutOpaque;
-        mesh.material.emissive.set(next.selected === part.id ? '#523b27' : '#000000');
-        const clipped = next.cutaway && (!part.context || (isPelvicIllustration && ['bladder', 'rectum'].includes(part.id)));
-        if ((mesh.material.clippingPlanes?.length ?? 0) !== (clipped ? 1 : 0)) { mesh.material.clippingPlanes = clipped ? [section] : []; mesh.material.needsUpdate = true; }
+      const appearanceKey = `${Number(next.xray)}|${Number(next.context)}|${Number(next.cutaway)}|${next.selected ?? ''}`;
+      if (appearanceKey !== lastAppearanceKey) {
+        lastAppearanceKey = appearanceKey;
+        for (const { part, mesh } of walls) {
+          mesh.visible = !part.context || next.context;
+          const pelvicCutOpaque = isPelvicIllustration && next.cutaway && !part.context;
+          mesh.material.opacity = part.context ? (isPelvicIllustration && next.cutaway ? 0.14 : 0.17) : pelvicCutOpaque ? (next.selected === part.id ? 0.96 : 0.84) : next.xray ? next.selected === part.id ? 0.87 : 0.56 : 1;
+          mesh.material.depthWrite = (!next.xray && !part.context) || pelvicCutOpaque;
+          mesh.material.emissive.set(next.selected === part.id ? '#523b27' : '#000000');
+          const clipped = next.cutaway && (!part.context || (isPelvicIllustration && ['bladder', 'rectum'].includes(part.id)));
+          if ((mesh.material.clippingPlanes?.length ?? 0) !== (clipped ? 1 : 0)) { mesh.material.clippingPlanes = clipped ? [section] : []; mesh.material.needsUpdate = true; }
+        }
       }
       if (anatomy.pelvic && next.frame.contactOutline) {
         const positions = entrance.geometry.getAttribute('position') as T.BufferAttribute;
@@ -370,8 +384,8 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
       controls.removeEventListener('change', draw); controls.removeEventListener('start', cancelReset);
       renderer.domElement.removeEventListener('webglcontextlost', contextLost);
       overlay?.removeFromParent(); overlay?.material.dispose();
-      pelvicPath?.dispose();
-      scaleGuide?.dispose();
+      if (pelvicPath) { pelvicPath.group.removeFromParent(); pelvicPath.dispose(); }
+      if (scaleGuide) { scaleGuide.group.removeFromParent(); scaleGuide.dispose(); }
       scene.traverse(object => { if (object instanceof T.Mesh || object instanceof T.Line) { object.geometry.dispose(); (object.material as T.Material).dispose(); } });
       field.dispose(); renderer.dispose(); renderer.domElement.remove();
     },
