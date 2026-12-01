@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
+import { publicUrl } from './public-url.ts';
 import './pelvic-study.css';
 import './liver-study.css';
 
-const MEDIA = '/models/liver-surface-contact';
+const MEDIA = publicUrl('/models/liver-surface-contact');
 const CHAPTERS = [
   { name: 'Approach', time: 0, note: 'The XL model moves toward the isolated reference surface.' },
   { name: 'First contact', time: 23/24, note: 'The tip stops at the outside of the reference surface.' },

@@ -3,6 +3,7 @@ import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js
 import type { Atlas, Part } from './anatomy.ts';
 import { decodeModelResponse } from './model-download.ts';
 import type { OrganGroup, OrganStudyConfig } from './organ-study-catalog.ts';
+import { publicUrl } from './public-url.ts';
 
 export type StudyMesh = { group: OrganGroup; geometry: T.BufferGeometry };
 export type StudyAnatomy = { meshes: StudyMesh[]; bounds: T.Box3; groups: Map<string, T.Box3>; skin?: T.BufferGeometry;
@@ -22,7 +23,7 @@ export function resolveOrganGroups(atlas: Atlas, groups: OrganGroup[]) {
 
 export async function loadStudyAnatomy(config: OrganStudyConfig, signal: AbortSignal, includeSkin = true,
   skinPadding = config.id === 'heart' ? 0.065 : 0.035): Promise<StudyAnatomy> {
-  const response = await fetch('/models/atlas-female.json', { signal });
+  const response = await fetch(publicUrl('/models/atlas-female.json'), { signal });
   if (!response.ok) throw new Error(`Atlas HTTP ${response.status}`);
   const atlas = await response.json() as Atlas;
   const groups = resolveOrganGroups(atlas, config.groups);
@@ -38,7 +39,7 @@ export async function loadStudyAnatomy(config: OrganStudyConfig, signal: AbortSi
   const buffers = new Map<number, ArrayBuffer>();
   await Promise.all([...new Set(wanted.map(part => part.chunk))].map(async index => {
     const chunk = atlas.chunks[index], compressed = !!chunk.gzip && typeof DecompressionStream !== 'undefined';
-    const result = await fetch(compressed ? chunk.gzip! : chunk.url, { signal });
+    const result = await fetch(publicUrl(compressed ? chunk.gzip! : chunk.url), { signal });
     buffers.set(index, await decodeModelResponse(result, chunk.bytes, compressed));
   }));
   signal.throwIfAborted();

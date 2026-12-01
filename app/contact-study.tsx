@@ -14,6 +14,7 @@ import { PelvicMoldControls } from './pelvic-mold-controls.tsx';
 import { playbackRenderScale, playbackStep } from './pelvic-playback.ts';
 import { contactShapeMetrics } from './contact-shape-metrics.ts';
 import { ContactMedicalEvidence } from './contact-medical-evidence.tsx';
+import { publicUrl } from './public-url.ts';
 import './contact-study.css';
 
 const LengthStudy = lazy(() => import('./pelvic-study.tsx').then(module => ({ default: module.PelvicStudy })));
@@ -34,7 +35,7 @@ export default function ContactStudy({ module }: { module: ContactModule }) {
   const [assets, setAssets] = useState<Assets>(), [error, setError] = useState(false), [attempt, setAttempt] = useState(0);
   useEffect(() => {
     const abort = new AbortController(); setError(false);
-    Promise.all([loadContactAnatomy(module, abort.signal), fetch('/models/pelvic-molds.glb', { signal: abort.signal }).then(async response => {
+    Promise.all([loadContactAnatomy(module, abort.signal), fetch(publicUrl('/models/pelvic-molds.glb'), { signal: abort.signal }).then(async response => {
       if (!response.ok) throw new Error(`Prop HTTP ${response.status}`);
       return createMoldCatalog(await parseMolds(await response.arrayBuffer()));
     })]).then(([anatomy, molds]) => { if (!abort.signal.aborted) setAssets({ anatomy, molds }); }).catch(cause => {

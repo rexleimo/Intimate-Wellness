@@ -16,6 +16,7 @@ import {DEFAULT_UTERINE_PARAMS} from './risk/uterine';
 import type {PhysicsFrame,PhysicsLabState} from './physics/types';
 import {EDITIONS,SYSTEMS,defaultVisible,described,edition,edition_,explanation,systemName,term,type Atlas,type Concept,type SceneState,type Sex,type SystemId,type View} from './anatomy';
 import {LANGUAGES,direction,fold,say,type Language} from './i18n';
+import {publicUrl} from './public-url.ts';
 const initial=(sex:Sex):SceneState=>({explode:0,visible:defaultVisible(sex),selected:[],isolate:false,view:'three-quarter',rotate:false,reset:0});
 type ViewerMode='atlas'|'physics'|'study';
 const StudyApp=lazy(()=>import('./study-app'));
@@ -35,7 +36,7 @@ export default function Home(){
  useEffect(()=>{if(inStudy)return;document.documentElement.lang=language;document.documentElement.dir=direction(language);},[language,inStudy]);
  const [atlas,setAtlas]=useState<Atlas|null>(null),[state,setState]=useState(()=>initial('male')),[progress,setProgress]=useState(0),[error,setError]=useState(''),[panel,setPanel]=useState<'layers'|'search'|null>(null),[details,setDetails]=useState(false),[about,setAbout]=useState(false),[query,setQuery]=useState(''),[chosen,setChosen]=useState<Concept|null>(null);
  const source=edition_(sex,language);
- useEffect(()=>{if(inStudy)return;const abort=new AbortController();setProgress(0);setError('');setAtlas(null);setChosen(null);setDetails(false);setPanel(null);setQuery('');setState(initial(sex));fetch(edition(sex).manifest,{signal:abort.signal}).then(r=>{if(!r.ok)throw new Error(say(language,'catalogueError'));return r.json();}).then(data=>setAtlas(data as Atlas)).catch(e=>{if(e.name!=='AbortError')setError(e.message);});return()=>abort.abort();},[sex,language,inStudy]);
+ useEffect(()=>{if(inStudy)return;const abort=new AbortController();setProgress(0);setError('');setAtlas(null);setChosen(null);setDetails(false);setPanel(null);setQuery('');setState(initial(sex));fetch(publicUrl(edition(sex).manifest),{signal:abort.signal}).then(r=>{if(!r.ok)throw new Error(say(language,'catalogueError'));return r.json();}).then(data=>setAtlas(data as Atlas)).catch(e=>{if(e.name!=='AbortError')setError(e.message);});return()=>abort.abort();},[sex,language,inStudy]);
  useEffect(()=>{if(inStudy)return;const key=(e:KeyboardEvent)=>{if(e.key==='/'&&!(e.target instanceof HTMLInputElement)&&!(e.target instanceof HTMLTextAreaElement)){e.preventDefault();setPanel('search');setDetails(false);}};window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key);},[inStudy]);
  const parts=useMemo(()=>new Map(atlas?.parts.map(p=>[p.id,p])),[atlas]);
  const counts=useMemo(()=>Object.fromEntries(SYSTEMS.map(s=>[s.id,atlas?.parts.filter(p=>p.system===s.id).length??0])),[atlas]);

@@ -8,12 +8,13 @@ import { add, mul } from './contact-math.ts';
 import { frameContactStations as frameStations } from './contact-stations.ts';
 import { createUterineContactAnatomy } from './uterine-contact-anatomy.ts';
 import { pelvicAbdominalSurface } from './pelvic-abdominal-geometry.ts';
+import { publicUrl } from './public-url.ts';
 import type { ContactAnatomy, ContactModule, ContactPart, V3 } from './contact-types.ts';
 
 export async function loadContactAnatomy(module: ContactModule, signal: AbortSignal,
   options: { illustration?: boolean } = {}): Promise<ContactAnatomy> {
   if (module === 'bowel') {
-    const response = await fetch('/models/pelvic-reference.json', { signal });
+    const response = await fetch(publicUrl('/models/pelvic-reference.json'), { signal });
     if (!response.ok) throw new Error(`Anatomy HTTP ${response.status}`);
     return contactBowelAnatomy(await response.json() as Reference);
   }
@@ -31,7 +32,7 @@ export async function loadContactAnatomy(module: ContactModule, signal: AbortSig
         { id: 'duodenum', label: '十二指肠与胰（胃区下界）', concepts: ['duodenum', 'pancreas'], color: '#e0b292', context: true, note: '标示胃与上腹消化道下界（当前女性图谱无独立胃网格，以十二指肠与胰腺标定胃床位置）。' },
       ] : []),
     ] }, signal, true, 0.16),
-    useIllustration ? fetch('/models/uterus-illustration.json', { signal }).then(async response =>
+    useIllustration ? fetch(publicUrl('/models/uterus-illustration.json'), { signal }).then(async response =>
       response.ok ? await response.json() as { parts: { id: string; points: V3[]; faces: V3[]; meta?: [number, number, number, number][] }[] } : undefined
     ).catch(() => undefined) : Promise.resolve(undefined),
   ]);

@@ -22,6 +22,7 @@ import { contactShapeMetrics } from './contact-shape-metrics.ts';
 import { APPROACH_END, RECIPROCATION_PARTIAL_PEAK } from './pelvic-reciprocation.ts';
 import { DEFAULT_POSTURE, LONG_MOLD_LENGTH, moldFramingPoints, type PelvicPosture } from './pelvic-view-posture.ts';
 import './pelvic-study.css';
+import { publicUrl } from './public-url.ts';
 import { StudyLanguageControl, usePelvicLanguage } from './pelvic-language.tsx';
 
 const SEGMENTS = [
@@ -54,8 +55,8 @@ function abdomenRegion(peak: Vec | undefined) {
 
 async function loadAssets(signal: AbortSignal) {
   const [reference, molds] = await Promise.all([
-    fetch('/models/pelvic-reference.json', { signal }),
-    fetch('/models/pelvic-molds.glb', { signal }),
+    fetch(publicUrl('/models/pelvic-reference.json'), { signal }),
+    fetch(publicUrl('/models/pelvic-molds.glb'), { signal }),
   ]);
   if (!reference.ok || !molds.ok) throw new Error(`Reference HTTP ${reference.status}, model HTTP ${molds.status}`);
   return {

@@ -4,6 +4,7 @@ import type { ContactAnatomy, ContactFrame, ContactLoading, ContactSettings, Con
 import type { ContactReply, ContactRequest } from './contact-simulation.worker.ts';
 import type { ContactComputationErrorCode } from './contact-computation.ts';
 import { decodePelvicTimeline } from './pelvic-timeline-file.ts';
+import { publicUrl } from './public-url.ts';
 type Job = { mold: Mold; settings: ContactSettings; loading: ContactLoading };
 type Progress = { job: Job; value: number };
 const CACHE_BYTES = 128 * 1024 * 1024;
@@ -22,7 +23,7 @@ function timelineBytes(timeline: ContactTimeline) {
 
 /** Saved timeline for the default selection; the version in its header must match the current solver. */
 async function loadSavedTimeline(spec: string, signal: AbortSignal) {
-  const response = await fetch(`/models/pelvic-timelines/${spec}.plt`, { signal });
+  const response = await fetch(publicUrl(`/models/pelvic-timelines/${spec}.plt`), { signal });
   if (!response.ok) throw new Error(`Saved timeline HTTP ${response.status}`);
   const buffer = await response.arrayBuffer();
   if (typeof DecompressionStream === 'undefined') throw new Error('Saved timeline needs DecompressionStream');

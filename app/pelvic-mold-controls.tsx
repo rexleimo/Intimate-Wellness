@@ -1,6 +1,7 @@
 import { moldFamilies, type MoldFamily } from './pelvic-mold-catalog.ts';
 import type { Mold, MoldSize } from './pelvic-mold.ts';
 import { usePelvicLanguage } from './pelvic-language.tsx';
+import { publicUrl } from './public-url.ts';
 import { memo } from 'react';
 
 const shaftSections = ['下段','中段','上段'];
@@ -20,7 +21,7 @@ export const PelvicMoldControls = memo(function PelvicMoldControls({ family, siz
   const textured = family === 'textured';
   return <>
     <figure className="pelvic-prop-preview">
-      <img src={`/images/props/${family}-${size}.webp`} width="640" height="400" decoding="async"
+      <img src={publicUrl(`/images/props/${family}-${size}.webp`)} width="640" height="400" decoding="async"
         alt={`${t(moldFamilies[family])} · ${sizeLabels[size]?t(sizeLabels[size]!):size} · ${Math.round(mold.length*1000)} mm`}/>
       <figcaption>{t('模型预览')}<span>{Math.round(mold.length*1000)} mm</span></figcaption>
     </figure>
