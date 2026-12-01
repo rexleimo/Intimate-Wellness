@@ -19,6 +19,24 @@
 .contact-loading-note{margin:0;padding:10px 16px;border-top:1px solid var(--edge);color:#aebdcd;font-size:11px;line-height:1.6;background:#161c24}
 .contact-loading-note[data-extrapolated=true]{color:#e8caa3;background:#26211c}
 .contact-loading-note strong{display:block;font-weight:600}
+.pelvic-scale-card{padding:12px 16px;border-top:1px solid var(--edge);background:#131820}
+.pelvic-scale-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.pelvic-scale-head h3{margin:0;font-size:12px;font-weight:600;color:#dce5f2}
+.pelvic-scale-head span{font-size:10px;color:#8fa0b5;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pelvic-scale-rows{display:grid;gap:8px}
+.pelvic-scale-row{display:grid;gap:4px}
+.pelvic-scale-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:11px;color:#b4c0d0;flex-wrap:wrap}
+.pelvic-scale-label b{font-weight:500;color:#d6e4f2;font-variant-numeric:tabular-nums}
+.pelvic-scale-track{position:relative;height:8px;border-radius:999px;background:#1d2430;overflow:hidden}
+.pelvic-scale-bar{position:absolute;top:0;bottom:0;border-radius:999px}
+.pelvic-scale-rest{background:#529fa3}
+.pelvic-scale-vault{background:#f0a854;border-radius:0 999px 999px 0}
+.pelvic-scale-uterus{background:#d48a9c}
+.pelvic-scale-gravid{background:repeating-linear-gradient(90deg,#7c92f0 0 8px,#33406e 8px 13px);border:1px solid #96aaff}
+.pelvic-scale-inside{background:#66d6d2;border-radius:999px 0 0 999px}
+.pelvic-scale-outside{background:repeating-linear-gradient(-45deg,#b5434f 0 5px,#782732 5px 10px);border-radius:0 999px 999px 0}
+.pelvic-scale-marker{position:absolute;top:-1px;bottom:-1px;width:2px;background:#ffffff;box-shadow:0 0 6px #ffffff}
+.pelvic-scale-note{margin:10px 0 0;font-size:11px;line-height:1.55;color:#c9d3e2}
 .contact-response{padding:14px 16px;border-top:1px solid var(--edge)}
 .contact-response-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:9px}
 .contact-response-heading h2{margin:0;font-size:15px;font-weight:600}

@@ -1,13 +1,13 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { Activity } from 'lucide-react';
+import { Activity, Scan } from 'lucide-react';
 import { PelvicLanguage, usePelvicLanguage } from './pelvic-language.tsx';
 import './pelvic-study.css';
 import './organ-study.css';
 
 const ContactStudy = lazy(() => import('./contact-study.tsx'));
-// Bowel-only baseline: the uterine module is rebuilt separately, so it is not exported here.
 const modules = [
   { id: 'pelvic', label: '肠道', icon: Activity },
+  { id: 'uterus', label: '子宫', icon: Scan },
 ] as const;
 type Module = typeof modules[number]['id'];
 const hash = (id: Module) => `#${id}-study`;

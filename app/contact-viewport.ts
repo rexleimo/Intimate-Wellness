@@ -8,12 +8,17 @@ import { createAbdomenView } from './pelvic-abdomen-view.ts';
 import type { ContactAnatomy, ContactFrame, ContactFraming } from './contact-types.ts';
 import type { StudyLanguage } from './pelvic-i18n.ts';
 import { createPelvicPathView } from './contact-pelvic-path.ts';
+import { createPelvicScaleGuide } from './pelvic-scale-guide.ts';
+import { evaluatePelvicIllustration } from './pelvic-illustration-deform.ts';
+import { createMeshNormalUpdater } from './pelvic-mesh-normals.ts';
 
-type View = { frame: ContactFrame; mold: Mold; entryAngle: number; xray: boolean; context: boolean; cutaway: boolean; framing: ContactFraming; path: boolean; showAbdomen: boolean; abdomenScale: number; selected: string | null; language: StudyLanguage };
+type View = { frame: ContactFrame; prevKeyFrame?: ContactFrame; nextKeyFrame?: ContactFrame; keyBlend?: number; mold: Mold; entryAngle: number; xray: boolean; context: boolean; cutaway: boolean; framing: ContactFraming; path: boolean; showAbdomen: boolean; abdomenScale: number; scaleGuide?: boolean; maxAdvance?: number; selected: string | null; language: StudyLanguage };
 export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatomy, onInterrupted: () => void) {
-  const renderer = new T.WebGLRenderer({ antialias: true });
+  const renderer = new T.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
   renderer.setClearColor('#12161b'); renderer.outputColorSpace = T.SRGBColorSpace; renderer.localClippingEnabled = true;
-  const deviceScale = Math.min(devicePixelRatio, 1.5); renderer.setPixelRatio(deviceScale);
+  const deviceScale = Math.min(devicePixelRatio, 2);
+  const minCrispScale = Math.min(deviceScale, Math.max(1, deviceScale * 0.8));
+  renderer.setPixelRatio(deviceScale);
   renderer.domElement.setAttribute('aria-hidden', 'true'); host.appendChild(renderer.domElement);
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(35, 1, 0.001, 20);
   const controls = new OrbitControls(camera, renderer.domElement); controls.enablePan = false;
@@ -24,16 +29,44 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
   anatomy.stations.forEach((station, index) => { data[index * 4 + 2] = station.radius; });
   const field = new T.DataTexture(data, width, 1, T.RGBAFormat, T.FloatType); field.needsUpdate = true;
   const anatomyPoints: T.Vector3[] = [];
+  const isPelvicIllustration = Boolean(anatomy.pelvic?.illustration);
   const walls = anatomy.parts.map(part => {
     const binding = bindContactPart(part, anatomy), geometry = new T.BufferGeometry();
-    geometry.setAttribute('position', new T.Float32BufferAttribute(part.points.flat(), 3)); geometry.setIndex(part.faces.flat()); geometry.computeVertexNormals();
+    const posAttr = new T.Float32BufferAttribute(part.points.flat(), 3);
+    if (!part.fixed) posAttr.setUsage(T.DynamicDrawUsage);
+    geometry.setAttribute('position', posAttr);
+    geometry.setIndex(part.faces.flat());
+    const updateNormals = part.fixed ? null : createMeshNormalUpdater(geometry);
+    if (updateNormals) updateNormals(); else geometry.computeVertexNormals();
     geometry.setAttribute('contactIndex', new T.BufferAttribute(binding.indices, 1));
     geometry.setAttribute('contactDirection', new T.BufferAttribute(binding.directions, 3));
     geometry.setAttribute('contactDistance', new T.BufferAttribute(binding.distances, 1));
     geometry.setAttribute('contactCoupling', new T.BufferAttribute(binding.coupling, 1));
-    const material = new T.MeshStandardMaterial({ color: part.color, side: T.DoubleSide, transparent: true, opacity: part.context ? 0.18 : 0.65, roughness: 0.7 });
+    const heatAttr = isPelvicIllustration ? new T.BufferAttribute(new Float32Array(part.points.length), 1).setUsage(T.DynamicDrawUsage) : undefined;
+    if (heatAttr) geometry.setAttribute('pelvicHeat', heatAttr);
+    const primaryPelvic = isPelvicIllustration && !part.context;
+    const material = new T.MeshStandardMaterial({
+      color: part.color,
+      side: T.DoubleSide,
+      transparent: true,
+      opacity: part.context ? 0.18 : 0.65,
+      roughness: primaryPelvic ? 0.44 : 0.7,
+      metalness: primaryPelvic ? 0.04 : 0,
+    });
     material.forceSinglePass = true;
     material.onBeforeCompile = shader => {
+      if (isPelvicIllustration) {
+        shader.vertexShader = 'attribute float pelvicHeat;\nvarying float vPelvicHeat;\n' + shader.vertexShader;
+        shader.vertexShader = shader.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvPelvicHeat = pelvicHeat;');
+        shader.fragmentShader = 'varying float vPelvicHeat;\n' + shader.fragmentShader;
+        shader.fragmentShader = shader.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+          float h = clamp(vPelvicHeat, 0.0, 1.5);
+          vec3 amber = vec3(1.0, 0.70, 0.30);
+          vec3 crimson = vec3(0.96, 0.24, 0.22);
+          vec3 heatColor = h < 0.65 ? mix(diffuseColor.rgb, amber, smoothstep(0.08, 0.65, h) * 0.72) : mix(mix(diffuseColor.rgb, amber, 0.72), crimson, smoothstep(0.65, 1.25, h) * 0.85);
+          diffuseColor.rgb = heatColor;`);
+        return;
+      }
       if (anatomy.pelvic) return;
       shader.uniforms.contactField = { value: field }; shader.uniforms.contactWidth = { value: width };
       shader.vertexShader = `attribute float contactIndex; attribute vec3 contactDirection;
@@ -52,10 +85,10 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
       shader.fragmentShader = shader.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
         diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.0,0.65,0.34),min(0.65,contactShift/0.012));`);
     };
-    material.customProgramCacheKey = () => anatomy.pelvic ? 'pelvic-elastic-surface-v1' : 'contact-annular-deformation-v2';
+    material.customProgramCacheKey = () => isPelvicIllustration ? 'pelvic-illustration-heat-v1' : anatomy.pelvic ? 'pelvic-elastic-surface-v1' : 'contact-annular-deformation-v2';
     const mesh = new T.Mesh(geometry, material); mesh.frustumCulled = false; mesh.userData.contactPart = part.id; scene.add(mesh);
     if (!part.context || ['ovaries', 'tubes'].includes(part.id)) for (const point of part.points) anatomyPoints.push(new T.Vector3(...point));
-    return { part, mesh, binding, base: new Float32Array(part.points.flat()) };
+    return { part, mesh, binding, base: new Float32Array(part.points.flat()), heatAttr, updateNormals };
   });
   const entry = anatomy.stations[0];
   const entrance = anatomy.pelvic ? new T.LineLoop(new T.BufferGeometry().setFromPoints(Array.from({ length: 12 }, () => new T.Vector3())),
@@ -66,7 +99,11 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
   entrance.renderOrder = 10; scene.add(entrance);
   for (const station of anatomy.stations) anatomyPoints.push(new T.Vector3(...station.point));
   const anatomyBounds = new T.Box3().setFromPoints(anatomyPoints);
-  const center = anatomyBounds.getCenter(new T.Vector3()), section = new T.Plane(new T.Vector3(0, 0, -1), center.z);
+  const center = anatomyBounds.getCenter(new T.Vector3());
+  // For the pelvic/uterine module, mid-sagittal cut cleanly exposes bladder, vagina, cervix, uterus cavity & rectum in profile!
+  const section = isPelvicIllustration
+    ? new T.Plane(new T.Vector3(-1, 0, 0), anatomy.stations[0].point[0] + 0.001)
+    : new T.Plane(new T.Vector3(0, 0, -1), center.z);
   const abdomen = anatomy.abdomen ? createAbdomenView(anatomy.abdomen) : undefined;
   if (abdomen) { abdomen.group.userData.contactAbdomen = true; scene.add(abdomen.group); }
   const pathGroup = new T.Group(); scene.add(pathGroup);
@@ -76,6 +113,8 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
   routeLine.userData.contactPath = anatomy.pelvic ? 'vaginal-vault' : 'bowel';
   const pelvicPath = createPelvicPathView(anatomy);
   if (pelvicPath) pathGroup.add(pelvicPath.group);
+  const scaleGuide = createPelvicScaleGuide(anatomy);
+  if (scaleGuide) scene.add(scaleGuide.group);
   const axisGeometry = new T.BufferGeometry(), axisMaterial = new T.LineBasicMaterial({ color: '#7be7ed', depthTest: false, transparent: true, opacity: 0.9 });
   const axisLine = new T.Line(axisGeometry, axisMaterial); axisLine.renderOrder = 6; axisLine.frustumCulled = false; pathGroup.add(axisLine);
   const contactsGeometry = new T.BufferGeometry(), contactsMaterial = new T.LineBasicMaterial({ color: '#ffc184', depthTest: false, transparent: true, opacity: 0.6 });
@@ -87,12 +126,13 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
   tip.renderOrder = 7; pathGroup.add(tip);
   let current: View | undefined, shownMold: Mold | undefined, model: ReturnType<typeof createMoldView> | undefined;
   let overlay: ReturnType<typeof createXrayMoldOverlay> | undefined, previousField: Float32Array | undefined, previousPose: Float32Array | undefined;
-  let previousSurface: ContactFrame['surfacePoints'];
+  let previousSurface: ContactFrame['surfacePoints'], previousPelvicState: ContactFrame['pelvicState'];
   let scales = new Float32Array(), lost = false, disposed = false, resetToken = 0, viewWidth = 0, viewHeight = 0;
   let angle: 'oblique' | 'front' | 'side' = 'oblique';
   function draw() {
     if (disposed || lost) return;
     pelvicPath?.layout(camera, viewWidth || host.clientWidth, viewHeight || host.clientHeight);
+    scaleGuide?.layout(camera, viewWidth || host.clientWidth, viewHeight || host.clientHeight);
     renderer.render(scene, camera);
   }
   function fit(animate = false) {
@@ -122,9 +162,10 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
         const positions = model!.mesh.geometry.getAttribute('position');
         for (let i = 0; i < positions.count; i++) points.push(new T.Vector3().fromBufferAttribute(positions, i));
         addSection(new T.Vector3(...entry.point).addScaledVector(direction, -mold.length - 0.018), mold.rings[0].radius);
-      } else if (frame.advance < 0.1) {
-        // Keep the entrance and a visible external shaft in anatomical and contact views.
-        const outside = Math.min(mold.length + 0.018, framing === 'contact' ? 0.055 : 0.085);
+      } else if (isPelvicIllustration || frame.advance < 0.1) {
+        // Keep the entrance and a clear external shaft span visible so blocked excess & external buckling are always clear!
+        const maxExtShow = isPelvicIllustration ? (framing === 'contact' ? 0.075 : 0.135) : (framing === 'contact' ? 0.055 : 0.085);
+        const outside = Math.min(Math.max(frame.outside, mold.length - Math.max(0, frame.advance)) + 0.018, maxExtShow);
         addSection(new T.Vector3(...entry.point).addScaledVector(direction, -outside), profileRadius(mold, Math.max(0, mold.length - outside)));
       }
       if (abdomen && current.showAbdomen && framing !== 'contact') {
@@ -134,11 +175,15 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
           for (let i = 0; i < positions.count; i++) points.push(new T.Vector3().fromBufferAttribute(positions, i));
         });
       }
+      if (scaleGuide && current.scaleGuide && framing === 'anatomy') {
+        for (const p of scaleGuide.boundsPoints) points.push(p.clone());
+      }
     }
     const bounds = new T.Box3().setFromPoints(points);
     const target = bounds.getCenter(new T.Vector3());
     const anterior = anatomy.module === 'bowel' ? -1 : 1;
-    const direction = (angle === 'front' ? new T.Vector3(0, 0.04, anterior) : angle === 'side' ? new T.Vector3(1, 0.04, 0.06 * anterior) : new T.Vector3(0.55, 0.18, anterior)).normalize();
+    const obliqueDir = isPelvicIllustration ? new T.Vector3(0.84, 0.14, 0.56) : new T.Vector3(0.55, 0.18, anterior);
+    const direction = (angle === 'front' ? new T.Vector3(0, 0.04, anterior) : angle === 'side' ? new T.Vector3(1, 0.04, 0.06 * anterior) : obliqueDir).normalize();
     const right = new T.Vector3().crossVectors(camera.up, direction).normalize(), up = new T.Vector3().crossVectors(direction, right).normalize();
     const tangent = Math.tan(T.MathUtils.degToRad(camera.fov / 2));
     let distance = 0;
@@ -173,9 +218,13 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
   return {
     update(next: View) {
       if (lost || disposed) return;
-      const reframing = current?.framing !== next.framing || current?.entryAngle !== next.entryAngle || current?.showAbdomen !== next.showAbdomen || current?.abdomenScale !== next.abdomenScale || shownMold !== next.mold;
+      const reframing = current?.framing !== next.framing || current?.entryAngle !== next.entryAngle || current?.showAbdomen !== next.showAbdomen || current?.abdomenScale !== next.abdomenScale || current?.scaleGuide !== next.scaleGuide || shownMold !== next.mold;
       current = next;
       pelvicPath?.update(next.frame, next.language);
+      if (scaleGuide) {
+        scaleGuide.group.visible = Boolean(next.scaleGuide);
+        if (next.scaleGuide) scaleGuide.update(next.frame, next.mold.length, next.maxAdvance ?? next.frame.inside, next.language);
+      }
       if (next.frame.channelCenters) {
         const positions = routeLine.geometry.getAttribute('position') as T.BufferAttribute;
         const centers = next.frame.channelCenters, last = centers.length / 3 - 1;
@@ -185,11 +234,62 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
         });
         positions.needsUpdate = true; routeLine.computeLineDistances();
       }
-      if (next.frame.surfacePoints !== previousSurface) {
-        for (const { part, mesh, base } of walls) {
+      if (next.frame.pelvicState && next.frame.pelvicState !== previousPelvicState) {
+        const useLerp = Boolean(
+          next.prevKeyFrame?.pelvicState && next.nextKeyFrame?.pelvicState
+          && next.keyBlend !== undefined && next.keyBlend > 0.001 && next.keyBlend < 0.999,
+        );
+        if (useLerp) {
+          const d0 = evaluatePelvicIllustration(anatomy, next.prevKeyFrame!);
+          const d1 = evaluatePelvicIllustration(anatomy, next.nextKeyFrame!);
+          const w = next.keyBlend!;
+          if (d0 && d1) {
+            for (const { part, mesh, base, heatAttr, updateNormals } of walls) {
+              if (part.fixed) continue;
+              const p0 = d0.positions.get(part.id) ?? base;
+              const p1 = d1.positions.get(part.id) ?? base;
+              const positions = mesh.geometry.getAttribute('position') as T.BufferAttribute;
+              const dst = positions.array as Float32Array;
+              for (let i = 0; i < dst.length; i++) dst[i] = p0[i] + (p1[i] - p0[i]) * w;
+              positions.needsUpdate = true;
+              updateNormals?.();
+              if (heatAttr) {
+                const h0 = d0.heat.get(part.id);
+                const h1 = d1.heat.get(part.id);
+                const hDst = heatAttr.array as Float32Array;
+                if (h0 && h1) {
+                  for (let i = 0; i < hDst.length; i++) hDst[i] = h0[i] + (h1[i] - h0[i]) * w;
+                } else hDst.fill(0);
+                heatAttr.needsUpdate = true;
+              }
+            }
+          }
+        } else {
+          const deformed = evaluatePelvicIllustration(anatomy, next.frame);
+          if (deformed) {
+            for (const { part, mesh, base, heatAttr, updateNormals } of walls) {
+              if (part.fixed) continue;
+              const positions = mesh.geometry.getAttribute('position') as T.BufferAttribute;
+              (positions.array as Float32Array).set(deformed.positions.get(part.id) ?? base);
+              positions.needsUpdate = true;
+              updateNormals?.();
+              if (heatAttr) {
+                const h = deformed.heat.get(part.id);
+                if (h) (heatAttr.array as Float32Array).set(h);
+                else (heatAttr.array as Float32Array).fill(0);
+                heatAttr.needsUpdate = true;
+              }
+            }
+          }
+        }
+        previousPelvicState = next.frame.pelvicState;
+      } else if (next.frame.surfacePoints !== previousSurface) {
+        for (const { part, mesh, base, updateNormals } of walls) {
+          if (part.fixed) continue;
           const positions = mesh.geometry.getAttribute('position') as T.BufferAttribute;
           (positions.array as Float32Array).set(next.frame.surfacePoints?.get(part.id) ?? base);
-          positions.needsUpdate = true; mesh.geometry.computeVertexNormals();
+          positions.needsUpdate = true;
+          updateNormals?.();
         }
         previousSurface = next.frame.surfacePoints;
       }
@@ -239,10 +339,11 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
       abdomen?.update(next.frame.abdomen, next.frame.bulge, next.xray, next.showAbdomen, next.abdomenScale, next.frame.abdomenPoints);
       for (const { part, mesh } of walls) {
         mesh.visible = !part.context || next.context;
-        mesh.material.opacity = part.context ? 0.17 : next.xray ? next.selected === part.id ? 0.87 : 0.48 : 1;
-        mesh.material.depthWrite = !next.xray && !part.context;
+        const pelvicCutOpaque = isPelvicIllustration && next.cutaway && !part.context;
+        mesh.material.opacity = part.context ? (isPelvicIllustration && next.cutaway ? 0.14 : 0.17) : pelvicCutOpaque ? (next.selected === part.id ? 0.96 : 0.84) : next.xray ? next.selected === part.id ? 0.87 : 0.56 : 1;
+        mesh.material.depthWrite = (!next.xray && !part.context) || pelvicCutOpaque;
         mesh.material.emissive.set(next.selected === part.id ? '#523b27' : '#000000');
-        const clipped = next.cutaway && !part.context;
+        const clipped = next.cutaway && (!part.context || (isPelvicIllustration && ['bladder', 'rectum'].includes(part.id)));
         if ((mesh.material.clippingPlanes?.length ?? 0) !== (clipped ? 1 : 0)) { mesh.material.clippingPlanes = clipped ? [section] : []; mesh.material.needsUpdate = true; }
       }
       if (anatomy.pelvic && next.frame.contactOutline) {
@@ -255,13 +356,22 @@ export function openContactViewport(host: HTMLDivElement, anatomy: ContactAnatom
     measure(frame: ContactFrame) { return walls.map(({ part, binding }) => measureContactPart(part, binding, frame, anatomy)); },
     view(next: typeof angle) { angle = next; fit(true); },
     resetView() { angle = 'oblique'; fit(true); },
-    setRenderScale(scale: number) { if (!lost && renderer.getPixelRatio() !== deviceScale * scale) { renderer.setPixelRatio(deviceScale * scale); draw(); } },
+    setRenderScale(scale: number, redraw = true) {
+      if (lost) return;
+      // Never drop below crisp native CSS pixel ratio (prevents sudden blurry 0.5x canvas flashing on CPU frames!)
+      const nextRatio = Math.max(minCrispScale, deviceScale * scale);
+      if (renderer.getPixelRatio() !== nextRatio) {
+        renderer.setPixelRatio(nextRatio);
+        if (redraw) draw();
+      }
+    },
     dispose() {
       disposed = true; cancelReset(); observer.disconnect(); controls.dispose();
       controls.removeEventListener('change', draw); controls.removeEventListener('start', cancelReset);
       renderer.domElement.removeEventListener('webglcontextlost', contextLost);
       overlay?.removeFromParent(); overlay?.material.dispose();
       pelvicPath?.dispose();
+      scaleGuide?.dispose();
       scene.traverse(object => { if (object instanceof T.Mesh || object instanceof T.Line) { object.geometry.dispose(); (object.material as T.Material).dispose(); } });
       field.dispose(); renderer.dispose(); renderer.domElement.remove();
     },

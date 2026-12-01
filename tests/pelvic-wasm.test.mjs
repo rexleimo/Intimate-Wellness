@@ -33,7 +33,7 @@ const savedFetch = globalThis.fetch;
 let anatomy;
 try {
   globalThis.fetch = async url => new Response(await readFile(new URL(`../public${url}`, import.meta.url)));
-  anatomy = await loadContactAnatomy('uterus', new AbortController().signal);
+  anatomy = await loadContactAnatomy('uterus', new AbortController().signal, { illustration: false });
 } finally { globalThis.fetch = savedFetch; }
 const buffer = await readFile(new URL('../public/models/pelvic-molds.glb', import.meta.url));
 const profile = createMoldCatalog(await parseMolds(Uint8Array.from(buffer).buffer)).original().get('M');

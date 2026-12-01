@@ -72,14 +72,14 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
   const [visible, setVisible] = useState(() => !document.hidden);
   const [xray, setXray] = useState(true), [context, setContext] = useState(true), [cutaway, setCutaway] = useState(false);
   const [framing, setFraming] = useState<ContactFraming>('anatomy'), [path, setPath] = useState(true);
-  const [showAbdomen, setShowAbdomen] = useState(true);
+  const [showAbdomen, setShowAbdomen] = useState(true), [scaleGuide, setScaleGuide] = useState(false);
   const [selected, setSelected] = useState<string | null>(null), [viewError, setViewError] = useState(false), [viewAttempt, setViewAttempt] = useState(0);
-  const drawFrame = useRef<(index: number) => void>(null), scale = useRef(1);
+  const drawFrame = useRef<(index: number, playback?: boolean) => void>(null), scale = useRef(1);
   const sizes = molds[family](), selectedMold = sizes.get(size)!;
   const job = useMemo(() => ({ mold: selectedMold, settings, loading }), [selectedMold, settings, loading]);
   const defaultSettings = useMemo(() => Object.entries(DEFAULT_CONTACT_SETTINGS)
     .every(([key, value]) => settings[key as keyof ContactSettings] === (key === 'rodYoung' && family === 'textured' ? 1000000 : value)), [settings, family]);
-  const precomputed = anatomy.pelvic && defaultSettings && loading === 'prescribed' ? `${family}-${size}` : undefined;
+  const precomputed = anatomy.pelvic && !anatomy.pelvic.illustration && defaultSettings && loading === 'prescribed' ? `${family}-${size}` : undefined;
   const { result, pending, preparing, progress: calculationProgress, error, failureReason, retry } = useContactSimulation(anatomy, job, precomputed);
   const timeline = result?.timeline, availableStep = Math.max(0, (timeline?.frames.length ?? 1) - 1);
   const frame = timeline?.frames[Math.min(step, availableStep)], mold = result?.job.mold ?? selectedMold;
@@ -97,10 +97,24 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
   }, [anatomy, viewAttempt, stop]);
   useEffect(() => {
     if (!timeline || !result) return;
-    drawFrame.current = index => viewport.current?.update({ frame: timeline.frames[Math.min(index, availableStep)], mold: result.job.mold, entryAngle: result.job.settings.angle, xray, context, cutaway, framing, path, showAbdomen, abdomenScale, selected, language });
-    drawFrame.current(stepRef.current);
+    const keyStride = 4;
+    drawFrame.current = (index, playback = false) => {
+      const clamped = Math.min(index, availableStep);
+      let prevKeyFrame, nextKeyFrame, keyBlend;
+      if (playback && anatomy.pelvic?.illustration && clamped !== timeline.peakFrame && availableStep >= keyStride) {
+        const k0 = Math.floor(clamped / keyStride) * keyStride;
+        const k1 = Math.min(availableStep, k0 + keyStride);
+        if (clamped > k0 && k1 > k0) {
+          prevKeyFrame = timeline.frames[k0];
+          nextKeyFrame = timeline.frames[k1];
+          keyBlend = (clamped - k0) / (k1 - k0);
+        }
+      }
+      viewport.current?.update({ frame: timeline.frames[clamped], prevKeyFrame, nextKeyFrame, keyBlend, mold: result.job.mold, entryAngle: result.job.settings.angle, xray, context, cutaway, framing, path, showAbdomen, abdomenScale, scaleGuide, maxAdvance: timeline.maxAdvance, selected, language });
+    };
+    drawFrame.current(stepRef.current, false);
     return () => { drawFrame.current = null; };
-  }, [timeline, result, xray, context, cutaway, framing, path, showAbdomen, abdomenScale, selected, language, viewAttempt]);
+  }, [anatomy, availableStep, timeline, result, xray, context, cutaway, framing, path, showAbdomen, abdomenScale, scaleGuide, selected, language, viewAttempt]);
   useEffect(() => {
     if (!playing || pending || error || !visible || viewError) return;
     const offset = stepRef.current, started = performance.now(), chooseScale = playbackRenderScale(scale.current);
@@ -108,8 +122,9 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
     const tick = (now: number) => {
       if (document.hidden) return;
       const next = Math.min(availableStep, playbackStep(offset, started, now, speed, loop));
-      scale.current = chooseScale(now); viewport.current?.setRenderScale(scale.current);
-      if (next !== stepRef.current) { stepRef.current = next; drawFrame.current?.(next); }
+      const changed = next !== stepRef.current;
+      scale.current = chooseScale(now); viewport.current?.setRenderScale(scale.current, !changed);
+      if (changed) { stepRef.current = next; drawFrame.current?.(next, true); }
       if (preparing && next === availableStep) { setStep(next); return; }
       if (!loop && next === CONTACT_STEPS) { stop(); return; }
       if (now - lastReadout >= 125) { setStep(next); lastReadout = now; }
@@ -144,10 +159,10 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
   const extrapolated = materialExtrapolated || smallBowelIllustration;
   const tipInSmallBowel = ['0514', '0513', '0512'].includes(frame?.tipOrgan ?? '');
   const contactState = frame?.blocked ? frame.limit === 'solver' ? '接触约束尚未收敛，暂停推进' : frame.limit === 'strain' ? '达到模型形变上限' : frame.limit === 'boundary' ?
-    anatomy.pelvic ? '达到模型骨性间隙限制' : anatomy.module === 'uterus' ? '抵达封闭宫底边界' : prescribed ? '抵达小肠参考路径末端' : '抵达回盲瓣路径边界' : '驱动力与阻力平衡' :
+    anatomy.pelvic?.illustration ? '抵达封闭穹窿 · 余段体外受阻' : anatomy.pelvic ? '达到模型骨性间隙限制' : anatomy.module === 'uterus' ? '抵达封闭宫底边界' : prescribed ? '抵达小肠参考路径末端' : '抵达回盲瓣路径边界' : '驱动力与阻力平衡' :
     smallBowelIllustration ? '小肠走行 · 路径示意' : prescribed ? materialExtrapolated ? '超过材料假设范围 · 继续演示' : frame?.exceeded === 'force' ? '超过参考力 · 按位移推进' : '按位移推进' : '未触发模型约束';
   const reset = () => { seek(0); setSettings(DEFAULT_CONTACT_SETTINGS); onSelectionChange(DEFAULT_MOLD_SELECTION); setSpeed(1); setLoop(true);
-    setLoading(DEFAULT_CONTACT_LOADING); setXray(true); setContext(true); setCutaway(false); setFraming('anatomy'); setPath(true); setShowAbdomen(true); setAbdomenScale(1); setSelected(null); viewport.current?.resetView(); };
+    setLoading(DEFAULT_CONTACT_LOADING); setXray(true); setContext(true); setCutaway(false); setFraming('anatomy'); setPath(true); setShowAbdomen(true); setScaleGuide(false); setAbdomenScale(1); setSelected(null); viewport.current?.resetView(); };
   const progress = Math.round(step / CONTACT_STEPS * 100);
   const materials = useMemo(() => [...new Set(anatomy.stations.map(station => station.organ))].map(id => {
     const stations = anatomy.stations.filter(station => station.organ === id);
@@ -159,8 +174,8 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
     <div className="pelvic-shell">
       <header className="pelvic-header">
         <div className="pelvic-heading-row"><h1>{t(anatomy.module === 'uterus' ? '阴道、宫颈与子宫接触示意' : '肠道道具接触模拟')}</h1><StudyLanguageControl/></div>
-        <span className="pelvic-tag">{t(anatomy.pelvic ? '分区接触原型 · 效果待验收' : '内部原型 · 未经临床审核')}</span>
-        <p>{t(anatomy.pelvic ? '原尺寸道具与可变形阴道壁共同求解接触；宫颈和宫腔用于解剖定位。' : '默认按位移持续推进，计算所需反力、组织形变与回弹；可切换受力限位。')}</p>
+        <span className="pelvic-tag">{t(anatomy.pelvic?.illustration ? '机制示意 · 未经临床审核' : anatomy.pelvic ? '分区接触原型 · 效果待验收' : '内部原型 · 未经临床审核')}</span>
+        <p>{t(anatomy.pelvic?.illustration ? '高精解剖示意模型 + 降阶连续形变，支持全规格实时展示腔壁扩张、穹窿延展、宫颈与子宫上抬后仰及超限风险热区。' : anatomy.pelvic ? '原尺寸道具与可变形阴道壁共同求解接触；宫颈和宫腔用于解剖定位。' : '默认按位移持续推进，计算所需反力、组织形变与回弹；可切换受力限位。')}</p>
       </header>
       <div className="organ-grid">
         <div className="organ-main">
@@ -171,6 +186,7 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
             <button type="button" aria-pressed={xray} onClick={() => setXray(value => !value)}>{t('透视组织')}</button>
             <button type="button" aria-pressed={cutaway} onClick={() => setCutaway(value => !value)}>{t('剖面')}</button>
             <button type="button" aria-pressed={path} onClick={() => setPath(value => !value)}>{t('路径')}</button>
+            {anatomy.pelvic?.illustration && <button type="button" aria-pressed={scaleGuide} onClick={() => setScaleGuide(value => !value)}>{t('尺度对照')}</button>}
             {anatomy.abdomen && <button type="button" aria-pressed={showAbdomen} onClick={() => setShowAbdomen(value => !value)}>{t('腹壁表面')}</button>}
             <button type="button" aria-pressed={framing === 'contact'} onClick={() => setFraming(value => value === 'contact' ? 'anatomy' : 'contact')}>{t('接触近景')}</button>
             <button type="button" aria-pressed={framing === 'prop'} onClick={() => setFraming(value => value === 'prop' ? 'anatomy' : 'prop')}>{t('道具全景')}</button>
@@ -186,7 +202,8 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
             </div>}
              <div className="organ-live" data-snap><span>{t('当前阶段')}</span><strong data-contact-phase>{t(anatomy.pelvic && frame?.blocked ? contactState : frame?.phase ?? '静息')}</strong>
               <small>{t(extrapolated ? '反力 · 外推' : '模型反力')} <b data-contact-force>{(frame?.force ?? 0).toFixed(2)} N</b></small>
-               <small>{t('已进入')} <b data-contact-depth>{((frame?.inside ?? 0) * 1000).toFixed(1)} mm</b></small>
+               <small>{t('已进入')} <span><b data-contact-depth>{((frame?.inside ?? 0) * 1000).toFixed(1)} mm</b>{anatomy.pelvic?.illustration ? ` / ${(mold.length * 1000).toFixed(0)} mm (${Math.round(((frame?.inside ?? 0) / Math.max(1e-6, mold.length)) * 100)}%)` : ''}</span></small>
+               {anatomy.pelvic?.illustration && <small>{t('体外余段')} <b data-contact-outside>{((frame?.outside ?? mold.length) * 1000).toFixed(1)} mm</b></small>}
                <small>{t('主要阻力位置')} <b>{t(dominantLabel)}</b></small></div>
               <div className="organ-stage-caption"><span>{t(path ? '虚线：参考通道 · 蓝线：道具轴线 · 橙圈：接触截面' : anatomy.pelvic ? '壁面与道具按原比例显示；组织位移来自接触求解。' : '颜色表示位移，数值来自当前接触场。')}</span>
                {anatomy.pelvic && path && <span>{t('青线：阴道—穹窿 · 金色虚线：宫颈—宫腔，仅作解剖参考')}</span>}
@@ -199,9 +216,12 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
             {smallBowelIllustration && <strong>{t('小肠段沿参考网格接续演示，不代表已验证跨回盲瓣通行。')}</strong>}
            </p>
            {anatomy.pelvic && <p className="contact-loading-note" data-pelvic-topology>
-              {t('穹窿接触后继续求解壁面、分区支持和周围组织变形；腹壁与周围组织共享受力响应。当前为被动加载，未模拟主动兴奋。')}
+              {t(anatomy.pelvic.illustration
+                ? '后穹窿延展示意（绕过宫颈 · 子宫保持完整原形）：道具顺着宫颈后方进入阴道后穹窿盲袋（最大接触时体外余段 0.0 mm），完整闭合的 ~7.5 cm 子宫与宫颈被整体推向前上方而不被撑开；超过常规 ~14–15 cm 的深度属高风险极限延展（易致后穹窿裂伤），1000–1500 mm 超长款在现实中仅肠道路径存在连续管腔。'
+                : '穹窿接触后继续求解壁面、分区支持和周围组织变形；腹壁与周围组织共享受力响应。当前为被动加载，未模拟主动兴奋。')}
               <strong>{t('壁面与支撑参数尚未用人体实测校准。')}</strong>
            </p>}
+           {anatomy.pelvic?.illustration && <PelvicScaleComparison restLengthMm={anatomy.length * 1000} ceilingMm={143} propLengthMm={mold.length * 1000} insideMm={(frame?.inside ?? 0) * 1000} outsideMm={(frame?.outside ?? mold.length) * 1000}/>}
            {shape?.sectionFold && <p className="contact-loading-note" data-geometric-fold>{t('当前局部弯曲半径小于道具截面半径，形状仅可用于路径定位，不能解释为可实现的材料形变。')}</p>}
            <section className="pelvic-timeline" aria-label={t('推进时间轴')} data-snap>
              {preparing && !pending && !error && !viewError && <div className="contact-preparation" role="status">
@@ -224,7 +244,13 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
            <ContactReadouts rows={rows} frame={frame} selected={selected} onSelect={id => setSelected(value => value === id ? null : id)}/>
            <ContactMedicalEvidence pelvic={Boolean(anatomy.pelvic)}/>
           <details className="contact-equations"><summary>{t('计算依据与模型假设')}</summary>
-             {anatomy.pelvic ? <>
+             {anatomy.pelvic?.illustration ? <>
+               <p>{t('高精医学示意网格按 HRA 女性盆腔坐标配准，包含带皱襞阴道壁、前/后穹窿、宫颈管与内外口、前屈梨形子宫与三角宫腔，以及膀胱、直肠、附件、韧带和骨盆边界。')}</p>
+               <p>{t('降阶力学场实时计算腔壁保体积扩张、穹窿纵向延展、宫颈与子宫的平移/仰转联动、柔性杆弯曲能与刚体直线顶推；颜色由浅粉过渡至琥珀与红色，表示局部应变及牵拉/损伤风险升高。')}</p>
+               <p><code>k = 2πE h Δs / r₀ · U = U_mem + U_vault + U_lig + U_bend</code></p>
+               <p><code>F = max(0, ∂U/∂s) + μΣN · r_out² − r_in² = const</code></p>
+               <p>{t('默认模式按双轴膜拉伸、刚直骨盆通道与底座外限位计算各规格的封闭穹窿最大容纳深度；受阻后继续推挤时，体外柔性杆发生欧拉受压屈曲，穹窿顶与紧邻肠袢高亮穿孔损伤风险。切换“受力限位”则在驱动力或应变阈值处提前平衡停止。')}</p>
+             </> : anatomy.pelvic ? <>
                <p>{t('接触网格为 19×12；可见壁面由同一组求解节点插值细分（周向周期样条、轴向 Catmull-Rom），求解节点仍落在显示面上，入口保持开放。壁面先展开，再由材料纤维承载；体外杆段按手持支撑约束，体内部分自由求解。')}</p>
                 <p>{t('展开材料周长以整段阴道壁表面积等效周长为下界，再结合下段、过渡区和上段局部截面；这是静态图谱几何假设，不是兴奋状态的实测容量。')}</p>
                 <p>{t('宫颈连接子宫的粗实体模型共同承载，封口采用可移动的平面膜近似。宫颈与穹窿之间为低刚度双向柔性耦合过渡带，膀胱、直肠各有一个粗距离笼并通过单侧接触参与载荷链；这些连接、模量与笼分辨率都是未校准假设，宫颈和子宫模量分别假设为 80、30 kPa。')}</p>
@@ -308,6 +334,59 @@ function ContactSimulation({ anatomy, molds, selection, onSelectionChange, setti
       <footer className="pelvic-footer"><span>{t('机制示意，不是精确仿真。读数描述动画形变，不代表个人生理测量。')}</span>
         <a href="https://humanatlas.io/3d-reference-library" target="_blank" rel="noreferrer">Female HRA · CC BY 4.0 ↗</a></footer>
     </div>
+  </section>;
+}
+
+function PelvicScaleComparison({ restLengthMm, ceilingMm, propLengthMm, insideMm, outsideMm }: {
+  restLengthMm: number; ceilingMm: number; propLengthMm: number; insideMm: number; outsideMm: number;
+}) {
+  const { t } = usePelvicLanguage();
+  const fullTermMm = 392;
+  const maxScaleMm = Math.max(460, Math.ceil(propLengthMm / 50) * 50);
+  const pct = (mm: number) => `${Math.min(100, Math.max(0, (mm / maxScaleMm) * 100)).toFixed(2)}%`;
+  const note = outsideMm <= 0.15
+    ? propLengthMm <= ceilingMm + 2
+      ? '当前规格已完整进入（体外余段 0.0 mm），位于阴道与后穹窿常规尺度范围内，宫颈与子宫保持完整闭合。'
+      : propLengthMm <= 460
+        ? '当前演示道具绕过闭合宫颈滑入后穹窿盲袋（体外余段 0.0 mm），完整 ~7.5 cm 子宫被推向前上方而非拉长撑开，290 mm 顶端位于肚脐下方；超过常规 ~14–15 cm 属高风险极限延展，易致后穹窿裂伤。'
+        : '当前已将超长柔性杆折叠收纳于假设性后穹窿延展包络内（体外余段 0.0 mm、子宫保持原形且不进胸腔）；现实中 1000–1500 mm 仅肛肠连续管腔（肠道模块）具备容纳路径，阴道盲袋不可承受。'
+    : '当前处于推进/受力限位过程中；切换默认“位移控制”并跳转“最大接触”可查看后穹窿延展全入（体外余段 0.0 mm）与完整子宫前上推移。';
+
+  return <section className="pelvic-scale-card" data-pelvic-scale-card aria-label={t('全长进入 · 同比例解剖尺度对照')}>
+    <div className="pelvic-scale-head">
+      <h3>{t('全长进入 · 同比例解剖尺度对照')}</h3>
+      <span>0 – {maxScaleMm} mm</span>
+    </div>
+    <div className="pelvic-scale-rows">
+      <div className="pelvic-scale-row">
+        <div className="pelvic-scale-label"><span>{t('非孕封闭穹窿上限')}</span><b>{t('静息 81 mm → 生理参考')} {ceilingMm.toFixed(0)} mm</b></div>
+        <div className="pelvic-scale-track">
+          <div className="pelvic-scale-bar pelvic-scale-rest" style={{ width: pct(restLengthMm) }}/>
+          <div className="pelvic-scale-bar pelvic-scale-vault" style={{ left: pct(restLengthMm), width: pct(Math.max(0, ceilingMm - restLengthMm)) }}/>
+          <div className="pelvic-scale-marker" style={{ left: pct(insideMm) }}/>
+        </div>
+      </div>
+      <div className="pelvic-scale-row">
+        <div className="pelvic-scale-label"><span>{t('非孕子宫（宫颈闭合仅 2–3 mm）')}</span><b>{t('全长 ~75 mm · 容积 ~5 mL')}</b></div>
+        <div className="pelvic-scale-track">
+          <div className="pelvic-scale-bar pelvic-scale-uterus" style={{ left: pct(ceilingMm), width: pct(75) }}/>
+        </div>
+      </div>
+      <div className="pelvic-scale-row">
+        <div className="pelvic-scale-label"><span>{t('足月妊娠子宫参考（9 个月激素增生）')}</span><b>{t('宫高 ~390 mm · 容积 ~5,000 mL')}</b></div>
+        <div className="pelvic-scale-track">
+          <div className="pelvic-scale-bar pelvic-scale-gravid" style={{ width: pct(fullTermMm) }}/>
+        </div>
+      </div>
+      <div className="pelvic-scale-row">
+        <div className="pelvic-scale-label"><span>{t('当前道具全长（已进入 / 体外余段）')}</span><b>{insideMm.toFixed(1)} / {propLengthMm.toFixed(0)} mm · {t('体外余段')} {outsideMm.toFixed(1)} mm</b></div>
+        <div className="pelvic-scale-track">
+          <div className="pelvic-scale-bar pelvic-scale-inside" style={{ width: pct(insideMm) }}/>
+          {outsideMm > 0.5 && <div className="pelvic-scale-bar pelvic-scale-outside" style={{ left: pct(insideMm), width: pct(outsideMm) }}/>}
+        </div>
+      </div>
+    </div>
+    <p className="pelvic-scale-note">{t(note)}</p>
   </section>;
 }
 

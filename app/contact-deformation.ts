@@ -1,4 +1,5 @@
 import type { ContactAnatomy, ContactFrame, ContactPart } from './contact-types.ts';
+import { evaluatePelvicIllustration } from './pelvic-illustration-deform.ts';
 
 export type ContactBinding = { indices: Float32Array; directions: Float32Array; distances: Float32Array; coupling: Float32Array };
 export function bindContactPart(part: ContactPart, anatomy: ContactAnatomy): ContactBinding {
@@ -48,6 +49,13 @@ function visitVertices(binding: ContactBinding, frame: ContactFrame, anatomy: Co
 /** CPU counterpart of the contact viewport shader, used by the full-length renderer. */
 export function deformContactPart(part: ContactPart, binding: ContactBinding, frame: ContactFrame, anatomy: ContactAnatomy) {
   if (part.fixed) return;
+  if (frame.pelvicState) {
+    const deformed = evaluatePelvicIllustration(anatomy, frame);
+    const points = deformed?.positions.get(part.id);
+    if (!points) return;
+    const expansion = Float32Array.from(part.points, (point, vertex) => Math.hypot(...point.map((value, axis) => points[vertex * 3 + axis] - value)));
+    return { points, expansion };
+  }
   if (frame.surfacePoints) {
     const points = frame.surfacePoints.get(part.id);
     if (!points) return;
@@ -66,6 +74,21 @@ export function deformContactPart(part: ContactPart, binding: ContactBinding, fr
 }
 
 export function measureContactPart(part: ContactPart, binding: ContactBinding, frame: ContactFrame, anatomy: ContactAnatomy) {
+  if (frame.pelvicState) {
+    const deformed = evaluatePelvicIllustration(anatomy, frame);
+    const stat = deformed?.stats.get(part.id);
+    const isPrimary = !part.context && ['vagina', 'cervix', 'uterus'].includes(part.id);
+    return {
+      id: part.id,
+      label: part.label,
+      color: part.color,
+      context: !isPrimary,
+      displacement: stat?.displacement ?? 0,
+      pressure: stat?.pressure ?? 0,
+      strain: stat?.strain ?? 0,
+      occupied: stat?.occupied ?? 0,
+    };
+  }
   let displacement = 0, pressure = 0, strain = 0;
   visitVertices(binding, frame, anatomy, (vertex, shift, stress, localStrain) => {
     displacement = Math.max(displacement, shift);

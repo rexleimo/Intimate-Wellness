@@ -11,8 +11,11 @@ import type { ContactAnatomy, ContactPart, PelvicFornix, V3 } from './contact-ty
 // Geometry cleanup must not change this uncalibrated fold-reserve assumption.
 const REFERENCE_WALL_FOLD_CIRCUMFERENCE = 0.08732395149274684;
 
+export type IllustrationMeshPart = { id: string; points: V3[]; faces: V3[]; meta?: [number, number, number, number][] };
+
 /** Source surfaces supply landmarks; neither the fornix nor lumen radii are patient measurements. */
-export function createUterineContactAnatomy(parts: ContactPart[], landmarks: Record<string, [number[], number[]]>): ContactAnatomy {
+export function createUterineContactAnatomy(parts: ContactPart[], landmarks: Record<string, [number[], number[]]>,
+  illustrationParts?: IllustrationMeshPart[]): ContactAnatomy {
   const center = (id: string): V3 => mix(landmarks[id][0] as V3, landmarks[id][1] as V3, 0.5);
   const vagina = parts.find(part => part.id === 'vagina')!;
   const bottom = Math.min(...vagina.points.map(point => point[1]));
@@ -81,9 +84,24 @@ export function createUterineContactAnatomy(parts: ContactPart[], landmarks: Rec
     point: add(add(external, mul(axis, 0.004)), index === 2 ? mul(lateral, forniceal.outerRadii[0]) : mul(anterior, forniceal.outerRadii[1] * (index === 0 ? 1 : -1))) }));
   const wallRestCenters = wallGeometry.rows.map((_station, row) => mul(wallGeometry.inner.slice(row * PELVIC_SIDES, (row + 1) * PELVIC_SIDES).reduce((sum, point) => add(sum, point), [0, 0, 0] as V3), 1 / PELVIC_SIDES));
   const solid = createPelvicAuthoredSolid(forniceal, internal, fundus, parts), authored = pelvicAuthoredParts(solid, parts);
-  return { module: 'uterus', parts: parts.map(part => authored.find(tissue => tissue.id === part.id) ?? (part.id === 'vagina' ? createPelvicWall(part, stations, sections, forniceal, false) : ['ovaries', 'tubes'].includes(part.id) ?
-    { ...part, radialCoupling: 0 } : part)), stations, length: stations.at(-1)!.arc,
-    pelvic: { solid, cervical, supportStiffness: 50, materialPerimeter: Math.max(...materialPerimeters), materialPerimeters, sections, fornix: forniceal, wallRestCenters,
+  const hasIllustration = Boolean(illustrationParts?.length);
+  const resolvedParts = parts.map(part => {
+    const mesh = illustrationParts?.find(item => item.id === part.id);
+    if (mesh) {
+      return {
+        ...part,
+        points: mesh.points,
+        faces: mesh.faces,
+        meta: mesh.meta,
+        radialCoupling: 0,
+        elasticWall: part.id === 'vagina',
+      };
+    }
+    return authored.find(tissue => tissue.id === part.id) ?? (part.id === 'vagina' ? createPelvicWall(part, stations, sections, forniceal, false) : ['ovaries', 'tubes'].includes(part.id) ?
+      { ...part, radialCoupling: 0 } : part);
+  });
+  return { module: 'uterus', parts: resolvedParts, stations, length: stations.at(-1)!.arc,
+    pelvic: { solid, illustration: hasIllustration, cervical, supportStiffness: 50, materialPerimeter: Math.max(...materialPerimeters), materialPerimeters, sections, fornix: forniceal, wallRestCenters,
       markers: [{ id: 'entry', label: '阴道入口', point: entry },
         ...markers, { id: 'external', label: '宫颈外口', point: external }, { id: 'internal', label: '宫颈内口', point: internal }, { id: 'fundus', label: '宫底', point: fundus }] } };
 }

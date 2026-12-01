@@ -24,6 +24,14 @@ self.addEventListener('message', ({ data }: MessageEvent<ContactRequest>) => {
       if (frame.abdomenPoints) buffers.add(frame.abdomenPoints.buffer as ArrayBuffer);
       if (frame.pelvicLandmarks) buffers.add(frame.pelvicLandmarks.buffer as ArrayBuffer);
       if (frame.cervicalReference) buffers.add(frame.cervicalReference.buffer as ArrayBuffer);
+      if (frame.pelvicState) {
+        buffers.add(frame.pelvicState.propAxis.buffer as ArrayBuffer);
+        buffers.add(frame.pelvicState.propRadii.buffer as ArrayBuffer);
+        buffers.add(frame.pelvicState.coilAxis.buffer as ArrayBuffer);
+        buffers.add(frame.pelvicState.coilRadii.buffer as ArrayBuffer);
+        buffers.add(frame.pelvicState.canalAxis.buffer as ArrayBuffer);
+        buffers.add(frame.pelvicState.restCanalAxis.buffer as ArrayBuffer);
+      }
       for (const points of frame.surfacePoints?.values() ?? []) buffers.add(points.buffer as ArrayBuffer);
     }
     self.postMessage({ id: data.id, timeline } satisfies ContactReply, { transfer: [...buffers] });

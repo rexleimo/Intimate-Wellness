@@ -25,6 +25,35 @@ export function createPelvicPathView(anatomy: ContactAnatomy) {
     return { marker, mesh, label, color, leader };
   });
   const shortLabels: Record<string, string> = { 'anterior-fornix': '前穹窿', 'posterior-fornix': '后穹窿', 'lateral-fornix': '侧穹窿' };
+  const isIllustration = Boolean(pelvic.illustration);
+  const entry = anatomy.stations[0].point;
+  const navelY = anatomy.abdomen?.points.length
+    ? anatomy.abdomen.points.reduce((m, p) => Math.max(m, p[1]), entry[1] + 0.25)
+    : entry[1] + 0.26;
+  const navelZ = anatomy.abdomen?.points.length
+    ? anatomy.abdomen.points.reduce((best, p) => (Math.abs(p[1] - navelY) < 0.012 && Math.abs(p[0] - entry[0]) < 0.03 ? Math.max(best, p[2]) : best), -0.02)
+    : 0.01;
+  let navelDot: T.Mesh | undefined;
+  let navelLabel: T.Sprite | undefined;
+  let navelLeader: T.Line | undefined;
+  if (isIllustration) {
+    const navelColor = '#9eb4cc';
+    navelDot = new T.Mesh(new T.SphereGeometry(0.0016, 8, 6), new T.MeshBasicMaterial({ color: navelColor, depthTest: false }));
+    navelDot.position.set(entry[0], navelY, navelZ);
+    navelDot.renderOrder = 8;
+    group.add(navelDot);
+    navelLabel = new T.Sprite(new T.SpriteMaterial({ depthTest: false, transparent: true, sizeAttenuation: false }));
+    navelLabel.geometry = labelGeometry;
+    navelLabel.frustumCulled = false;
+    navelLabel.center.set(1, 0.5);
+    navelLabel.renderOrder = 9;
+    group.add(navelLabel);
+    navelLeader = new T.Line(new T.BufferGeometry().setFromPoints([new T.Vector3(), new T.Vector3()]),
+      new T.LineDashedMaterial({ color: navelColor, dashSize: 0.005, gapSize: 0.004, depthTest: false, transparent: true, opacity: 0.55 }));
+    navelLeader.renderOrder = 8;
+    navelLeader.frustumCulled = false;
+    group.add(navelLeader);
+  }
   let language: StudyLanguage | undefined;
   return { group,
     layout(camera: T.PerspectiveCamera, width: number, height: number) {
@@ -33,7 +62,9 @@ export function createPelvicPathView(anatomy: ContactAnatomy) {
       const labelWidth = width < 600 ? 118 : 148, labelHeight = labelWidth * 120 / 640, gap = labelHeight + 5;
       const scale = 2 * Math.tan(T.MathUtils.degToRad(camera.fov / 2)) / height;
       const placed = markers.map(item => {
-        const projected = item.mesh.position.clone().project(camera), left = item.marker.id === 'entry' || item.marker.id.includes('fornix');
+        const projected = item.mesh.position.clone().project(camera);
+        // Keep posterior-fornix on the open right column when it rises near the top so it never sits behind the top-left HUD card
+        const left = item.marker.id === 'entry' || item.marker.id === 'anterior-fornix' || item.marker.id === 'lateral-fornix';
         const x = (projected.x + 1) * width / 2, y = (1 - projected.y) * height / 2;
         const anchor = left ? T.MathUtils.clamp(x - 18, labelWidth + 10, width * 0.46) : T.MathUtils.clamp(x + 18, width * 0.54, width - labelWidth - 10);
         return { ...item, projected, left, x: anchor, y };
@@ -54,6 +85,20 @@ export function createPelvicPathView(anatomy: ContactAnatomy) {
         positions.setXYZ(0, item.mesh.position.x, item.mesh.position.y, item.mesh.position.z);
         positions.setXYZ(1, item.label.position.x, item.label.position.y, item.label.position.z); positions.needsUpdate = true;
       }
+      if (navelDot && navelLabel && navelLeader) {
+        const proj = navelDot.position.clone().project(camera);
+        const nw = width < 600 ? 104 : 132, nh = nw * 96 / 440;
+        const ny = T.MathUtils.clamp((1 - proj.y) * height / 2, nh / 2 + 10, height * 0.16);
+        const nx = width - 14;
+        navelLabel.scale.set(nw * scale, nh * scale, 1);
+        navelLabel.position.set(nx * 2 / width - 1, 1 - ny * 2 / height, proj.z).unproject(camera);
+        const leftEdge = new T.Vector3((nx - nw) * 2 / width - 1, 1 - ny * 2 / height, proj.z).unproject(camera);
+        const lp = navelLeader.geometry.getAttribute('position') as T.BufferAttribute;
+        lp.setXYZ(0, navelDot.position.x, navelDot.position.y, navelDot.position.z);
+        lp.setXYZ(1, leftEdge.x, leftEdge.y, leftEdge.z);
+        lp.needsUpdate = true;
+        navelLeader.computeLineDistances();
+      }
     },
     update(frame: ContactFrame, nextLanguage: StudyLanguage) {
       const path = line.geometry.getAttribute('position') as T.BufferAttribute;
@@ -73,7 +118,20 @@ export function createPelvicPathView(anatomy: ContactAnatomy) {
         context.fillText(studyText(nextLanguage, shortLabels[marker.id] ?? marker.label), 12, 60, 616);
         label.material.map?.dispose(); label.material.map = new T.CanvasTexture(canvas); label.material.needsUpdate = true;
       }
+      if (navelLabel && language !== nextLanguage && typeof document !== 'undefined') {
+        const canvas = document.createElement('canvas'); canvas.width = 440; canvas.height = 96;
+        const ctx = canvas.getContext('2d')!;
+        ctx.fillStyle = '#12161be8'; ctx.fillRect(0, 0, 440, 96);
+        ctx.strokeStyle = '#627992'; ctx.lineWidth = 3; ctx.strokeRect(2, 2, 436, 92);
+        ctx.font = '500 40px sans-serif'; ctx.fillStyle = '#b9cce0'; ctx.textBaseline = 'middle';
+        ctx.fillText(studyText(nextLanguage, '肚脐 (+26 cm)'), 18, 50, 404);
+        navelLabel.material.map?.dispose(); navelLabel.material.map = new T.CanvasTexture(canvas); navelLabel.material.needsUpdate = true;
+      }
       language = nextLanguage;
     },
-    dispose() { labelGeometry.dispose(); markers.forEach(({ label }) => { label.material.map?.dispose(); label.material.dispose(); }); } };
+    dispose() {
+      labelGeometry.dispose();
+      markers.forEach(({ label }) => { label.material.map?.dispose(); label.material.dispose(); });
+      if (navelLabel) { navelLabel.material.map?.dispose(); navelLabel.material.dispose(); }
+    } };
 }

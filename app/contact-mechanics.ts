@@ -2,6 +2,7 @@ import { clamp, dot, smooth } from './contact-math.ts';
 import { contactPose, sampleContactPath, stationContact } from './contact-profile.ts';
 import { createContactAbdominalResponse } from './contact-abdomen.ts';
 import { createPelvicContactSolver } from './pelvic-contact-solver.ts';
+import { createPelvicIllustrationSolver } from './pelvic-illustration-solver.ts';
 import type { ContactComputationControl } from './contact-computation.ts';
 import type { ContactRoute, ContactFrame, ContactLoading, ContactProfile, ContactSettings, ContactStation, ContactTimeline } from './contact-types.ts';
 
@@ -51,6 +52,7 @@ function bendingCurvatures(stations: ContactStation[], angle: number) {
 export function createContactSolver(anatomy: ContactRoute, profile: ContactProfile, settings: ContactSettings, loading: ContactLoading = 'force', checkpoint?: () => void) {
   if (!profile.rings.length || profile.length <= 0 || Object.values(settings).some(value => !Number.isFinite(value)) ||
     settings.drive < 0 || settings.friction < 0 || settings.stiffness <= 0 || settings.rodYoung < 0) throw new Error('Invalid mechanical model inputs');
+  if (anatomy.pelvic?.illustration) return createPelvicIllustrationSolver(anatomy, profile, settings, loading, checkpoint);
   if (anatomy.pelvic) return createPelvicContactSolver(anatomy, profile, settings, loading, checkpoint);
   const stations = anatomy.stations;
   const end = loading === 'force' ? anatomy.illustrationFrom ?? anatomy.length : anatomy.length;
@@ -165,24 +167,32 @@ export function createContactSolver(anatomy: ContactRoute, profile: ContactProfi
 export function solveContactTimeline(anatomy: ContactRoute, profile: ContactProfile, settings: ContactSettings, loading: ContactLoading = 'force',
   onProgress?: (completed: number, total: number, partial: ContactTimeline) => void, control?: ContactComputationControl): ContactTimeline {
   const solver = createContactSolver(anatomy, profile, settings, loading, control?.checkpoint), frames: ContactFrame[] = [];
-  // Full material feed is requested. Coupled contact, material and bone constraints determine achieved travel.
-  const target = anatomy.pelvic ? profile.length + 0.008 : Math.min(profile.length + 0.008, solver.end + 0.001);
+  // For the medically grounded uterus illustration, request up to solver.end + 45 mm so blocked props
+  // smoothly demonstrate closed-vault arrest, rising perforation-risk stress, and external shaft buckling!
+  const target = anatomy.pelvic?.illustration
+    ? Math.min(profile.length + 0.008, solver.end + 0.045)
+    : anatomy.pelvic
+      ? profile.length + 0.008
+      : Math.min(profile.length + 0.008, solver.end + 0.001);
   let maxAdvance = 0, peakFrame = 0;
   let withdrawalFrom = target;
   for (let index = 0; index <= CONTACT_STEPS; index++) {
     control?.beginFrame(index);
     const incoming = -0.018 + (target + 0.018) * smooth((index - 20) / 140);
-    const requested = index <= CONTACT_WITHDRAW_START ? incoming : anatomy.pelvic ?
+    const requested = index <= CONTACT_WITHDRAW_START ? incoming : anatomy.pelvic && !anatomy.pelvic.illustration ?
       withdrawalFrom + (-0.018 - withdrawalFrom) * smooth((index - CONTACT_WITHDRAW_START) / 50) :
       incoming + (-0.018 - incoming) * smooth((index - CONTACT_WITHDRAW_START) / 50);
     const frame = solver.step(requested);
     control?.acceptFrame(frame);
     if (index === CONTACT_WITHDRAW_START) withdrawalFrom = frame.advance;
-    frame.phase = anatomy.pelvic && frame.blocked ? frame.limit === 'boundary' ? '抵达模型穹窿边界' : frame.limit === 'strain' ? '达到模型形变上限' : frame.limit === 'solver' ? '接触约束尚未收敛，暂停推进' : '接触受阻' :
+    frame.phase = anatomy.pelvic && frame.blocked ? frame.limit === 'boundary' ? (anatomy.pelvic.illustration ? '抵达封闭穹窿 · 余段体外受阻' : '抵达模型穹窿边界') : frame.limit === 'strain' ? '达到模型形变上限' : frame.limit === 'solver' ? '接触约束尚未收敛，暂停推进' : '接触受阻' :
       index < 20 ? '接近入口' : index >= 240 ? '回弹' : index > CONTACT_WITHDRAW_START ? '退出' :
       frame.blocked ? frame.limit === 'solver' ? '接触约束尚未收敛，暂停推进' : frame.limit === 'boundary' ? '抵达解剖边界' : '接触受阻' : index >= CONTACT_HOLD_START ? '保持' : '推进';
-    if (frame.advance > maxAdvance) { maxAdvance = frame.advance; peakFrame = index; }
-    if (anatomy.pelvic && frame.blocked && Math.abs(frame.advance - maxAdvance) < 1e-10 && !frames[peakFrame]?.blocked) peakFrame = index;
+    if (frame.advance > maxAdvance + 1e-9 || (anatomy.pelvic?.illustration && frame.advance >= maxAdvance - 1e-9 && frame.force > (frames[peakFrame]?.force ?? -1))) {
+      maxAdvance = Math.max(maxAdvance, frame.advance);
+      peakFrame = index;
+    }
+    if (anatomy.pelvic && !anatomy.pelvic.illustration && frame.blocked && Math.abs(frame.advance - maxAdvance) < 1e-10 && !frames[peakFrame]?.blocked) peakFrame = index;
     const previous = frames.at(-1);
     if (previous) {
       if (frame.pose.every((value, i) => value === previous.pose[i])) frame.pose = previous.pose;

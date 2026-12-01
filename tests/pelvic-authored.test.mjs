@@ -13,7 +13,7 @@ import { DEFAULT_CONTACT_SETTINGS } from '../app/contact-types.ts';
 
 const fetchBefore = globalThis.fetch;
 globalThis.fetch = async url => new Response(await readFile(new URL(`../public${url}`, import.meta.url)));
-const anatomy = await loadContactAnatomy('uterus', new AbortController().signal);
+const anatomy = await loadContactAnatomy('uterus', new AbortController().signal, { illustration: false });
 globalThis.fetch = fetchBefore;
 const solid = anatomy.pelvic.solid;
 
